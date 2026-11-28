@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T20:09:03.647694+00:00",
-  "istanbul_time": "28.11.2026 23:09",
-  "date": "28.11.2026",
+  "generated_at": "2026-11-28T21:45:16.328925+00:00",
+  "istanbul_time": "29.11.2026 00:45",
+  "date": "29.11.2026",
   "market_status": "weekend",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
@@ -19,7 +19,7 @@
       "price": 10977.01,
       "previous_close": 10743.11,
       "change_percent": 2.18,
-      "as_of": "2026-11-28T20:09:02.217859+00:00"
+      "as_of": "2026-11-28T21:45:15.081942+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,7 +27,7 @@
       "price": 13763.83,
       "previous_close": 13453.63,
       "change_percent": 2.31,
-      "as_of": "2026-11-28T20:09:02.217859+00:00"
+      "as_of": "2026-11-28T21:45:15.081942+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
@@ -35,7 +35,7 @@
       "price": 50.745,
       "previous_close": 50.7185,
       "change_percent": 0.05,
-      "as_of": "2026-11-28T20:09:02.217859+00:00"
+      "as_of": "2026-11-28T21:45:15.081942+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
@@ -43,7 +43,7 @@
       "price": 55.4944,
       "previous_close": 55.7668,
       "change_percent": -0.49,
-      "as_of": "2026-11-28T20:09:02.217859+00:00"
+      "as_of": "2026-11-28T21:45:15.081942+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,7 +51,7 @@
       "price": 3668.5,
       "previous_close": 3564.6,
       "change_percent": 2.91,
-      "as_of": "2026-11-28T20:09:02.217859+00:00"
+      "as_of": "2026-11-28T21:45:15.081942+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
@@ -59,16 +59,16 @@
       "price": 5985.12,
       "previous_close": 5812.57,
       "change_percent": 2.97,
-      "as_of": "2026-11-28T20:09:02.217859+00:00"
+      "as_of": "2026-11-28T21:45:15.081942+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-11-28",
+    "id": "morning-2026-11-29",
     "type": "morning",
-    "date": "28.11.2026",
+    "date": "29.11.2026",
     "ready_at_tr": "kapali",
-    "title": "📅 Hafta Sonu Piyasa Özeti • 28.11.2026",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seans ve ekonomi gündemi (28.11.2026)",
+    "title": "📅 Hafta Sonu Piyasa Özeti • 29.11.2026",
+    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seans ve ekonomi gündemi (29.11.2026)",
     "notification_body": "Son kapanış: BIST 100 10977.01 (+%2.18). Döviz ve emtia görünümü: Dolar/TL 50.745 (+%0.05) · Gram Altın 5985.12 TL (+%2.97).",
     "bullets": [
       "Son işlem gününde BIST 100 10977.01 (+%2.18) seviyesinden kapandı; 625 ana hisseden 403 hisse artıda, 183 hisse ekside yer aldı.",
@@ -80,12 +80,12 @@
     "ai_generated": false
   },
   "evening": {
-    "id": "evening-2026-11-28",
+    "id": "evening-2026-11-29",
     "type": "evening",
-    "date": "28.11.2026",
+    "date": "29.11.2026",
     "ready_at_tr": "kapali",
     "title": "📊 Son İşlem Günü Özeti • BIST 100 10977.01 (+%2.18)",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seansta 403 yükselen, 183 düşen (28.11.2026)",
+    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seansta 403 yükselen, 183 düşen (29.11.2026)",
     "notification_body": "BIST 100 10977.01 (+%2.18). 625 ana BIST hissesinden 183 tanesi düşüşte, 403 tanesi yükselişte kapattı.",
     "bullets": [
       "Taranan 625 ana BIST hissesinden 403 tanesi son işlem gününü yükselişle, 183 tanesi düşüşle tamamladı.",
