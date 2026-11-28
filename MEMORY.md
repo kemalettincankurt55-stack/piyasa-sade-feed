@@ -1,5 +1,8 @@
 # Borsa Özeti (eski kod adı: Piyasa Sade) — Kalıcı Mühendislik ve Kalite Kuralları (`MEMORY.md`)
 
+> **🚨 1 NUMARALI KIRMIZI ÇİZGİ — KİŞİSEL KİMLİK GİZLİLİĞİ:**
+> Proje sahibinin şahsi adı, soyadı ve kişisel e-posta adresi **ASLA** Google Play Developer hesabı, mağaza listelemesi, `privacy.html`, `terms.html`, uygulama içi ekranlar veya kamuya açık herhangi bir dosya/metinde kullanılmaz. Tüm kamuya açık iletişim/destek adresleri yalnızca projeye özel geliştirici e-postası üzerinden yürütülür.
+
 > **Resmi Marka Adı:** Uygulamanın kullanıcıya görünen resmi adı **"Borsa Özeti"**dir (`android:label="Borsa Özeti"`). Geriye dönük tam uyumluluk için teknik paket adı (`com.piyasasade.app`), GitHub Pages CDN URL'leri (`piyasa-sade-feed`), Drift SQLite dosya adı (`piyasa_sade`) ve `.psbackup` şifreleme AAD/formatı (`piyasa_sade:psbackup:v1`) değiştirilmeden korunur.
 
 Bu dosyadaki kurallar gerçek denetimlerde yakalanan P0/P1 hatalarından çıkarılmış **değişmez kalite kapılarıdır**. Yeni özellik geliştirirken bu kuralların hiçbiri gevşetilemez.
