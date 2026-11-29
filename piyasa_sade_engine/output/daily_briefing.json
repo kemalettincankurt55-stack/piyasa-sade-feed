@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T14:17:48.022436+00:00",
-  "istanbul_time": "29.11.2026 17:17",
-  "date": "29.11.2026",
-  "market_status": "weekend",
+  "generated_at": "2026-11-29T21:48:05.448152+00:00",
+  "istanbul_time": "30.11.2026 00:48",
+  "date": "30.11.2026",
+  "market_status": "closed",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
@@ -19,7 +19,7 @@
       "price": 10977.01,
       "previous_close": 10743.11,
       "change_percent": 2.18,
-      "as_of": "2026-11-29T14:17:46.367320+00:00"
+      "as_of": "2026-11-29T21:48:03.857406+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,72 +27,72 @@
       "price": 13763.83,
       "previous_close": 13453.63,
       "change_percent": 2.31,
-      "as_of": "2026-11-29T14:17:46.367320+00:00"
+      "as_of": "2026-11-29T21:48:03.857406+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 50.745,
+      "price": 50.6935,
       "previous_close": 50.7185,
-      "change_percent": 0.05,
-      "as_of": "2026-11-29T14:17:46.367320+00:00"
+      "change_percent": -0.05,
+      "as_of": "2026-11-29T21:48:03.857406+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.4944,
+      "price": 55.6267,
       "previous_close": 55.7668,
-      "change_percent": -0.49,
-      "as_of": "2026-11-29T14:17:46.367320+00:00"
+      "change_percent": -0.25,
+      "as_of": "2026-11-29T21:48:03.857406+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
       "price": 3668.5,
-      "previous_close": 3564.6,
-      "change_percent": 2.91,
-      "as_of": "2026-11-29T14:17:46.367320+00:00"
+      "previous_close": 3668.5,
+      "change_percent": 0.0,
+      "as_of": "2026-11-29T21:48:03.857406+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 5985.12,
-      "previous_close": 5812.57,
-      "change_percent": 2.97,
-      "as_of": "2026-11-29T14:17:46.367320+00:00"
+      "price": 5979.05,
+      "previous_close": 5981.99,
+      "change_percent": -0.05,
+      "as_of": "2026-11-29T21:48:03.857406+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-11-29",
+    "id": "morning-2026-11-30",
     "type": "morning",
-    "date": "29.11.2026",
-    "ready_at_tr": "kapali",
-    "title": "📅 Hafta Sonu Piyasa Özeti • 29.11.2026",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seans ve ekonomi gündemi (29.11.2026)",
-    "notification_body": "Son kapanış: BIST 100 10977.01 (+%2.18). Döviz ve emtia görünümü: Dolar/TL 50.745 (+%0.05) · Gram Altın 5985.12 TL (+%2.97).",
+    "date": "30.11.2026",
+    "ready_at_tr": "09:30",
+    "title": "☀️ Piyasa Açılışına 30 dk • 30.11.2026",
+    "headline": "BIST açılışı öncesi piyasa görünümü ve günün başlıkları (30.11.2026)",
+    "notification_body": "Son kapanış: BIST 100 10977.01 (+%2.18). Döviz ve emtia görünümü: Dolar/TL 50.6935 (-%0.05) · Gram Altın 5979.05 TL (-%0.05).",
     "bullets": [
       "Son işlem gününde BIST 100 10977.01 (+%2.18) seviyesinden kapandı; 625 ana hisseden 403 hisse artıda, 183 hisse ekside yer aldı.",
-      "Döviz ve emtia görünümü: Dolar/TL 50.745 (+%0.05) · Gram Altın 5985.12 TL (+%2.97).",
-      "Gündem başlığı: Wall Street’te gözler Fed öncesi son istihdam raporunda.",
-      "Gündem başlığı: Altın alacaklar dikkat! Gram ve çeyrek altında yükseliş.",
-      "Gündem başlığı: ASELS Hisse Analizi: 4 Dev Kurumdan Yüklü Alım."
+      "Döviz ve emtia görünümü: Dolar/TL 50.6935 (-%0.05) · Gram Altın 5979.05 TL (-%0.05).",
+      "Gündem başlığı: SPK'ya Başvuran 11 Şirket: BIOEN Birleşme Detayları.",
+      "Gündem başlığı: BIST 100'de Para Girişi Olan Hisseler (23-27 Kasım).",
+      "Gündem başlığı: KAP — METGÜN ENERJİ YATIRIMLARI A.Ş. — METEN — Payların Geri Alınmasına İlişkin Bildirim."
     ],
     "ai_generated": false
   },
   "evening": {
-    "id": "evening-2026-11-29",
+    "id": "evening-2026-11-30",
     "type": "evening",
-    "date": "29.11.2026",
-    "ready_at_tr": "kapali",
-    "title": "📊 Son İşlem Günü Özeti • BIST 100 10977.01 (+%2.18)",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seansta 403 yükselen, 183 düşen (29.11.2026)",
+    "date": "30.11.2026",
+    "ready_at_tr": "18:25",
+    "title": "🌙 Borsa Kapanış Özeti • BIST 100 10977.01 (+%2.18)",
+    "headline": "Borsa İstanbul gün sonu özeti: 403 yükselen, 183 düşen (30.11.2026)",
     "notification_body": "BIST 100 10977.01 (+%2.18). 625 ana BIST hissesinden 183 tanesi düşüşte, 403 tanesi yükselişte kapattı.",
     "bullets": [
-      "Taranan 625 ana BIST hissesinden 403 tanesi son işlem gününü yükselişle, 183 tanesi düşüşle tamamladı.",
-      "BIST 100 10977.01 (+%2.18) · Dolar/TL 50.745 (+%0.05) · Gram Altın 5985.12 TL (+%2.97).",
+      "Taranan 625 ana BIST hissesinden 403 tanesi günü yükselişle, 183 tanesi düşüşle tamamladı.",
+      "BIST 100 10977.01 (+%2.18) · Dolar/TL 50.6935 (-%0.05) · Gram Altın 5979.05 TL (-%0.05).",
       "Son seansta öne çıkan yükselenler: A1CAP (+%10.00), KGYO (+%10.00), BULGS (+%10.00).",
       "Satış baskısının yoğunlaştığı hisseler: TRHOL (-%10.00), SOHOE (-%10.00), DSTKF (-%9.99).",
-      "Öne çıkan ekonomi başlığı: Wall Street’te gözler Fed öncesi son istihdam raporunda."
+      "Öne çıkan ekonomi başlığı: SPK'ya Başvuran 11 Şirket: BIOEN Birleşme Detayları."
     ],
     "ai_generated": false
   }

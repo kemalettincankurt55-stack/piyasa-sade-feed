@@ -1,14 +1,98 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T14:17:45.744948+00:00",
+  "generated_at": "2026-11-29T21:48:03.307677+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
+      "id": "cluster-1bcc9881e486",
+      "headline": "BIST 100 ve Yatırım Fonu İşlemlerine İlişkin Analizler",
+      "category": "Borsa & KAP",
+      "is_breaking": false,
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "Finans Hattı",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTU1CVy1jTVpoNlBiTENob0VLb3F4T0RBWlUyQmcxYUlYRjFKQVhlWTZuY1RDYWQwelFrSnp1aTZDMWZLdko0Z3ZKSXBBMWF1cTd2LTluZHR5aUt0cDc2WEFJQkhNaE5TMDZfdnljMi0wbThMZnota1ktOFRKOEt1dEdYQnFJTEpqQzV1ZEtIclB1VjFwWTlBYQ?oc=5"
+        }
+      ],
+      "published_at": "2026-11-29T19:15:09+00:00",
+      "bullets": [
+        "Belirli bir dönemde BIST 100 endeksinde para girişi yaşanan hisseler ile yatırım fonlarının en çok tercih ettiği hisselere dair analizler yayımlanmıştır.",
+        "Bu tür analizler, geçmiş piyasa hareketleri ve yatırımcı eğilimleri hakkında bilgi sağlayarak piyasa katılımcılarının genel bir bakış açısı edinmesine yardımcı olabilir."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-9af8f1467c7a",
+      "headline": "METEN Pay Geri Alım Programı Başlattı",
+      "category": "Borsa & KAP",
+      "is_breaking": true,
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3pBZW5DZm9EV1lyODYyWWQ3NUJOQUVScmNZSTJUcWlCM0Jmd2JUSlNWaU0xTDJFa3R6U19QMkVMOENyZTc5YkY5YmVsNHNfdkc2eXpWdGNHZkVrS0FBTUpZRDQzcjBUTTNUdXBnSHM0VmtQSVVzakMyY3pJamFvR3lVMkh2b2NHTi1Cc0FPYUhVZmt1Mk1tbUZjS1NkU0pqTVJod2lXckptT1U0bHp1SjM1YVlqbXBjRUtFbmFEM2ZlOVMxR2R3TGEwaW1xa2FZMlE?oc=5"
+        }
+      ],
+      "published_at": "2026-11-29T18:50:00+00:00",
+      "bullets": [
+        "METGÜN ENERJİ YATIRIMLARI A.Ş. (METEN), Kamuyu Aydınlatma Platformu (KAP) üzerinden paylarının geri alınmasına yönelik bir bildirim yayımladı.",
+        "Bu tür bir karar, şirket yönetiminin mevcut hisse senedi değerine olan güvenini yansıtabilir ve piyasada hisse fiyatına destekleyici bir etki yaratma potansiyeli taşıyabilir."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-b1eb37db67f7",
+      "headline": "Altın Fiyatlarında Yükseliş Eğilimi Gözlemleniyor",
+      "category": "Altın & Döviz",
+      "is_breaking": false,
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Bitlis Haber",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWklhR1BPT2paTS1XRlBJRkJiSkZDa0lTUnREUl9ZVDZteDYtU0VPOWNBM0IxVXUxYU9UckQyMndadkJjYnA1TnlhVlllU0dHVXRjOG9DTDBvQjdJRkZvUkVjVnBlaGlqcWtwaFVseUJ0X0RvazZtTXREQUo5XzlkdDVWeWNPQjg?oc=5"
+        },
+        {
+          "name": "Aydın Denge Haber",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcDh5X3E1NWh0UmRBdzltSFNVMzY5RG40YTR6cmFRYVM4djdmUEEwQUtfd1B4VzNoejYyUzQyR3Jqa2E1X28tQzBvMVN3SUhOOGdsSXF2akF5OFM0MjM0Qy1yOHVlbnBZNVNvYjNmM1JPMzFNMVU1TDN0SjJlRVBSb0dOSHotdXlWUUNMbHZPX2lMWldOOXJnalNxb2NwYnpBRTM1SWd3?oc=5"
+        },
+        {
+          "name": "Samsun İlk Haber",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93MWVTOWtSOFFkUzAtTTN3MVdaYll0b21ONElkd2R6eUhJVklfUzJuU0loR3R6TjJlZW1xR18tVlZIS0wxZzhlcC1sNk1WU1J2UGIyQWwzZ2V0WE5xSU9pM3NxbmVJZGNpa1FiS2x6amtsWnk3WlFsbWRLM0F5NkU?oc=5"
+        }
+      ],
+      "published_at": "2026-11-29T18:20:00+00:00",
+      "bullets": [
+        "Gram altın fiyatları 6.000 TL seviyesine yaklaşırken, genel olarak altın türlerinde bir yükseliş eğilimi kaydedildi.",
+        "Bu durum, yatırımcıların ve piyasa katılımcılarının altın fiyatlarındaki güncel gelişmeleri yakından takip etmesine neden olabilir."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-2acd866c8645",
+      "headline": "Borsa İstanbul'da Şirket Faaliyetleri ve Düzenleyici Adımlar",
+      "category": "Borsa & KAP",
+      "is_breaking": false,
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "Finans Hattı",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT1AtMTR6bkNreXdjYjl4RHlsOFNzQVp5cEY2VVRqNG1ia1hVR2ROcEpINlZRc3VBekhrMG8ydGxvN0tMWFFzNTk4eFlSbjFxb2NvMU5BVDM3dWhlM3ZXekRRMU05RUtOanpwZ1dRX0JDNGZWSElUY2J4cktQeTU4Q1lKUDFIVWN1WEE?oc=5"
+        }
+      ],
+      "published_at": "2026-11-29T15:00:12+00:00",
+      "bullets": [
+        "Borsa İstanbul'da 66 şirketin geri alım programı başlatması ve 44 şirketin yeni iş ilişkileri açıklaması öne çıkarken, 23 hissede yeni tedbir kararları alındı.",
+        "Bu gelişmeler, şirket bazında hareketlilik yaratabilir ve yatırımcıların ilgili hisselere yönelik beklentilerini şekillendirebilir."
+      ],
+      "ai_synthesized": true
+    },
+    {
       "id": "cluster-34b1b3cb0a77",
-      "headline": "Küresel Piyasalar ve ABD İstihdam Verileri Odağında Wall Street'te Hareketlilik",
+      "headline": "ABD Piyasalarında İstihdam Verileri ve Teknoloji Gelişmeleri",
       "category": "Küresel",
       "is_breaking": false,
-      "source_count": 5,
+      "source_count": 3,
       "sources": [
         {
           "name": "Paratic Haber",
@@ -19,115 +103,109 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRUs5ZzNhdVVyNDNZeFpXSXU1UU9fdjZsRlRfQ2lIQUlRSDFZSXpCR1hfcVhHV3hTNmhpempiT2RUT2tGR3JkU0dfWktMMm5XdE9MUXpxb3hZaHg2RTZNSTBTZFpMSngyRmhaUm1oTmQzWHp4QjBjSTBaNjNHM0kwdjhZdkxwQUFzT0RCeDZsZWJ0RGNndnJXZWIwOUhZbU8wdXZVZVU3MHp5blp4SWM0d2VsQ0pCM0E?oc=5"
         },
         {
-          "name": "Ege Alternatif",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWS1xSjBYWjA2Wl9kUExPQ05NVjYwS1RfNXY5UlU2NDhwRXlNV0J4UE83M0h4bVh4TkFfUlFMdE8waHp6T3dQcUhwbXQxWGRFM0JDRmdMLWdZalBYQWlRZEVoblZSYUFWTzkzT2YtZ2k4RnF4NUtQaV9MVDhzN3RpdDQtb0RWeU1vOEpvb01yb1cwdkRFLWZhdTBNckR6ODVq?oc=5"
-        },
-        {
           "name": "Foreks.com",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3hmY01kdWFuRzl1YXdQbXVQR3FiUU9oMS1yUjJCQXZNeGZMY3YzMm5Wa0Y5MjZZVXhWVExRcUtlNm84SGE1SFJqNl9Xc3VPVW5PMWZObTAwbzdWVjkzYjhESC1RaXZzWE9SNUQ0Nlo3Mkt3YmlJMmRVQksxcXNKWGtLYVpJLWlELU5paDBBdDctemVBSzhQWDNGRnVabFdvX0UycW9EaXZUNFhZd09pdUJqRFhMRElyeHpzamY2cENxVWU2a1lkU04xYXlZOWJNZGdlMUhGQlltUlpFaVNTVUpjNjZwTVhq?oc=5"
         }
       ],
       "published_at": "2026-11-29T14:02:28+00:00",
       "bullets": [
-        "ABD istihdam raporu öncesinde küresel piyasalarda bir toparlanma eğilimi gözlenirken, Wall Street endeksleri güçlü performans sergiledi.",
-        "Bu verilerin, Fed'in para politikası kararları ve piyasalardaki genel seyir üzerinde önemli bir etki yaratması beklenmektedir."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-3895b9093a46",
-      "headline": "Gram ve Çeyrek Altın Fiyatlarında Yükseliş Eğilimi",
-      "category": "Altın & Döviz",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "Aydın Denge Haber",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcDh5X3E1NWh0UmRBdzltSFNVMzY5RG40YTR6cmFRYVM4djdmUEEwQUtfd1B4VzNoejYyUzQyR3Jqa2E1X28tQzBvMVN3SUhOOGdsSXF2akF5OFM0MjM0Qy1yOHVlbnBZNVNvYjNmM1JPMzFNMVU1TDN0SjJlRVBSb0dOSHotdXlWUUNMbHZPX2lMWldOOXJnalNxb2NwYnpBRTM1SWd3?oc=5"
-        },
-        {
-          "name": "Canlı Gaste",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVdoTXZJUVRUalMyNFBsTHZrTW1ETVdjOWFGSXItc21QMWZOcW9rM1Baa3FDa3d2YXp6UWRraXJMLXh6STh2aDJTVWNXR3JYYlFfQkhnQUhyMk1GdUVEZWhveXpBOERQUzFydmhfM2pDZjgxQUhEWmpRTDJTNlBpYnI1Qm8?oc=5"
-        }
-      ],
-      "published_at": "2026-11-29T12:25:00+00:00",
-      "bullets": [
-        "Son haber başlıklarına göre, gram ve çeyrek altın fiyatlarında bir yükseliş eğilimi kaydedilmiştir.",
-        "Bu durum, altın piyasasında güncel fiyat dinamiklerini ve alıcılar için maliyet değişimlerini yansıtmaktadır."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-686eafcd245f",
-      "headline": "Vergi Borçları ve Faiz Beklentilerindeki Gelişmeler",
-      "category": "Makro & TCMB",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "TRT Haber",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYlUxTklZU0VkYVQ3dWVlcEFjQUlJcEZQTXRYSEdHaW1QOXVpRGVZdU9HdW96LWRsQ0xGSUJ4Z1JNdkEwcjZDQkhDeXAyTEJxSWo5ck1oU0xwSkppU3ZxT0lYLTcwdHJ4VzkwSVpBdHdFREpsZWNMUDRYalVtZEtKYnk3Mm9fMjFFVkk1bw?oc=5"
-        },
-        {
-          "name": "Sabah",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnhNQmNqSWJKaGR5ZWs5T3JqMmNlaUUwejhXVVhGUkNnZDRYcGVYcW9DUHgwZGxxYnJFVTkzY19LQ1NKVDVZalN2WDljUklkbk1PMU5yV1hTaWpKYTRaQmkyOFc4dVJBWGlUa0EzMExZdnJ2RG5LX09uRnZxVndaMEIxa01LNVlONjQ4Q25KQWxoSDZWaVHSAZsBQVVfeXFMT2JOcFl1YWNyZGNRa3hOajYyR0Y5M2VMc1dTWml6Z3JSbVMzOXlqZld3eEx4bVNpOWJHbW9COVRaMVpqMkNVc08tUkIwaW4zb2EwVm41UWlvQ2J4V003Z2UyYWpPU1gzcHpKVVVMTGhrUE5iVGhJU3JrU2R1cWRwR2Rhd1E0cDBmOFE0U0pNZmhXYTBMUWZaVlNOWjg?oc=5"
-        }
-      ],
-      "published_at": "2026-11-29T09:15:00+00:00",
-      "bullets": [
-        "Vergi borçlarına yönelik faiz indirimi uygulaması gündeme gelirken, Aralık ayında genel faiz indirimi beklentileri zayıfladı.",
-        "Bu durum, bir yandan vergi yükümlülükleri üzerindeki baskıyı hafifletebilecekken, diğer yandan para politikası duruşuna ilişkin piyasa algılarını etkileyebilir."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-ff61c52db0c2",
-      "headline": "CITAS'tan Genel Özel Durum Duyurusu",
-      "category": "Borsa & KAP",
-      "is_breaking": true,
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "Yeni Şafak",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdndMT1FybTBaNHpRbERpRXFoa0lQSG5mT1ZaenhWNFdBU01JSERQZVRRR0M1YzYwY1MxY0k4WUV1cFZZYjF5THVoZi1JR250SnpTVlZlQWxtdGdMMWhlZ3Z1NXZXLUttcWprNWZFRnRNVE9vUXozNTgxSnRMMWFHSmtxV1pNVlRzczNubGRfU21jWklqbjBJUU5uRXhXSEs4VWRHUE1wNktyUTlFeGtIUWVvdzhQNGxwc2R5S2lTcw?oc=5"
-        }
-      ],
-      "published_at": "2026-11-29T08:30:00+00:00",
-      "bullets": [
-        "ÇİTLEKÇİ MAĞAZACILIK GIDA A.Ş. (CITAS), Kamuyu Aydınlatma Platformu (KAP) üzerinden genel nitelikte bir özel durum açıklaması yaptı.",
-        "Bu tür açıklamalar, yatırımcıların şirketin güncel durumu hakkında bilgi edinerek piyasa beklentilerini şekillendirmesine yol açabilir."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-e7b7b4e2938e",
-      "headline": "Borsa İstanbul'da Şirket Hareketliliği ve Piyasa Dinamikleri",
-      "category": "Borsa & KAP",
-      "is_breaking": true,
-      "source_count": 3,
-      "sources": [
-        {
-          "name": "Son Mühür Haber",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbWFiUnJITWZSZHhfTEhxV05ldzkzMTE0djJIbjhHMTktRzVSekNiNW5fNG1wUUU5OThEcHdEWk5ZaXVJTUN6ZU1SQ29jVTVHOWVESTRDV2tfMDl2bnZVTG5CLWs5OG5BbUVQMmJjTjZOVzFIeTkzMFhuSGVnbEtQbHBFVXlSSEJFN2NLNkM4dHg2YU1NR3J5Skt4b1laeGhwQnJ1VV9mSkZ4SFUzVW9KM2ZlTGhxb3dBVl9mZDYwWQ?oc=5"
-        },
-        {
-          "name": "Finans Hattı",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ0pnSFVyMVkybXh0NlVXUnpBVzl0UG9Zd2tUUFJ4OTY4Ml9ROThhbjl2bndPalNhTkpNa2VjMUQtb0JTWHp2WllBdy1GWUpBYTlpSzB2dElKNUt6V3VpbVprRFJPam1LNmphUGpqdHpMa1IxdVo4Q3VJdWw2eTJ3VWowakxWbkxBWm5wWG5R?oc=5"
-        },
-        {
-          "name": "Yeni Şafak",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYlZBbnFtcWZjRzVRVGY4U1UtMG9lSlpzZ2E5Y3JqWTlXR0JhalZneGExdFFHOXFsRFE0aFZyb0NqaGtxV2ZFeE9KZVlsUzg2RkVaS3NsZElIMlBncFlXMUNrXzdfYllfbk5vUFNFWlBnVFlBcTNUc08yeTJPbTJjRTdZSC1KcDktRXlRdWcxVVo3ZXk4d0FyV0tVVllfR1VXMDY0?oc=5"
-        }
-      ],
-      "published_at": "2026-11-29T07:15:00+00:00",
-      "bullets": [
-        "Borsa İstanbul'da bazı hisselere tedbir kararları uygulanırken, 66 şirketin hisse geri alım programı ve 44 şirketin yeni iş ilişkisi açıklaması gibi şirket bazlı gelişmeler yaşanmıştır.",
-        "Bu gelişmeler, yatırımcıların altın ve dolar gibi farklı varlık sınıflarındaki getirileri ve Borsa İstanbul'daki genel eğilimi dikkate alarak piyasa dinamiklerini değerlendirmelerine neden olabilir."
+        "ABD piyasalarında, Fed'in para politikası kararları öncesi istihdam verileri beklenirken, yapay zeka alanındaki gelişmeler ve siyasi tartışmalar piyasalarda hareketliliğe neden oldu.",
+        "Bu durum, Fed'in para politikası yönelimine dair ipuçları sunarken, teknoloji odaklı sektörlerde ve genel piyasa hareketlerinde potansiyel değişimlere işaret etmektedir."
       ],
       "ai_synthesized": true
     }
   ],
   "articles": [
+    {
+      "id": "8ccda60c34ca",
+      "title": "SPK'ya Başvuran 11 Şirket: BIOEN Birleşme Detayları",
+      "source": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZHVQQnY1S3RWSktDbHZ1dWZ6SHctTnkwaEVFS3ZVTl9TOGhlRUV6OU1EOWpJbEhKWVdEbFB5SFI0R202NHdadG9hX3ViQ3RmX0VoUjY2d1lteEFTQ0dzSTFPTklCQ2g4UTQ3d3QxcVpRbEFEQzZZTTloNGhNbS12a25MYTJnSzFnOU8yUExTOA?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-11-29T19:30:11+00:00",
+      "is_breaking": false,
+      "ai_summary": "Sermaye Piyasası Kurulu'na 11 şirket başvuru yapmıştır. Bu başvurular arasında BIOEN şirketinin birleşme detayları yer almaktadır."
+    },
+    {
+      "id": "1bcc9881e486",
+      "title": "BIST 100'de Para Girişi Olan Hisseler (23-27 Kasım)",
+      "source": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTU1CVy1jTVpoNlBiTENob0VLb3F4T0RBWlUyQmcxYUlYRjFKQVhlWTZuY1RDYWQwelFrSnp1aTZDMWZLdko0Z3ZKSXBBMWF1cTd2LTluZHR5aUt0cDc2WEFJQkhNaE5TMDZfdnljMi0wbThMZnota1ktOFRKOEt1dEdYQnFJTEpqQzV1ZEtIclB1VjFwWTlBYQ?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-11-29T19:15:09+00:00",
+      "is_breaking": false,
+      "ai_summary": "BIST 100 endeksinde 23-27 Kasım tarihleri arasında para girişi olan hisseler açıklanmıştır. Bu hisseler, belirtilen dönemde yatırımcıların ilgi gösterdiği varlıklar olmuştur."
+    },
+    {
+      "id": "9af8f1467c7a",
+      "title": "KAP — METGÜN ENERJİ YATIRIMLARI A.Ş. — METEN — Payların Geri Alınmasına İlişkin Bildirim",
+      "source": "Yeni Şafak",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3pBZW5DZm9EV1lyODYyWWQ3NUJOQUVScmNZSTJUcWlCM0Jmd2JUSlNWaU0xTDJFa3R6U19QMkVMOENyZTc5YkY5YmVsNHNfdkc2eXpWdGNHZkVrS0FBTUpZRDQzcjBUTTNUdXBnSHM0VmtQSVVzakMyY3pJamFvR3lVMkh2b2NHTi1Cc0FPYUhVZmt1Mk1tbUZjS1NkU0pqTVJod2lXckptT1U0bHp1SjM1YVlqbXBjRUtFbmFEM2ZlOVMxR2R3TGEwaW1xa2FZMlE?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-11-29T18:50:00+00:00",
+      "is_breaking": true,
+      "ai_summary": "METGÜN ENERJİ YATIRIMLARI A.Ş. (METEN), Kamuyu Aydınlatma Platformu'na payların geri alınmasına dair bir bildirimde bulunmuştur. Bu bildirim, şirketin hisse geri alım programını kamuoyuna duyurduğunu ifade eder."
+    },
+    {
+      "id": "b1eb37db67f7",
+      "title": "Gram Altın 6 Bin TL’ye Dayandı! İşte Altın Fiyatları",
+      "source": "Bitlis Haber",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWklhR1BPT2paTS1XRlBJRkJiSkZDa0lTUnREUl9ZVDZteDYtU0VPOWNBM0IxVXUxYU9UckQyMndadkJjYnA1TnlhVlllU0dHVXRjOG9DTDBvQjdJRkZvUkVjVnBlaGlqcWtwaFVseUJ0X0RvazZtTXREQUo5XzlkdDVWeWNPQjg?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-11-29T18:20:00+00:00",
+      "is_breaking": false,
+      "ai_summary": "Gram altın fiyatı 6 bin TL seviyesine yaklaşmıştır. Haber, güncel altın fiyatları hakkında bilgi sunmaktadır."
+    },
+    {
+      "id": "a2a88ce31288",
+      "title": "Yatırım Fonlarının En Çok Aldığı Hisseler - BIST Takas Analizi",
+      "source": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUZKb1EtaTNxX3VKWDZrQ0dwTmlBazA2dV80bUxadUVsYUFkTG9HYmphR0NJUnRReEgzTzQwaHhzUXk1QjZ1TDBsRDdFbVRQbzBXdzhTUVNNODRFcDRxVVZMUkpJallkQ0JOd0xjMjhiRFVOcTZ3QVlzbnMtd0RGZlBGUmx4bkNhX3F3bFNrTE8?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-11-29T18:05:36+00:00",
+      "is_breaking": false,
+      "ai_summary": "BIST Takas Analizi, yatırım fonlarının en çok aldığı hisseleri ortaya koymuştur. Bu analiz, fonların portföylerine eklediği belirli hisse senetlerini içermektedir."
+    },
+    {
+      "id": "549b7c14f6fb",
+      "title": "Deutsche Bank'ın En Fazla Aldığı 9 BIST Hissesi",
+      "source": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2c0cDZQYWVONW5WR3NFbmJ1eVFQd2FMUkFvU3plTG5uWVh3M3JOYWludnhQbGQtNHFZaks3MkZHVS1qaFh2TGhiUkNvM2tCUlpNT2I1MVN4NVVVdExZOXhhTUlzRFN6bUZ1OFZmdno0Z3hsanhlaGl5cVhtbXNYaHhwbFZkYlp4ZzlMSFdDUQ?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-11-29T17:30:29+00:00",
+      "is_breaking": false,
+      "ai_summary": "Deutsche Bank'ın BIST'te en fazla aldığı 9 hisse senedi açıklanmıştır. Bu hisseler, bankanın portföyüne eklediği belirli varlıkları içermektedir."
+    },
+    {
+      "id": "d3fdd709c781",
+      "title": "HSBC’den 2027 borsa tahmini: Küresel hisselerde yükseliş bekleniyor",
+      "source": "Paratic Haber",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRWlMSm5WSWxQTi1ENlRJU29IbWhJd2JUSkQ0T3N1Z2IwWmNKa3JTci1PdUVFMGd2cnFlUlJZaTF4N1dfWkd6UF92N3U1aVJHZXZiVGpwNGhLWGp6R2pBc3FEbHNrRHJ5Rmctc3NaQTFFNEl0aFllckJfaHFXQy1RdEZDS3pGbnBMNVU5WTR3SQ?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-11-29T15:29:04+00:00",
+      "is_breaking": false,
+      "ai_summary": "HSBC, 2027 yılı için borsa tahmini yayınlamıştır. Bu tahmine göre küresel hisse senetlerinde yükseliş beklentisi bulunmaktadır."
+    },
+    {
+      "id": "2acd866c8645",
+      "title": "Borsa İstanbul'da Piyasa Değeri En Düşük Şirketler 2026",
+      "source": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT1AtMTR6bkNreXdjYjl4RHlsOFNzQVp5cEY2VVRqNG1ia1hVR2ROcEpINlZRc3VBekhrMG8ydGxvN0tMWFFzNTk4eFlSbjFxb2NvMU5BVDM3dWhlM3ZXekRRMU05RUtOanpwZ1dRX0JDNGZWSElUY2J4cktQeTU4Q1lKUDFIVWN1WEE?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-11-29T15:00:12+00:00",
+      "is_breaking": false,
+      "ai_summary": "Borsa İstanbul'da 2026 yılı için piyasa değeri en düşük şirketler belirlenmiştir. Bu liste, belirli hisse senetlerinin piyasa değerlerini sıralamaktadır."
+    },
+    {
+      "id": "e6aad7d689c7",
+      "title": "Frank Curzio: Yatırımcıların beklediği Fed desteği gelmeyebilir",
+      "source": "Paratic Haber",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQzRFaWFkNnVqRjZySVNSVy1xcDN2WjBuNDc1dTJkODlvRlVMeGI2d05uQmJHVk5sck9nQnZIREVEcVI4dXpEcGwzM29hY0U0VzUxc1g5Nkc4VjRHVGpMYnNqZ0thejVwY2htdVRaeGcwaFJhTHlhdG1fak9mSGtsUkZkYzltTXBhczVJ?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-11-29T14:47:33+00:00",
+      "is_breaking": false,
+      "ai_summary": "Frank Curzio, yatırımcıların beklediği Fed desteğinin gerçekleşmeyebileceğini belirtmiştir. Bu açıklama, ABD Merkez Bankası'nın olası para politikası adımlarına dair bir yorumdur."
+    },
     {
       "id": "34b1b3cb0a77",
       "title": "Wall Street’te gözler Fed öncesi son istihdam raporunda",
@@ -147,16 +225,6 @@
       "published_at": "2026-11-29T12:25:00+00:00",
       "is_breaking": false,
       "ai_summary": "Gram ve çeyrek altın fiyatlarında bir yükseliş yaşandığı belirtiliyor. Altın piyasasında bu fiyat hareketliliği gözlemleniyor."
-    },
-    {
-      "id": "deebc855358f",
-      "title": "ASELS Hisse Analizi: 4 Dev Kurumdan Yüklü Alım",
-      "source": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdzZLOTVXNEpNZUs5RnY0T25BbmN1X3g3eXgzWlVRSndzTFQ2cGdTVFpqaU5YMEJ5RkJOdEk4Z3pXNjhKcmcwT293MlRTbnU4SEdKQXhaQjdtQnVrbDRndnVXOGVZb1pPSjhCV0tGU2VwZHlIWHNFS1pYWlJpNXFGRjM2YlNsWGl0eVh2elZyU19iUQ?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-11-29T11:30:12+00:00",
-      "is_breaking": false,
-      "ai_summary": "ASELSAN hisselerinde dört büyük kurum tarafından yüklü alımlar gerçekleştiği bildirildi. Bu alımlar, ASELSAN hisselerinde bir hareketlilik oluşturdu."
     },
     {
       "id": "fd92e224cddf",
@@ -198,23 +266,14 @@
       "is_breaking": true
     },
     {
-      "id": "3196f0fb826f",
-      "title": "Altın Fiyatlarında Son Durum",
-      "source": "Kibris Gerçek",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QSXhmSDA5ZmMzRnRqZHlpUGVKQWR1OXJLYjR6SzdDUk1kNjRKVVg4VzVxU0FicldTY2RDeWhLaFY1TmpKT3hwNl92Z3dGRWw4TFhRTmItaHdtYUYtWktQZTBleVEzdnRVZXFzVg?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-11-29T07:18:00+00:00",
+      "id": "2008fc8688b7",
+      "title": "Karahan Londra’da yatırımcılara ne anlattı? Enflasyon ve ihracat mesajları",
+      "source": "Paratic Haber",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOF9BZnVUS01FZXItVVVpdDY3TjFZS1VRcWMybk1VMUlRRklCbVlhMDlxZ0c2aHR5RTMzNVpEdDdRZ1RVMXpUay01aFVqVXdhc3pCcUxFLUNaQktOeC1vZW83RkJDc3RLalhIalAwZFlSWDNZcE1zcXNGd25LNjFIMEhMdWZ0NGh5WF9ZLWVpSGI1X0ExSkR5UQ?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-11-29T07:55:22+00:00",
       "is_breaking": false,
-      "ai_summary": "Altın fiyatlarındaki güncel durum hakkında bilgi verildi. Piyasalarda altın fiyatlarının seyrine ilişkin gelişmeler takip ediliyor."
-    },
-    {
-      "id": "e7b7b4e2938e",
-      "title": "Altın ve dolar kazandırdı, avro yerinde saydı! Borsa İstanbul ise yatırımcısını üzmeye devam ediyor",
-      "source": "Son Mühür Haber",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbWFiUnJITWZSZHhfTEhxV05ldzkzMTE0djJIbjhHMTktRzVSekNiNW5fNG1wUUU5OThEcHdEWk5ZaXVJTUN6ZU1SQ29jVTVHOWVESTRDV2tfMDl2bnZVTG5CLWs5OG5BbUVQMmJjTjZOVzFIeTkzMFhuSGVnbEtQbHBFVXlSSEJFN2NLNkM4dHg2YU1NR3J5Skt4b1laeGhwQnJ1VV9mSkZ4SFUzVW9KM2ZlTGhxb3dBVl9mZDYwWQ?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-11-29T07:15:00+00:00",
-      "is_breaking": false
+      "ai_summary": "Karahan, Londra'da yatırımcılara enflasyon ve ihracat konularında mesajlar iletmiştir. Bu mesajlar, Türkiye ekonomisinin temel göstergeleri hakkında bilgi içermektedir."
     },
     {
       "id": "1162048b0efa",
@@ -225,16 +284,6 @@
       "published_at": "2026-11-29T06:10:59+00:00",
       "is_breaking": false,
       "ai_summary": "Samsun'da 29 Kasım tarihine ait güncel altın fiyatları açıklandı. Bu fiyatlar, yerel altın piyasasındaki son durumu yansıtıyor."
-    },
-    {
-      "id": "c212e207b800",
-      "title": "Gram altın ne kadar? Sabah fiyatı (29.11.2026)",
-      "source": "Canlı Gaste",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVdoTXZJUVRUalMyNFBsTHZrTW1ETVdjOWFGSXItc21QMWZOcW9rM1Baa3FDa3d2YXp6UWRraXJMLXh6STh2aDJTVWNXR3JYYlFfQkhnQUhyMk1GdUVEZWhveXpBOERQUzFydmhfM2pDZjgxQUhEWmpRTDJTNlBpYnI1Qm8?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-11-29T06:10:01+00:00",
-      "is_breaking": false,
-      "ai_summary": "29 Kasım 2026 tarihli sabah saatleri itibarıyla gram altın fiyatları açıklandı. Altın piyasasında gram altının güncel değeri takip ediliyor."
     },
     {
       "id": "06393095185b",
@@ -257,6 +306,16 @@
       "ai_summary": "ABD'nin uyguladığı yaptırımlar sonucunda bir bankanın faaliyetlerinin durdurulduğu bildirildi. Bu gelişme, ilgili bankanın operasyonlarını etkiledi."
     },
     {
+      "id": "49692ef3f0db",
+      "title": "ABD dolarını önümüzdeki hafta neler bekliyor?",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82cjJGaXEwczUzYVBQUkFWNVRkSlp3bGZmUHlDVzZaUWhKTC1OdlJFMm9aSlBSVU5sQmpoZ0pTVlFjNFVwUXdTNG1tRm83WHdzSWVvaFFMVHNnOXBDQXB2Ym1zZkJMTVRQMXY3a193YVhOdG9mRG5N?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-11-29T04:16:56+00:00",
+      "is_breaking": false,
+      "ai_summary": "Haber, önümüzdeki hafta ABD dolarını bekleyen gelişmeleri ele almaktadır. Bu değerlendirme, döviz piyasalarındaki potansiyel hareketlilik üzerine odaklanmaktadır."
+    },
+    {
       "id": "5f77f9ac6f4a",
       "title": "Aralıkta faiz indirimi hayal oldu",
       "source": "Sabah",
@@ -267,24 +326,14 @@
       "ai_summary": "Aralık ayında faiz indirimi beklentilerinin gerçekleşmeyeceği yönünde bir değerlendirme yapıldı. Bu durum, para politikası beklentilerinde bir değişikliği işaret ediyor."
     },
     {
-      "id": "b9cb0034b9d0",
+      "id": "deb934262799",
       "title": "Yakıt tasarrufu ve düşük fiyat öne çıktı",
       "source": "Sabah",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVWViVklKT2UtSlVrSnA0alBxTTgzQ18zdTFXUlp2OVUwX2hoWUh2dy1LamhRblQ5a2I1VjRyU2VxSEtGNUVodGYxZlR0d0xQTm91M1ZrTVFuMVYxM3JSQ3J0VnRQQUhvbF9hYTBBd0RBM1NDNzhuWVV3ZmRXdkJpenJZNDl0Wk0xbThN0gGLAUFVX3lxTFBVZWJWSUpPZS1KVWtKcDRqUHFNODNDXzN1MVdSWnY5VTBfaGhZSHZ3LUtqaFFuVDlrYjVWNHJTZXFIS0Y1RWh0ZjFmVHR3TFBOb3UzVmtNUW4xVjEzclJDcnRWdFBBSG9sX2FhMEF3REEzU0M3OG5ZVXdmZFd2Qml6clk0OXRaTTFtOE0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaW1DYXoya1BGVU5DNXRzYWdqZU9fbkpMOG50SDRpTlFReEhZaU9HdmhORFNDa3pjSWhDZEZCVHY2eTdpOGRFTVZaT1g2NDVXRGhHWDgwOXVLRnRVLV8zc3RMdlJ1MUYyZ1h6WjFkbGlqZHdFMmRwU1RBSUVXOGprMGMxeGtsMGtR0gGLAUFVX3lxTFBVZWJWSUpPZS1KVWtKcDRqUHFNODNDXzN1MVdSWnY5VTBfaGhZSHZ3LUtqaFFuVDlrYjVWNHJTZXFIS0Y1RWh0ZjFmVHR3TFBOb3UzVmtNUW4xVjEzclJDcnRWdFBBSG9sX2FhMEF3REEzU0M3OG5ZVXdmZFd2Qml6clk0OXRaTTFtOE0?oc=5",
       "category": "Makro & TCMB",
       "published_at": "2026-11-29T04:02:09+00:00",
       "is_breaking": false,
-      "ai_summary": "Yakıt tasarrufu sağlayan ve düşük fiyatlı ürünlerin piyasada öne çıktığı belirtiliyor. Tüketicilerin bu özelliklere sahip ürünlere yöneldiği gözlemleniyor."
-    },
-    {
-      "id": "d847875ecb44",
-      "title": "Borsada Son 1 Yılın Dibi: Dip Seviyesine En Yakın Hisseler",
-      "source": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSHhTS2F0WjdzS0RDWWliZkRrRERyTHNkT2oxeHFwNGhSYV9admE3QVdKc0doNm1Fdk95MWtoZnZWMTI5TWFDeXBra19TYjN0engzMDg5eTRZUmNKa2JiQUpoZjdzYzdrcC1xQ1VMdkdVcFFSbXAtQUloVXNadmZSM0hoQkNqcTl1VE1WV1c1WQ?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-11-28T19:45:20+00:00",
-      "is_breaking": false,
-      "ai_summary": "Borsa piyasasında son bir yılın en düşük seviyelerine yakın hisseler olduğu belirtiliyor. Bu hisseler, piyasadaki mevcut dip seviyelerine yakın konumda bulunuyor."
+      "ai_summary": "Yakıt tasarrufu ve düşük fiyat özellikleri vurgulanmıştır. Bu özellikler, belirli bir ürün veya hizmetin temel avantajları olarak belirtilmiştir."
     },
     {
       "id": "db9db1a0081d",
@@ -337,14 +386,24 @@
       "ai_summary": "Borsa İstanbul'da işlem gören 44 şirket, yeni iş ilişkileri kurduğunu duyurdu. Bu gelişmeler, ilgili şirketlerin faaliyet alanlarındaki somut adımları yansıtmaktadır."
     },
     {
-      "id": "e891fa01dffb",
-      "title": "Küresel piyasalarda ralli, gözler ABD istihdam verisinde",
-      "source": "Ege Alternatif",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWS1xSjBYWjA2Wl9kUExPQ05NVjYwS1RfNXY5UlU2NDhwRXlNV0J4UE83M0h4bVh4TkFfUlFMdE8waHp6T3dQcUhwbXQxWGRFM0JDRmdMLWdZalBYQWlRZEVoblZSYUFWTzkzT2YtZ2k4RnF4NUtQaV9MVDhzN3RpdDQtb0RWeU1vOEpvb01yb1cwdkRFLWZhdTBNckR6ODVq?oc=5",
+      "id": "fd84a5974946",
+      "title": "İnce Buz üstünde Ustalık",
+      "source": "Analiz Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42WThjSi1mOU4tOEU3WDI4UGNuZy1EdDJzTWh0Z19ybGxFMmYzNUFuV1JTSkZMQXppbWdsdU8wWk9Ca1dWQnRXVDFmeDRodlhjWjIybEJOZzZXX1Z1dWtaZUdjY3MzckQtSDUwaEhaYUdmajZF?oc=5",
       "category": "Küresel",
-      "published_at": "2026-11-28T12:37:00+00:00",
+      "published_at": "2026-11-28T13:28:00+00:00",
       "is_breaking": false,
-      "ai_summary": "Küresel piyasalarda genel bir yükseliş eğilimi gözlemlenmektedir. Yatırımcılar, ABD'den gelecek olan istihdam verilerini takip etmektedir."
+      "ai_summary": "Başlık, hassas piyasa koşullarında dikkatli yönetim ihtiyacını ifade etmektedir. Bu ifade, ekonomik ortamdaki potansiyel risklere vurgu yapmaktadır."
+    },
+    {
+      "id": "beaddf49846e",
+      "title": "Piyasalarda dev ralli ve faiz bilmecesi: Gözler ABD'ye çevrildi",
+      "source": "Sözcü Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnFpWHFUZlpmdDJXMnBrWm41MF9xSEx4T0laQWNadzBzUE90eVNxclNNM01FUllUZExPQVFPc3daU3JKWDBPRTBacWFDYVdEb1R3aUluMTJ3UF9PMFRac0dNZ0QtQlJ2T1k1UFBwZ2xHQlBfWEh1UllPZWZRb3N6N2N4M2I0WmU4U09JdGhOeDdFUGt4bEw0THpzcw?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-11-28T11:46:00+00:00",
+      "is_breaking": false,
+      "ai_summary": "Piyasalarda büyük bir ralli yaşanırken, faiz oranlarına ilişkin belirsizlik devam etmektedir. Bu gelişmeler ışığında gözler ABD'deki ekonomik verilere çevrilmiştir."
     },
     {
       "id": "c109094e3c73",
@@ -355,16 +414,6 @@
       "published_at": "2026-11-28T10:23:25+00:00",
       "is_breaking": false,
       "ai_summary": "BIST 100 endeksinde belirgin bir satış baskısı yaşandı. Bu durum, bankacılık sektöründeki hisselerde düşüşe neden oldu."
-    },
-    {
-      "id": "114b2c31b70e",
-      "title": "SPK’dan 26 fon için yeniden işlem kararı",
-      "source": "Odatv",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTUFVLUpueUFZUXRGVHE0dFBfQmFZOXJaWGVWN1BnSkdNZVA1Ujd1ZERKZmlzbm5rWjRDUjFMUXBjU29rREVMN0ZsRjJPc0JnWldZTURVSzBXRUNUY2o1eFphc2ZTcjZ3MUgwZFFSY3JhOURnU3FTUlpIZm5wWEN0ZjNOQWFSdw?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-11-28T10:22:58+00:00",
-      "is_breaking": false,
-      "ai_summary": "Sermaye Piyasası Kurulu (SPK), 26 fon için yeniden işlem kararı aldı. Bu karar, ilgili fonların piyasadaki durumunu etkileyecektir."
     },
     {
       "id": "08a879fd4fe2",
@@ -387,14 +436,44 @@
       "ai_summary": "Türkiye Cumhuriyet Merkez Bankası (TCMB), Fintlix adlı elektronik para kuruluşunun faaliyet iznini iptal ettiğini duyurdu. Bu karar, finansal teknoloji sektöründeki düzenleyici denetimlerin önemini vurgulayarak sektördeki diğer oyuncular üzerinde dolaylı bir etki yaratabilir."
     },
     {
-      "id": "ea466482ce41",
-      "title": "Fon soruşturmasında yeni gelişme! SPK’dan 26 fon için kritik karar",
-      "source": "Medyaradar",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTJfSnlKUUtSRXJTYVZSNC1nM21WWUlSZHR3cHg1OVBxRTR6V2U2dUZnMTNqYk82WWVJa0YwdTJmTjRoMnh6YmZFdU5oZ0tSRFRKYVlQUlRPNVF5R0lDZVQ5QXJWSEQ2Y1hBeDRHb19pQW5CWjVaV3lPUVJHamdWN19xWjNHNXBBYnF0cW9rcVNaMDl0aV9KTE5iZ1BIQmtKeENoMFlvcXdQZw?oc=5",
+      "id": "2345231e8b16",
+      "title": "SPK'den 26 yatırım fonuna yeniden işlem izni",
+      "source": "Ege Saati",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15YTdsUVJ5UWVicnl0eXNGSTZUeTNLNDNCNXRuR2hCWGhVMVh0dWkyNkpIS094LUFVSUhESUpncVhYcWI3ZW1EVW5aWkZyNTU2NVhLa0w3MXF6bFRGQTBydHUtYWdtaEdRcDVFV3dHM0JCWUFHeTBBVTVpOA?oc=5",
       "category": "Gündem & X",
-      "published_at": "2026-11-28T08:13:00+00:00",
+      "published_at": "2026-11-28T09:03:00+00:00",
       "is_breaking": false,
-      "ai_summary": "Devam eden fon soruşturması kapsamında Sermaye Piyasası Kurulu (SPK) yeni bir gelişme açıkladı. SPK, 26 fon hakkında önemli bir karar aldığını duyurdu."
+      "ai_summary": "Sermaye Piyasası Kurulu (SPK), 26 yatırım fonuna yeniden işlem yapma izni vermiştir. Bu karar, ilgili fonların piyasalarda faaliyetlerine devam etmesini sağlamaktadır."
+    },
+    {
+      "id": "fff44c5abffd",
+      "title": "Borsa kaybettirdi, altın yatırımcısını sevindirdi",
+      "source": "Manşet Haber",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONF9EUXN1Zlp1b0ZpRnEwODQyRGJhVGtjUE1GRUp4cEltdGxybWEyVElQY2lkZnFQQ0l5dFFGR3JKb3BxWVVQaVRkTnIyMnUyTEZIbmsycHdJdE9HQUw1RjQwU20zanpSZ0FGeFd2RGtxbFdnMkFNUXZYb09OemVGdGNVWkRpZW8?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-11-28T08:07:00+00:00",
+      "is_breaking": false,
+      "ai_summary": "Borsa piyasası değer kaybederken, altın yatırımcılarına kazanç getirmiştir. Bu, iki farklı varlık sınıfının performansında gözlemlenen bir ayrışmadır."
+    },
+    {
+      "id": "5442cc66bb2e",
+      "title": "Fon krizinde birinci perde kapanıyor: Yatırımcıların kalan paraları ne olacak?",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMklzQVhUUEZJQWU4WFBweHM2VXd6ZEdpVVU5cGdGNk9NdjdDS2lJTmZxRHhIR2pYS243S0kwV1E3QXRkLW9lUTBDMEp5VGpzT1hnZGMtMWdIbjRlZ1BnbmxhVDQtUERiM3l5VS16Z0UwLXhjNmVGdHNwRE5lXy0zVVNLOTNTck5JSmx2OUZXTGxBVWZzVHFZM093SHpwVnpoY0lIUzY4cXZ1eE1hT1FQN2ZDSGI1WWVUMy1v0gG7AUFVX3lxTE14OHA1V1VqT3cxcDE0THF2dllwNXB4TUlqamt0OHJkd0g3OVhrODJ4S3RBTGxnSWZEaTdKU25CYzZRb0JMbnJmY2VuZWlUYmlZMTF0SUhWUHRIUzhEQnJqTUJWOWFoSmRRZ2RRVzlGOGR2eW9fTE9VY0pSWnZPWWdDSHluNnQwU1ROVGVuU2taZTl2eDJRdUdsQWhqaUhsTm8ycXZSaU02Y0xvVlJzMWp6NjhyLUw3WFhmblE?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-11-28T07:36:10+00:00",
+      "is_breaking": false,
+      "ai_summary": "Bir fon krizinin ilk aşaması sona ermektedir. Yatırımcıların kalan paralarının durumu hakkında sorular gündeme gelmektedir."
+    },
+    {
+      "id": "62e500009a65",
+      "title": "Fon krizi toplantısından çıkan önemli mesaj: Liste açıklanmayacak, dava hızla açılacak",
+      "source": "Ekonomi Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaF9jVm8yRm1wS2dLVHFDWDh5a2VqVnhOR0Jyd1BPYk1YVC1DVm1SZVVaOXZVQ1ZlR1dQS0FLT2VsOWpZcjRuMEdYTmJhWm45X2VqTDkySG1mVzRGRklzekhwdEh2TFAtd3c1MWdnUVNKWTJiUkJpbElHYldMT1FFMmdxUkdHYzFVemVSWGtUS21xOXM1eTJPZFRHTWhJOEREVFNIQWw4TmxCcU52Q1pFLXBrR3g5OVZ3N3FqTWFwSDhqWENpLUZMTQ?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-11-28T06:50:03+00:00",
+      "is_breaking": false,
+      "ai_summary": "Fon krizi toplantısından önemli bir mesaj olarak liste açıklanmayacağı ve davaların hızla açılacağı belirtilmiştir. Bu karar, krizin çözüm sürecine ilişkin adımları ifade etmektedir."
     },
     {
       "id": "51491db7d513",
@@ -405,26 +484,6 @@
       "published_at": "2026-11-28T06:44:00+00:00",
       "is_breaking": false,
       "ai_summary": "Sermaye Piyasası Kurulu (SPK), 26 fonun yeniden işleme açılacağını duyurdu. Bu gelişme, fon piyasasında belirsizliği azaltarak yatırımcı güvenini etkileyebilir ve ilgili fonlara yönelik ilgiyi artırabilir."
-    },
-    {
-      "id": "1c1fdeed4e23",
-      "title": "SPK'dan 5 hisseye 2 yıl işlem yasağı: Tera grubuna da yasak geldi",
-      "source": "Gazete Pencere",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaEtpS3hMUnQ5a25ORXlEdUhhTjY5a01xRlRmSjRHVUpXUkRoLU1HT2xqc0JpS3dibWdqWlZJSUZUbGdJeFhDV3VrOXBpOWF5RXh1OFZubFU0R3Q5Qml2MFBFNXBrQmpqenJiRUhmdnNMcWhndTJJR29EdjhkWW5NOXJGNmluMjNrOGNIaWpJMURnTWxIQXltSlpmeWJ0ZDFaanV5djVpbGVmOHc1TGkzaldYRWZhRzlkNm1ZTTF2Rk5sTkU?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-11-28T06:03:00+00:00",
-      "is_breaking": true,
-      "ai_summary": "Sermaye Piyasası Kurulu (SPK), 5 farklı hisse senedine 2 yıl süreyle işlem yasağı getirdi. Bu yasak kararı, Tera grubuna ait hisseleri de kapsamaktadır."
-    },
-    {
-      "id": "00eddb9b7db9",
-      "title": "Yatırımcının zararını suçlular ödeyecek",
-      "source": "Sabah",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWI0U1VwUTBrdnMyMGcxNllMN0k1SC1TYVhRNjJrUzF5bXhiRGJlZWllNGUyTzRMTUJxRC1TTWNsQWxnVTREUXZmYkZUMjZVZjlsTDlzMC1NSUF1YzZsQ2JVdllpcW9lZFZZWHdNOEo3X1RyRXo0aHhUbkwzWVhpZWZ6Y1FoMW_SAYoBQVVfeXFMUFRUcS1CSFFXUUFjUnd6MzRaVDJIZjMtc09xNWQ2ZHN0d2pHWTZNSU1meTBtZmwyQ05yc3RVcHgxSlZ2dUwtU29qU29GdXlQMGVVeDdhR3V5WkhxdGt2eHFNRHNLXzI0TzJGVXJNZ2xqT2M4MEpBdnpFVTI0RnU3Z3NpeXRlbVZJUnB3?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-11-28T04:00:46+00:00",
-      "is_breaking": false,
-      "ai_summary": "Yatırımcıların uğradığı zararların, ilgili suçlular tarafından tazmin edileceği belirtildi. Bu durum, hukuki süreçlerin sonucunda ortaya çıkan bir gelişmedir."
     },
     {
       "id": "44f620c7d019",
@@ -447,87 +506,29 @@
       "ai_summary": "28 Kasım tarihinde ABD doları kuru yükseliş eğilimini devam ettirdi. Dolar, piyasalarda değer kazanma trendini sürdürmektedir."
     },
     {
-      "id": "e3673ea7c922",
-      "title": "Fed Aralık Ayında Faiz Artıracak mı? Faiz Artırımı İhtimali Yüzde 99’u Aştı",
-      "source": "CryptoPotato",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc19RMVRvQXJTSVhwUFBXLWJ4NmN2ZDk4UENSb3lYSnFkbmxqWDNra01DSHZfX2NIVHJtRFNnaXF1dFc0UkdIQURKa2RDenctLVJ1ODE4ci1IeXFUa3pkeW9TRnNPaXdjMmk5T3VoYWZlVk91SDc1T0FITVE4MmZhX21jMUpGYnRvVEJNS2tYLTVhNDBLZHBORVRlT2h6UDFaZDgxSQ?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-11-27T17:20:27+00:00",
-      "is_breaking": false,
-      "ai_summary": "ABD Merkez Bankası'nın (Fed) Aralık ayında faiz artırma ihtimalinin yüzde 99'u aştığı belirtilmektedir. Bu yüksek beklenti, küresel piyasalar için önemli bir para politikası gelişmesini işaret etmektedir. Küresel piyasalarda doların değerini artırabilir, gelişmekte olan ülke piyasalarından sermaye çıkışına neden olabilir ve riskli varlıklar üzerinde baskı yaratabilir."
-    },
-    {
-      "id": "ea775eabcc14",
-      "title": "BIST 100 endeksi günü yüzde 2,18 kazançla tamamladı",
-      "source": "Memurlar.Net",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdm9RY0lVRGNXRU1oX2w2T09Uc3FlS0RodHdVbnEyVXo5RDVQeVVIRmFDNTVuNjVweUhfQmZwR3hWcW1uWWltM0FmZk9sRHBpMzdRZDFtTWRnN0hYZDlaSG9vYk9Va2xJOUpVdTk2ZlR0M0Zwbk9BVlB5U3NNU0J2RWxSdWxpbktWalpyUUl2dFh0Y0FMYUYzeXRMMUgxLW5nM0I00gGjAUFVX3lxTE12b1FjSVVEY1dFTWhfbDZPT1RzcWVLRGh0d1VucTJVejlENVB5VUhGYUM1NW42NXB5SF9CZnBHeFZxbW5ZaW0zQWZmT2xEcGkzN1FkMW1NZGc3SFhkOVpIb29iT1VrbEk5SlV1OTZmVHQzRnBuT0FWUHlTc01TQnZFbFJ1bGluS1ZqWnJRSXZ0WHRjQUxhRjN5dEwxSDEtbmczQjQ?oc=5",
+      "id": "e9f5cac6fd5b",
+      "title": "TEKNOSA IC VE DI - KAP Haberleri - 2026-11-27 tarihli",
+      "source": "Bloomberght",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiSHdtdG03ZWd3bXVUakxKS2xYRXlCNmN1cEJlVHo5alN5Wm5helVZeXYzSHA4UjhMM3pHTC1pZUQ5TGVFdWgxeEk1cnItdEVnNFViMXgwaUdhSHRySVhZNk9pMW40Nl9DcmhQM2Q5amZmT1A2TEVHSjZsRVdoOWc?oc=5",
       "category": "Borsa & KAP",
-      "published_at": "2026-11-27T16:25:00+00:00",
-      "is_breaking": false,
-      "ai_summary": "BIST 100 endeksi günü yüzde 2,18 oranında bir artışla kapattı. Endeks, işlem gününü pozitif bir performansla tamamladı."
-    },
-    {
-      "id": "dbb47b630517",
-      "title": "Wall Street’te 3 trilyon dolarlık toparlanma: Nvidia hâlâ zirvesinin %40 altında",
-      "source": "Investing.com Türkiye",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNlJPU0Z4TGFBQnAyQUd0ZldqdlhUdEd3YXlGZTVFdVBMYzN4RVlPb3dBWWRVR204a3M2VFAzUXZCTU5tVlgzTXUzdkcxMFJ2cFJzdWJpbWQ0N0dzb3hCM2ZrcDdUV0JzTy1pcktKTEE3ZXlmVGptSEFnWWZMYk9rZDl3QXZsU2RVcEtvR3NzWGpMVnZ6ZHZ3OTZOWUZoeThPMzU2TG91dVlKM2liUE4teTVGOFdHWDRRTk8wcFVNeWJOd3ZE?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-11-27T16:19:20+00:00",
-      "is_breaking": false,
-      "ai_summary": "Wall Street piyasalarında 3 trilyon dolarlık bir toparlanma yaşandığı belirtildi. Nvidia hisseleri ise hala zirve seviyesinin yüzde 40 altında işlem görmektedir."
-    },
-    {
-      "id": "8feeb1d378ce",
-      "title": "KAP — BORSA İSTANBUL A.Ş. — TUCLK — Pazar Değişikliği",
-      "source": "Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYlZBbnFtcWZjRzVRVGY4U1UtMG9lSlpzZ2E5Y3JqWTlXR0JhalZneGExdFFHOXFsRFE0aFZyb0NqaGtxV2ZFeE9KZVlsUzg2RkVaS3NsZElIMlBncFlXMUNrXzdfYllfbk5vUFNFWlBnVFlBcTNUc08yeTJPbTJjRTdZSC1KcDktRXlRdWcxVVo3ZXk4d0FyV0tVVllfR1VXMDY0?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-11-27T15:59:00+00:00",
+      "published_at": "2026-11-27T22:25:11+00:00",
       "is_breaking": true,
-      "ai_summary": "Kamuyu Aydınlatma Platformu (KAP) üzerinden Borsa İstanbul A.Ş. tarafından TUCLK koduyla ilgili bir duyuru yapıldı. Bu duyuru, TUCLK hissesinin pazar değişikliğini içermektedir."
-    },
-    {
-      "id": "882259a60cae",
-      "title": "Borsada teknoloji öncülüğünde yükseliş: BIST 100 11 bin puana dayandı",
-      "source": "Dünya Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOS1XcjFzSGQ4dTdNNzhXUVNkelptZVFQdDhBbEgzR0xReGhQVzZlT05CME92SUt4ODlKall4WkhwdlE5aWdDT2RfOXg1aXR1YndfVVZOWGFxUUNZejE3QmkzRTgzWnZvbFJMdmt2eGxINEZQaXF6WE9Xc05qUzBDVmtBTmlGZUFQamxxREEwczQtRDNrb1d1cDBqRmxic2VCeTRmaUV6TXVrdDhValU1Qzd5VlZUN01q?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-11-27T15:43:00+00:00",
-      "is_breaking": false,
-      "ai_summary": "Borsa İstanbul'da teknoloji sektörü öncülüğünde bir yükseliş yaşanmıştır. Bu gelişmeyle birlikte BIST 100 endeksi 11 bin puan seviyesine yaklaşmıştır."
-    },
-    {
-      "id": "ae81fc89ed46",
-      "title": "KAP — BORSA İSTANBUL A.Ş. — İşlem İptali",
-      "source": "Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdlA4b0Z3WVdDSEc5TDV4WnZiTVlsWU1hZjk4ZjJaV2dkX1YwWm5ZMnVpalM1UGx1Q00zOWpSUVRnbkJBQks4aUY2TkgzZmF4Nk9ua011QTd5X3NwNnFmaWt6WWtwQ1oyUmM5RDN0dTNsTlNzY1NYbWRIaHJvbkF3Z3I1b0diRHBTUVFhT29nVGNQRjJi?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-11-27T14:48:00+00:00",
-      "is_breaking": true,
-      "ai_summary": "Kamuyu Aydınlatma Platformu (KAP) aracılığıyla Borsa İstanbul A.Ş. tarafından bir işlem iptali bildirimi yapıldı. Bu bildirim, borsada gerçekleşen bir işlemin iptal edildiğini duyurmaktadır."
-    },
-    {
-      "id": "fc4a4de8aa29",
-      "title": "Nagel’den ECB’ye aralık mesajı: Yeni faiz artışı gündemde",
-      "source": "Paratic Haber",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVItOFdFNWNEYTNkNmtnTEp5VS1fT19nTWJheGdHLWliUjRWOGdrX3hlbHBWZV9Tb1dDSTJwZ3czSzlnWmt6S0NCZjAzbE9nbnlhZlNET0tsWnhmN25WTXU1VmVUaFZrZTlGTElNalVCb0d3Q1k5VjRtQ20yNEhzYQ?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-11-27T14:43:31+00:00",
-      "is_breaking": false,
-      "ai_summary": "Avrupa Merkez Bankası (ECB) yetkilisi Nagel, aralık ayına ilişkin bir mesaj verdi. Bu mesajda, yeni bir faiz artırımının gündemde olduğu belirtildi."
-    },
-    {
-      "id": "d647cba60a18",
-      "title": "SPK'dan nitelikli yatırımcı şartlarına istisna, 66 kişi hakkında suç duyurusu",
-      "source": "Gazete Oksijen",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnFUaTVpNlRjOGZFRXk5V08tWjg3VFhDdEtqanplaGkzR0szMVV1V19sYWhPdGZ6NDVCazN3QzFYV29mSWltcktEREtPOGM5Vk05cTNVS1Fhd0NVZWFQZ0QzNUg4ZmhQN01ld19SUUNQVXZ5bzNHczFfeTk2RU5Nam9VbW9Bd3VXYU9hY1NRRDhSVG43eDA0LUJ2WXFtdm9DOUdqYTdJbVFOYWN3Y2llcW12cUFnZmc?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-11-27T07:29:57+00:00",
-      "is_breaking": false,
-      "ai_summary": "Sermaye Piyasası Kurulu (SPK), nitelikli yatırımcı şartlarına ilişkin bir istisna kararı aldı. Ayrıca, 66 kişi hakkında suç duyurusunda bulunulduğu açıklandı."
+      "ai_summary": "TEKNOSA IC ve DI şirketlerine ait 27 Kasım 2026 tarihli Kamuyu Aydınlatma Platformu (KAP) haberleri yayınlanmıştır. Bu haberler, ilgili şirketlerin özel durum açıklamalarını içermektedir."
     }
   ],
   "notification_candidates": [
+    {
+      "id": "9af8f1467c7a",
+      "notification_key": "96f1c5eaae9c",
+      "title": "Borsa & KAP • Yeni Şafak",
+      "headline": "KAP — METGÜN ENERJİ YATIRIMLARI A.Ş. — METEN — Payların Geri Alınmasına İlişkin Bildirim",
+      "body": "KAP — METGÜN ENERJİ YATIRIMLARI A.Ş. — METEN — Payların Geri Alınmasına İlişkin Bildirim",
+      "source": "Yeni Şafak",
+      "category": "Borsa & KAP",
+      "ai_summary": "METGÜN ENERJİ YATIRIMLARI A.Ş. (METEN), Kamuyu Aydınlatma Platformu'na payların geri alınmasına dair bir bildirimde bulunmuştur. Bu bildirim, şirketin hisse geri alım programını kamuoyuna duyurduğunu ifade eder.",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3pBZW5DZm9EV1lyODYyWWQ3NUJOQUVScmNZSTJUcWlCM0Jmd2JUSlNWaU0xTDJFa3R6U19QMkVMOENyZTc5YkY5YmVsNHNfdkc2eXpWdGNHZkVrS0FBTUpZRDQzcjBUTTNUdXBnSHM0VmtQSVVzakMyY3pJamFvR3lVMkh2b2NHTi1Cc0FPYUhVZmt1Mk1tbUZjS1NkU0pqTVJod2lXckptT1U0bHp1SjM1YVlqbXBjRUtFbmFEM2ZlOVMxR2R3TGEwaW1xa2FZMlE?oc=5",
+      "published_at": "2026-11-29T18:50:00+00:00"
+    },
     {
       "id": "ff61c52db0c2",
       "notification_key": "7d63ab39cf0a",
@@ -541,28 +542,16 @@
       "published_at": "2026-11-29T08:30:00+00:00"
     },
     {
-      "id": "1c1fdeed4e23",
-      "notification_key": "26666cade600",
-      "title": "Gündem & X • Gazete Pencere",
-      "headline": "SPK'dan 5 hisseye 2 yıl işlem yasağı: Tera grubuna da yasak geldi",
-      "body": "SPK'dan 5 hisseye 2 yıl işlem yasağı: Tera grubuna da yasak geldi",
-      "source": "Gazete Pencere",
-      "category": "Gündem & X",
-      "ai_summary": "Sermaye Piyasası Kurulu (SPK), 5 farklı hisse senedine 2 yıl süreyle işlem yasağı getirdi. Bu yasak kararı, Tera grubuna ait hisseleri de kapsamaktadır.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaEtpS3hMUnQ5a25ORXlEdUhhTjY5a01xRlRmSjRHVUpXUkRoLU1HT2xqc0JpS3dibWdqWlZJSUZUbGdJeFhDV3VrOXBpOWF5RXh1OFZubFU0R3Q5Qml2MFBFNXBrQmpqenJiRUhmdnNMcWhndTJJR29EdjhkWW5NOXJGNmluMjNrOGNIaWpJMURnTWxIQXltSlpmeWJ0ZDFaanV5djVpbGVmOHc1TGkzaldYRWZhRzlkNm1ZTTF2Rk5sTkU?oc=5",
-      "published_at": "2026-11-28T06:03:00+00:00"
-    },
-    {
-      "id": "8feeb1d378ce",
-      "notification_key": "ad784176fa1b",
-      "title": "Borsa & KAP • Yeni Şafak",
-      "headline": "KAP — BORSA İSTANBUL A.Ş. — TUCLK — Pazar Değişikliği",
-      "body": "KAP — BORSA İSTANBUL A.Ş. — TUCLK — Pazar Değişikliği",
-      "source": "Yeni Şafak",
+      "id": "e9f5cac6fd5b",
+      "notification_key": "16a584da4c7e",
+      "title": "Borsa & KAP • Bloomberght",
+      "headline": "TEKNOSA IC VE DI - KAP Haberleri - 2026-11-27 tarihli",
+      "body": "TEKNOSA IC VE DI - KAP Haberleri - 2026-11-27 tarihli",
+      "source": "Bloomberght",
       "category": "Borsa & KAP",
-      "ai_summary": "Kamuyu Aydınlatma Platformu (KAP) üzerinden Borsa İstanbul A.Ş. tarafından TUCLK koduyla ilgili bir duyuru yapıldı. Bu duyuru, TUCLK hissesinin pazar değişikliğini içermektedir.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYlZBbnFtcWZjRzVRVGY4U1UtMG9lSlpzZ2E5Y3JqWTlXR0JhalZneGExdFFHOXFsRFE0aFZyb0NqaGtxV2ZFeE9KZVlsUzg2RkVaS3NsZElIMlBncFlXMUNrXzdfYllfbk5vUFNFWlBnVFlBcTNUc08yeTJPbTJjRTdZSC1KcDktRXlRdWcxVVo3ZXk4d0FyV0tVVllfR1VXMDY0?oc=5",
-      "published_at": "2026-11-27T15:59:00+00:00"
+      "ai_summary": "TEKNOSA IC ve DI şirketlerine ait 27 Kasım 2026 tarihli Kamuyu Aydınlatma Platformu (KAP) haberleri yayınlanmıştır. Bu haberler, ilgili şirketlerin özel durum açıklamalarını içermektedir.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiSHdtdG03ZWd3bXVUakxKS2xYRXlCNmN1cEJlVHo5alN5Wm5helVZeXYzSHA4UjhMM3pHTC1pZUQ5TGVFdWgxeEk1cnItdEVnNFViMXgwaUdhSHRySVhZNk9pMW40Nl9DcmhQM2Q5amZmT1A2TEVHSjZsRVdoOWc?oc=5",
+      "published_at": "2026-11-27T22:25:11+00:00"
     }
   ]
 }
