@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026-08-30",
+  "catalogVersion": "2026-11-30",
   "sourceUrl": "https://kap.org.tr/tr/bist-sirketler",
-  "fetchedAtUtc": "2026-08-30T21:30:57.582126Z",
-  "companyCount": 761,
-  "contentHash": "c5c87ca90419856e78b2fc3bb213ca03748685f73ab8b3c064c988ffb946f8dc",
+  "fetchedAtUtc": "2026-11-30T17:57:24.306576Z",
+  "companyCount": 792,
+  "contentHash": "40e29d29654c34f5a774886a4ae3d16c8dae2b9de61dc76b87583dff85aaccef",
   "companies": [
     {
       "symbol": "A1CAP",
@@ -407,6 +407,14 @@
       "dataSymbol": "ALNUS.IS"
     },
     {
+      "symbol": "ALTIN",
+      "companyName": "DARPHANE ALTIN SERTIFIKASI",
+      "normalizedName": "darphane altin sertifikasi",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "ALTIN.IS"
+    },
+    {
       "symbol": "ALTNY",
       "companyName": "ALTINAY SAVUNMA TEKNOLOJİLERİ A.Ş.",
       "normalizedName": "altinay savunma teknolojileri a s",
@@ -453,6 +461,22 @@
       "city": "İSTANBUL",
       "sector": null,
       "dataSymbol": "ANSGR.IS"
+    },
+    {
+      "symbol": "APBDL",
+      "companyName": "AK PORTFOY BIST BANKA DISI LIKIT 10 ENDEKSI HISSE SENEDI YOGUN",
+      "normalizedName": "ak portfoy bist banka disi likit 10 endeksi hisse senedi yogun",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "APBDL.IS"
+    },
+    {
+      "symbol": "APX30",
+      "companyName": "AK PORTFOY BIST 30 ENDEKSI HISSE SENEDI FONU (HISSE SENEDI YO)",
+      "normalizedName": "ak portfoy bist 30 endeksi hisse senedi fonu hisse senedi yo",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "APX30.IS"
     },
     {
       "symbol": "ARASE",
@@ -957,6 +981,14 @@
       "city": "İSTANBUL",
       "sector": null,
       "dataSymbol": "BJKAS.IS"
+    },
+    {
+      "symbol": "BKRGY",
+      "companyName": "BAKIRCI GAYRIMENKUL YATIRIM ORTAKLIGI AS",
+      "normalizedName": "bakirci gayrimenkul yatirim ortakligi as",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "BKRGY.IS"
     },
     {
       "symbol": "BLCYT",
@@ -2455,12 +2487,28 @@
       "dataSymbol": "GLB.IS"
     },
     {
+      "symbol": "GLBMD",
+      "companyName": "GLOBAL MENKUL DEGERLER A.S.",
+      "normalizedName": "global menkul degerler a s",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "GLBMD.IS"
+    },
+    {
       "symbol": "GLCVY",
       "companyName": "GELECEK VARLIK YÖNETİMİ A.Ş.",
       "normalizedName": "gelecek varlik yonetimi a s",
       "city": "İSTANBUL",
       "sector": null,
       "dataSymbol": "GLCVY.IS"
+    },
+    {
+      "symbol": "GLDTR",
+      "companyName": "GOLDIST - ISTANBUL GOLD ETF",
+      "normalizedName": "goldist istanbul gold etf",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "GLDTR.IS"
     },
     {
       "symbol": "GLRMK",
@@ -2485,6 +2533,14 @@
       "city": "İSTANBUL",
       "sector": null,
       "dataSymbol": "GLYHO.IS"
+    },
+    {
+      "symbol": "GMSTR",
+      "companyName": "ISTANBUL SILVER B TIPI GUMUS BORSA YATIRIM FONU",
+      "normalizedName": "istanbul silver b tipi gumus borsa yatirim fonu",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "GMSTR.IS"
     },
     {
       "symbol": "GMTAS",
@@ -2959,6 +3015,14 @@
       "dataSymbol": "INTEM.IS"
     },
     {
+      "symbol": "INTET",
+      "companyName": "INTETRA TEKNOLOJI VE BILISIM HIZMETLERI AS",
+      "normalizedName": "intetra teknoloji ve bilisim hizmetleri as",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "INTET.IS"
+    },
+    {
       "symbol": "INVEO",
       "companyName": "INVEO YATIRIM HOLDİNG A.Ş.",
       "normalizedName": "inveo yatirim holding a s",
@@ -2991,6 +3055,14 @@
       "dataSymbol": "ISBIR.IS"
     },
     {
+      "symbol": "ISBTR",
+      "companyName": "TURKIYE IS BANKASI ANONIM SIRKETI CLASS B",
+      "normalizedName": "turkiye is bankasi anonim sirketi class b",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "ISBTR.IS"
+    },
+    {
       "symbol": "ISCTR",
       "companyName": "TÜRKİYE İŞ BANKASI A.Ş.",
       "normalizedName": "turkiye is bankasi a s",
@@ -3021,6 +3093,14 @@
       "city": "İSTANBUL",
       "sector": null,
       "dataSymbol": "ISFIN.IS"
+    },
+    {
+      "symbol": "ISGLK",
+      "companyName": "IS PORTFOY YONETIM ETF",
+      "normalizedName": "is portfoy yonetim etf",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "ISGLK.IS"
     },
     {
       "symbol": "ISGSY",
@@ -3301,6 +3381,14 @@
       "city": "İSTANBUL",
       "sector": null,
       "dataSymbol": "KLN.IS"
+    },
+    {
+      "symbol": "KLNMA",
+      "companyName": "TURKIYE KALKINMA VE YATIRIM BANKASI A.S.",
+      "normalizedName": "turkiye kalkinma ve yatirim bankasi a s",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "KLNMA.IS"
     },
     {
       "symbol": "KLRHO",
@@ -4143,6 +4231,14 @@
       "dataSymbol": "NETCD.IS"
     },
     {
+      "symbol": "NETGL",
+      "companyName": "NET GLOBAL ENDUSTRIYEL YATIRIMLAR A.S.",
+      "normalizedName": "net global endustriyel yatirimlar a s",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "NETGL.IS"
+    },
+    {
       "symbol": "NIBAS",
       "companyName": "NİĞBAŞ NİĞDE BETON SANAYİ VE TİCARET A.Ş.",
       "normalizedName": "nigbas nigde beton sanayi ve ticaret a s",
@@ -4271,6 +4367,46 @@
       "dataSymbol": "OPET.IS"
     },
     {
+      "symbol": "OPK30",
+      "companyName": "OSMANLI PORTFOY KA KATILIM 30 ENDEKSI HISSE SE",
+      "normalizedName": "osmanli portfoy ka katilim 30 endeksi hisse se",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "OPK30.IS"
+    },
+    {
+      "symbol": "OPT25",
+      "companyName": "OSMANLI P BIST TEM 25 END HY BYF",
+      "normalizedName": "osmanli p bist tem 25 end hy byf",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "OPT25.IS"
+    },
+    {
+      "symbol": "OPTGY",
+      "companyName": "OSMANLI PF. KAR PAYI OD. BIST GYO EN. HI. SE. YOGUN TL ETF",
+      "normalizedName": "osmanli pf kar payi od bist gyo en hi se yogun tl etf",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "OPTGY.IS"
+    },
+    {
+      "symbol": "OPTLR",
+      "companyName": "OSMANLI PORTFOY BIST 30 ENDEKSI HISSE SENEDI YOGUN BORSA YATIR",
+      "normalizedName": "osmanli portfoy bist 30 endeksi hisse senedi yogun borsa yatir",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "OPTLR.IS"
+    },
+    {
+      "symbol": "OPX30",
+      "companyName": "OSMANLI PORTFOY BI OSMANLI PY/ETF",
+      "normalizedName": "osmanli portfoy bi osmanli py etf",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "OPX30.IS"
+    },
+    {
       "symbol": "ORCAY",
       "companyName": "ORÇAY ORTAKÖY ÇAY SANAYİ VE TİCARET A.Ş.",
       "normalizedName": "orcay ortakoy cay sanayi ve ticaret a s",
@@ -4309,6 +4445,14 @@
       "city": "İSTANBUL",
       "sector": null,
       "dataSymbol": "ORZAX.IS"
+    },
+    {
+      "symbol": "OSMEN",
+      "companyName": "OSMANLI YATIRIM MENKUL DEGERLER A.S.",
+      "normalizedName": "osmanli yatirim menkul degerler a s",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "OSMEN.IS"
     },
     {
       "symbol": "OSTIM",
@@ -4381,6 +4525,14 @@
       "city": "KAYSERİ",
       "sector": null,
       "dataSymbol": "OYLUM.IS"
+    },
+    {
+      "symbol": "OYYAT",
+      "companyName": "OYAK YATIRIM MENKUL DEGERLER A.S.",
+      "normalizedName": "oyak yatirim menkul degerler a s",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "OYYAT.IS"
     },
     {
       "symbol": "OZATD",
@@ -4701,6 +4853,14 @@
       "city": "İSTANBUL",
       "sector": null,
       "dataSymbol": "QNBVK.IS"
+    },
+    {
+      "symbol": "QTEMZ",
+      "companyName": "DJIST - DOW JONES ISTANBUL 20",
+      "normalizedName": "djist dow jones istanbul 20",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "QTEMZ.IS"
     },
     {
       "symbol": "QUAGR",
@@ -5045,6 +5205,14 @@
       "city": "İSTANBUL",
       "sector": null,
       "dataSymbol": "SKYLP.IS"
+    },
+    {
+      "symbol": "SKYMD",
+      "companyName": "SEKER YATIRIM MENKUL DEGERLER A.S.",
+      "normalizedName": "seker yatirim menkul degerler a s",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "SKYMD.IS"
     },
     {
       "symbol": "SMART",
@@ -5735,6 +5903,22 @@
       "dataSymbol": "USAK.IS"
     },
     {
+      "symbol": "USDTR",
+      "companyName": "FINANS ASSET MANAGEMENT AMERICAN DOLLAR FOREIGN ETF",
+      "normalizedName": "finans asset management american dollar foreign etf",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "USDTR.IS"
+    },
+    {
+      "symbol": "USHOL",
+      "companyName": "US YATIRIM HOLDING A.S.",
+      "normalizedName": "us yatirim holding a s",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "USHOL.IS"
+    },
+    {
       "symbol": "VAKBN",
       "companyName": "TÜRKİYE VAKIFLAR BANKASI T.A.O.",
       "normalizedName": "turkiye vakiflar bankasi t a o",
@@ -6039,6 +6223,22 @@
       "dataSymbol": "YYLGD.IS"
     },
     {
+      "symbol": "Z30KE",
+      "companyName": "ZIRAAT PORTFOY KATILIM 30 ESIT AGIRLIKLI ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU CAPITALISATION UNITS",
+      "normalizedName": "ziraat portfoy katilim 30 esit agirlikli endeksi hisse senedi yogun borsa yatirim fonu capitalisation units",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "Z30KE.IS"
+    },
+    {
+      "symbol": "Z30KP",
+      "companyName": "ZIRAAT PORTFOY KATILIM 30 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU ETF CAPITALISATION UNITS",
+      "normalizedName": "ziraat portfoy katilim 30 endeksi hisse senedi yogun borsa yatirim fonu etf capitalisation units",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "Z30KP.IS"
+    },
+    {
       "symbol": "ZEDUR",
       "companyName": "ZEDUR ENERJİ ELEKTRİK ÜRETİM A.Ş.",
       "normalizedName": "zedur enerji elektrik uretim a s",
@@ -6053,6 +6253,14 @@
       "city": "KOCAELİ",
       "sector": null,
       "dataSymbol": "ZERGY.IS"
+    },
+    {
+      "symbol": "ZGOLD",
+      "companyName": "ZIRAAT PORTFOLIO GOLD PARTICIPATION ETF",
+      "normalizedName": "ziraat portfolio gold participation etf",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "ZGOLD.IS"
     },
     {
       "symbol": "ZGYO",
@@ -6087,12 +6295,52 @@
       "dataSymbol": "ZOREN.IS"
     },
     {
+      "symbol": "ZPBDL",
+      "companyName": "ZIRAAT PORTFOY BIST BANKA DISI LIKIT 10 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU CAPITALISATION UNITS",
+      "normalizedName": "ziraat portfoy bist banka disi likit 10 endeksi hisse senedi yogun borsa yatirim fonu capitalisation units",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "ZPBDL.IS"
+    },
+    {
+      "symbol": "ZPLIB",
+      "companyName": "ZIRAAT PORTFOY BIST LIKIT BANKA ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU",
+      "normalizedName": "ziraat portfoy bist likit banka endeksi hisse senedi yogun borsa yatirim fonu",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "ZPLIB.IS"
+    },
+    {
+      "symbol": "ZPT10",
+      "companyName": "ZIRAAT PORTFOY YILDIZ PAZAR TEKNOLOJI VE ILETISIM 10 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU UNITS CAPITALISATION",
+      "normalizedName": "ziraat portfoy yildiz pazar teknoloji ve iletisim 10 endeksi hisse senedi yogun borsa yatirim fonu units capitalisation",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "ZPT10.IS"
+    },
+    {
+      "symbol": "ZRE20",
+      "companyName": "ZIRAAT PORTFOY RISK ESIT BANKA DISI 20 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU UNITS CAPITALISATION",
+      "normalizedName": "ziraat portfoy risk esit banka disi 20 endeksi hisse senedi yogun borsa yatirim fonu units capitalisation",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "ZRE20.IS"
+    },
+    {
       "symbol": "ZRGYO",
       "companyName": "ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "normalizedName": "ziraat gayrimenkul yatirim ortakligi a s",
       "city": "İSTANBUL",
       "sector": null,
       "dataSymbol": "ZRGYO.IS"
+    },
+    {
+      "symbol": "ZSR25",
+      "companyName": "ZIRAAT PORTFOY BIST SURDURULEBILIRLIK 25 ENDEKSI HISSE SENEDI YOGUN BORSA YATIRIM FONU UNITS -- DISTRIBUTION",
+      "normalizedName": "ziraat portfoy bist surdurulebilirlik 25 endeksi hisse senedi yogun borsa yatirim fonu units distribution",
+      "city": null,
+      "sector": null,
+      "dataSymbol": "ZSR25.IS"
     }
   ]
 }
