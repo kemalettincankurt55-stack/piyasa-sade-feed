@@ -39,6 +39,126 @@ BLOCKED_KEYWORDS = {
     "masterchef", "müge anlı", "esra erol", "cinayet", "trafik kazası",
 }
 
+BLOCKED_SEO_SOURCES = {
+    "manşet izmir", "canlı gaste", "canligaste", "son dakika izmir",
+    "haberler.com", "ege haber", "bursa hakimiyet", "antalya körfez",
+}
+
+TIER1_ECONOMY_SOURCES = (
+    "bloomberg", "ekonomim", "dünya", "foreks", "anadolu ajansı", "aa",
+    "reuters", "kap", "investing", "habertürk", "ntv", "cnbc-e", "cnbc",
+    "bigpara", "finans gündem", "borsa gündem", "midas", "paratic",
+    "finans hattı", "rota borsa", "ekonomi", "matriks", "gedik", "iş yatırım",
+)
+
+HIGH_IMPACT_REGEX = re.compile(
+    r"(?<![a-zçğıöşü0-9])("
+    r"tcmb|merkez bankası|faiz kararı|politika faizi|ppk|"
+    r"fed|fomc|ecb|avrupa merkez bankası|"
+    r"enflasyon|tüfe|üfe|tüik|"
+    r"spk|kap|devre kesici|yakın izleme|işlem yasağı|tedbir kararı|"
+    r"bedelsiz|temettü|bilanço|halka arz|rekor kırdı"
+    r")(?![a-zçğıöşü0-9])",
+    re.IGNORECASE,
+)
+
+MEDIUM_IMPACT_REGEX = re.compile(
+    r"(?<![a-zçğıöşü0-9])("
+    r"bist\s*100|borsa istanbul|dolar/tl|gram altın|ons altın|nasdaq|s&p\s*500|brent"
+    r")(?![a-zçğıöşü0-9])",
+    re.IGNORECASE,
+)
+
+_AMBIGUOUS_TICKER_WORDS = {
+    "ALTIN", "ARTI", "AYEN", "BAGFS", "BIST", "BORSA", "CEMA", "DOLAR", "ECB",
+    "EURO", "FED", "GUNDEM", "HEPS", "ISFIN", "KAP", "KASA", "LIDER", "NET",
+    "OTTO", "OZAT", "PARA", "SEKTOR", "SMART", "SON", "SPK", "TCMB", "TUKAS",
+    "UFUK", "USD", "EUR", "TRY", "YIL", "ABD", "ETF", "TL", "GSRAY", "FENER",
+    "BJKAS", "TSPOR",
+}
+
+_BRAND_TICKER_ALIASES = {
+    "türk hava yolları": "THYAO",
+    "thy": "THYAO",
+    "aselsan": "ASELS",
+    "tüpraş": "TUPRS",
+    "garanti": "GARAN",
+    "akbank": "AKBNK",
+    "iş bankası": "ISCTR",
+    "yapı kredi": "YKBNK",
+    "koç holding": "KCHOL",
+    "sabancı holding": "SAHOL",
+    "bim ": "BIMAS",
+    "ford otosan": "FROTO",
+    "şişecam": "SISE",
+    "ereğli": "EREGL",
+    "pegasus": "PGSUS",
+    "astor": "ASTOR",
+    "nvidia": "NVDA",
+    "apple": "AAPL",
+    "microsoft": "MSFT",
+    "tesla": "TSLA",
+    "amazon": "AMZN",
+    "alphabet": "GOOGL",
+    "palantir": "PLTR",
+}
+
+_KNOWN_TICKERS_CACHE: Optional[set[str]] = None
+
+
+def _load_known_tickers() -> set[str]:
+    global _KNOWN_TICKERS_CACHE
+    if _KNOWN_TICKERS_CACHE is not None:
+        return _KNOWN_TICKERS_CACHE
+    tickers = {
+        "NVDA", "AAPL", "MSFT", "TSLA", "GOOGL", "AMZN", "META", "AMD",
+        "AVGO", "ARM", "PLTR", "INTC", "NFLX", "UBER", "COIN", "SPCX",
+        "QQQ", "SPY", "VOO",
+    }
+    catalog_file = Path(__file__).resolve().parent / "data" / "bist_companies_v1.json"
+    if catalog_file.exists():
+        try:
+            data = json.loads(catalog_file.read_text(encoding="utf-8"))
+            for c in data.get("companies", []):
+                sym = str(c.get("symbol", "")).strip().upper()
+                if 4 <= len(sym) <= 6 and sym not in _AMBIGUOUS_TICKER_WORDS:
+                    tickers.add(sym)
+        except Exception:
+            pass
+    _KNOWN_TICKERS_CACHE = tickers
+    return tickers
+
+
+def get_source_tier(source: str) -> int:
+    low = (source or "").strip().replace("İ", "i").replace("I", "ı").lower()
+    if any(b in low for b in BLOCKED_SEO_SOURCES):
+        return 0
+    if any(t in low for t in TIER1_ECONOMY_SOURCES):
+        return 2
+    return 1
+
+
+def classify_impact_level(title: str) -> str:
+    if HIGH_IMPACT_REGEX.search(title):
+        return "high"
+    if MEDIUM_IMPACT_REGEX.search(title):
+        return "medium"
+    return "normal"
+
+
+def extract_related_tickers(title: str, summary: str = "") -> List[str]:
+    known = _load_known_tickers()
+    found: List[str] = []
+    combined_raw = f"{title} {summary}"
+    for tok in re.findall(r"\b[A-Z]{3,6}\b", combined_raw):
+        if tok in known and tok not in _AMBIGUOUS_TICKER_WORDS and tok not in found:
+            found.append(tok)
+    low = combined_raw.lower()
+    for alias, sym in _BRAND_TICKER_ALIASES.items():
+        if alias in low and sym not in found:
+            found.append(sym)
+    return found[:4]
+
 # Saf ekonomi & gündem RSS sorguları
 ECONOMY_FEEDS = [
     ("Borsa & KAP", "Borsa İstanbul OR BIST 100 OR KAP bildirimi when:2d"),
@@ -183,17 +303,26 @@ def fetch_google_news_rss(category: str, query: str, timeout: int = 12) -> List[
         explicit_source = (source_el.text or "").strip() if source_el is not None else ""
         title, source = clean_title_and_source(raw_title, explicit_source)
         title = sanitize_headline(title)
-        if not title or not link.startswith("http") or is_noise(title, source) or is_seo_clickbait_article(title):
+        if (
+            not title
+            or not link.startswith("http")
+            or is_noise(title, source)
+            or is_seo_clickbait_article(title)
+            or get_source_tier(source) == 0
+        ):
             continue
         item_id = hashlib.sha1(link.encode("utf-8")).hexdigest()[:12]
         items.append({
             "id": item_id,
             "title": title,
             "source": source,
+            "source_tier": get_source_tier(source),
             "url": link,
             "category": category,
             "published_at": parse_pub_date(pub_date),
             "is_breaking": is_breaking_headline(title),
+            "impact_level": classify_impact_level(title),
+            "related_tickers": extract_related_tickers(title),
         })
     return items
 
@@ -427,9 +556,18 @@ def generate_economy_feed(output_dir: Optional[Path] = None) -> Dict[str, Any]:
         except Exception:
             continue
 
-    all_articles.sort(key=lambda x: x["published_at"], reverse=True)
+    all_articles.sort(
+        key=lambda x: (x.get("published_at", ""), x.get("source_tier", 1)),
+        reverse=True,
+    )
     all_articles = _dedupe_stories(all_articles, min_shared=3)[:40]
     all_articles = batch_summarize_articles_with_gemini(all_articles, cached_summaries)
+    for a in all_articles:
+        a["related_tickers"] = extract_related_tickers(
+            a.get("title", ""), a.get("ai_summary", "")
+        )
+        a.setdefault("impact_level", classify_impact_level(a.get("title", "")))
+        a.setdefault("source_tier", get_source_tier(a.get("source", "")))
     trending = cluster_trending_topics(all_articles)
     trending = synthesize_clusters_with_gemini(trending)
     for c in trending:
@@ -453,6 +591,8 @@ def generate_economy_feed(output_dir: Optional[Path] = None) -> Dict[str, Any]:
             "source": a["source"],
             "category": a["category"],
             "ai_summary": a.get("ai_summary", ""),
+            "impact_level": a.get("impact_level", "normal"),
+            "related_tickers": a.get("related_tickers", []),
             "url": a["url"],
             "published_at": a["published_at"],
         })
