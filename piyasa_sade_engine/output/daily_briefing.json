@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T16:59:15.479798+00:00",
-  "istanbul_time": "30.11.2026 19:58",
+  "generated_at": "2026-11-30T18:00:34.465257+00:00",
+  "istanbul_time": "30.11.2026 21:00",
   "date": "30.11.2026",
   "market_status": "closed",
   "active_mode": "evening",
@@ -19,7 +19,7 @@
       "price": 10944.88,
       "previous_close": 10977.01,
       "change_percent": -0.29,
-      "as_of": "2026-11-30T16:58:47.736694+00:00"
+      "as_of": "2026-11-30T18:00:32.546459+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13763.81,
       "previous_close": 13763.83,
       "change_percent": -0.0,
-      "as_of": "2026-11-30T16:58:47.736694+00:00"
+      "as_of": "2026-11-30T18:00:32.546459+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 50.8074,
+      "price": 50.8065,
       "previous_close": 50.745,
       "change_percent": 0.12,
-      "as_of": "2026-11-30T16:58:47.736694+00:00"
+      "as_of": "2026-11-30T18:00:32.546459+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2654,
+      "price": 55.3081,
       "previous_close": 55.4944,
-      "change_percent": -0.41,
-      "as_of": "2026-11-30T16:58:47.736694+00:00"
+      "change_percent": -0.34,
+      "as_of": "2026-11-30T18:00:32.546459+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3652.0,
+      "price": 3662.7,
       "previous_close": 3668.5,
-      "change_percent": -0.45,
-      "as_of": "2026-11-30T16:58:47.736694+00:00"
+      "change_percent": -0.16,
+      "as_of": "2026-11-30T18:00:32.546459+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 5965.53,
+      "price": 5982.9,
       "previous_close": 5985.12,
-      "change_percent": -0.33,
-      "as_of": "2026-11-30T16:58:47.736694+00:00"
+      "change_percent": -0.04,
+      "as_of": "2026-11-30T18:00:32.546459+00:00"
     }
   },
   "morning": {
