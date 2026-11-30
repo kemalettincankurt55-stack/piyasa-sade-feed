@@ -63,19 +63,29 @@ BREAKING_REGEX = re.compile(
 
 SEO_CLICKBAIT_REGEX = re.compile(
     r"(ne zaman|saat kaçta|beklentisi|planı değişebilir|"
-    r"canlı altın fiyatları|altın fiyatları canlı|güncel tablo|anlık takip|"
-    r"işte çeyrek|işte güncel|çeyrek,\s*yarım|yarım,\s*tam|tam,\s*çeyrek|"
-    r"kaç tl oldu|kaç tl\?|ne kadar,|ne kadar oldu|"
+    r"canlı altın fiyatları|altın fiyatları canlı|güncel altın fiyatları|güncel tablo|anlık takip|"
+    r"işte çeyrek|işte güncel|çeyrek,\s*yarım|çeyrek ve yarım|yarım,\s*tam|tam,\s*çeyrek|"
+    r"kaç tl oldu|kaç tl\?|ne kadar,|ne kadar oldu|ne kadar\?|"
     r"en çok kaybettiren hisseler|en çok kazandıran hisseler|"
     r"bugün altın fiyatları|yükseliş sürecek mi)",
     re.IGNORECASE,
 )
 
+_KAP_CIRCUIT_RE = re.compile(
+    r"BISTECH\s+DEVRE\s+KESİCİ\s+UYGULAMASI\s*[—\-]+\s*([A-Z0-9]{3,6})",
+    re.IGNORECASE,
+)
+
 
 def sanitize_headline(title: str) -> str:
-    """Ham KAP *** yıldızlarını ve fazla boşlukları okunaklı hale getirir."""
+    """Ham KAP *** yıldızlarını, ALL-CAPS devre kesicileri ve fazla boşlukları okunaklı hale getirir."""
     cleaned = re.sub(r"\s*\*{2,}\s*", " — ", title).strip(" —-")
-    return " ".join(cleaned.split())
+    cleaned = " ".join(cleaned.split())
+    m = _KAP_CIRCUIT_RE.search(cleaned)
+    if m:
+        sym = m.group(1).upper()
+        return f"Borsa İstanbul: {sym} hissesinde devre kesici uygulandı"
+    return cleaned
 
 
 def is_seo_clickbait_article(title: str) -> bool:
