@@ -1,98 +1,98 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T07:45:55.810676+00:00",
-  "istanbul_time": "01.12.2026 10:45",
-  "date": "01.12.2026",
-  "market_status": "open",
+  "generated_at": "2026-12-02T05:01:18.418461+00:00",
+  "istanbul_time": "02.12.2026 08:01",
+  "date": "02.12.2026",
+  "market_status": "pre_market",
   "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 474,
-    "decliners": 115,
-    "unchanged": 36,
+    "advancers": 504,
+    "decliners": 105,
+    "unchanged": 16,
     "total": 625
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11127.08,
+      "price": 11140.63,
       "previous_close": 10944.88,
-      "change_percent": 1.66,
-      "as_of": "2026-12-01T07:45:30.383456+00:00"
+      "change_percent": 1.79,
+      "as_of": "2026-12-02T05:01:13.847549+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13989.6,
+      "price": 13983.85,
       "previous_close": 13763.81,
-      "change_percent": 1.64,
-      "as_of": "2026-12-01T07:45:30.383456+00:00"
+      "change_percent": 1.6,
+      "as_of": "2026-12-02T05:01:13.847549+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 50.8347,
-      "previous_close": 50.8104,
-      "change_percent": 0.05,
-      "as_of": "2026-12-01T07:45:30.383456+00:00"
+      "price": 50.8498,
+      "previous_close": 50.8431,
+      "change_percent": 0.01,
+      "as_of": "2026-12-02T05:01:13.847549+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.4921,
-      "previous_close": 55.3039,
-      "change_percent": 0.34,
-      "as_of": "2026-12-01T07:45:30.383456+00:00"
+      "price": 55.2774,
+      "previous_close": 55.1658,
+      "change_percent": 0.2,
+      "as_of": "2026-12-02T05:01:13.847549+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3669.4,
-      "previous_close": 3665.8,
-      "change_percent": 0.1,
-      "as_of": "2026-12-01T07:45:30.383456+00:00"
+      "price": 3629.2,
+      "previous_close": 3627.7,
+      "change_percent": 0.04,
+      "as_of": "2026-12-02T05:01:13.847549+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 5997.17,
-      "previous_close": 5988.42,
-      "change_percent": 0.15,
-      "as_of": "2026-12-01T07:45:30.383456+00:00"
+      "price": 5933.23,
+      "previous_close": 5930.0,
+      "change_percent": 0.05,
+      "as_of": "2026-12-02T05:01:13.847549+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-01",
+    "id": "morning-2026-12-02",
     "type": "morning",
-    "date": "01.12.2026",
+    "date": "02.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Piyasa Açılışına 30 dk: Enflasyon ve GSYH Bekleniyor",
-    "headline": "BIST 100 dün düşüşle kapanırken, güne yükselişle başladı; gözler enflasyon ve büyüme verilerinde.",
-    "notification_body": "BIST 100 dün düşüşle kapansa da güne yükselişle başladı. Bugün yurt içinde Kasım ayı enflasyon ve GSYH verileri, küreselde ise Fed endişeleri ve ABD istihdam verileri takip edilecek.",
+    "title": "☀️ Güne Başlarken: Piyasalar ve Gündem",
+    "headline": "Borsa İstanbul önceki günü yükselişle tamamlarken, gözler enflasyon ve küresel merkez bankalarına çevrildi.",
+    "notification_body": "BIST 100 önceki günü %1,79 artışla kapattı. Bugün TÜİK enflasyon verileri ve küresel gelişmeler takip ediliyor.",
     "bullets": [
-      "Kasım ayı enflasyon verisi bugün açıklanacak, piyasaların ve memur/emekli zammının seyrini etkileyebilir.",
-      "Türkiye büyüme verileri (GSYH) yakından izlenecek, Dolar/TL ve TCMB'nin likidite adımları üzerindeki etkisi takip ediliyor.",
-      "Küresel piyasalarda Fed'in faiz politikalarına ilişkin endişeler sürerken, ABD istihdam verileri piyasaların yönünü belirleyebilir.",
-      "SPK, beş hissedeki işlemler nedeniyle 101 kişi ve 5 şirket hakkında suç duyurusunda bulunarak iki yıl işlem yasağı getirdi.",
-      "Borsa İstanbul'da MAGEN hissesinde devre kesici uygulandı, TRHOL hisseleri ise işleme kapatıldı."
+      "Önceki işlem gününde BIST 100 endeksi %1,79 yükselerek 11.140,63 puandan kapanış gerçekleştirdi.",
+      "Dolar/TL 50,84 seviyesinde yatay seyrederken, Gram Altın 5.933 TL civarında işlem görüyor.",
+      "TÜİK tarafından açıklanacak kasım ayı enflasyon verileri ve 5 aylık enflasyon farkı bekleniyor.",
+      "Küresel piyasalarda Fed'in ve diğer merkez bankalarının yılın son faiz kararları ile enflasyonist gelişmeler izleniyor.",
+      "SPK'nın son haftalarda açıkladığı fon güncellemeleri ve tedbir kararları piyasanın gündemindeki maddeler arasında yer alıyor."
     ],
     "ai_generated": true
   },
   "evening": {
-    "id": "evening-2026-12-01",
+    "id": "evening-2026-12-02",
     "type": "evening",
-    "date": "01.12.2026",
+    "date": "02.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: BIST 100 Yükselişle Kapandı",
-    "headline": "BIST 100 günü güçlü yükselişle tamamlarken, piyasa genelinde alıcılı seyir hakimdi.",
-    "notification_body": "BIST 100 endeksi günü %1,66 yükselişle tamamladı. Piyasa genelinde 474 hisse değer kazanırken, SPK'dan gelen kararlar ve küresel gelişmeler takip edildi.",
+    "title": "🌙 Borsa Kapanış Özeti: 2 Aralık 2026",
+    "headline": "Borsa İstanbul pozitif seyrini sürdürürken, piyasa geneline alıcılı görünüm hakim oldu.",
+    "notification_body": "BIST 100 %1,79 artışla 11.140 puandan kapandı. 504 hisse değer kazanırken, 105 hisse geriledi.",
     "bullets": [
-      "BIST 100 endeksi günü %1,66 yükselişle 11127,08 puandan tamamladı; piyasa genelinde 474 hisse değer kazanırken, 115 hisse düşüş yaşadı.",
-      "Dolar/TL 50,83 seviyesinde yatay seyrederken, Gram Altın hafif yükselişle 5997 TL civarında işlem gördü.",
-      "Günün en çok yükselenleri arasında POLHO ve GZNMI gibi hisseler yer alırken, SEKUR ve UFUK en çok düşenler arasında öne çıktı.",
-      "SPK'nın beş hissedeki işlemler nedeniyle 101 kişi ve 5 şirket hakkında suç duyurusunda bulunması ve işlem yasakları piyasada yankı buldu.",
-      "Küresel piyasalarda Fed endişeleri sürse de, genel bir toparlanma eğilimi Borsa İstanbul'daki pozitif seyre katkı sağlamış olabilir."
+      "Bugün Borsa İstanbul'da taranan 625 hissenin 504'ü yükselirken, 105 hisse düştü ve 16 hisse yatay kaldı.",
+      "BIST 100 endeksi günü %1,79 artışla 11.140,63 puandan, BIST 30 endeksi ise %1,60 yükselişle 13.983,85 puandan tamamladı.",
+      "Dolar/TL 50,84 seviyesinde yatay bir değişim (%0,01) gösterirken, Gram Altın 5.933,23 TL seviyesinde yatay seyretti.",
+      "Günlük bazda en çok yükselen hisseler arasında PKENT, POLHO, DSTKF, BRLSM ve MACKO yer alırken, SEKUR, UFUK, BSOKE, GUNDG ve TRHOL en çok düşenler arasında sıralandı.",
+      "Piyasalardaki genel alıcılı hava, KAP'ta yer alan şirket hareketleri ve dönemsel veri akışlarıyla birlikte takip edildi."
     ],
     "ai_generated": true
   }
