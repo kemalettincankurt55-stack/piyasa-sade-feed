@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T14:27:03.911100+00:00",
-  "istanbul_time": "06.12.2026 17:27",
-  "date": "06.12.2026",
-  "market_status": "weekend",
+  "generated_at": "2026-12-06T22:05:42.694957+00:00",
+  "istanbul_time": "07.12.2026 01:05",
+  "date": "07.12.2026",
+  "market_status": "closed",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
@@ -19,7 +19,7 @@
       "price": 10922.46,
       "previous_close": 10888.2,
       "change_percent": 0.31,
-      "as_of": "2026-12-06T14:27:02.584625+00:00"
+      "as_of": "2026-12-06T22:05:38.438969+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,73 +27,73 @@
       "price": 13719.64,
       "previous_close": 13665.19,
       "change_percent": 0.4,
-      "as_of": "2026-12-06T14:27:02.584625+00:00"
+      "as_of": "2026-12-06T22:05:38.438969+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 50.9624,
+      "price": 50.9993,
       "previous_close": 50.9235,
-      "change_percent": 0.08,
-      "as_of": "2026-12-06T14:27:02.584625+00:00"
+      "change_percent": 0.15,
+      "as_of": "2026-12-06T22:05:38.438969+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1637,
+      "price": 55.194,
       "previous_close": 55.1503,
-      "change_percent": 0.02,
-      "as_of": "2026-12-06T14:27:02.584625+00:00"
+      "change_percent": 0.08,
+      "as_of": "2026-12-06T22:05:38.438969+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
       "price": 3783.3,
-      "previous_close": 3770.9,
-      "change_percent": 0.33,
-      "as_of": "2026-12-06T14:27:02.584625+00:00"
+      "previous_close": 3783.3,
+      "change_percent": 0.0,
+      "as_of": "2026-12-06T22:05:38.438969+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6198.86,
-      "previous_close": 6173.83,
-      "change_percent": 0.41,
-      "as_of": "2026-12-06T14:27:02.584625+00:00"
+      "price": 6203.35,
+      "previous_close": 6194.13,
+      "change_percent": 0.15,
+      "as_of": "2026-12-06T22:05:38.438969+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-06",
+    "id": "morning-2026-12-07",
     "type": "morning",
-    "date": "06.12.2026",
-    "ready_at_tr": "kapali",
-    "title": "📅 Hafta Sonu Piyasa Özeti • 06.12.2026",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seans ve ekonomi gündemi (06.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10922.46 (+%0.31). Döviz ve emtia görünümü: Dolar/TL 50.9624 (+%0.08) · Gram Altın 6198.86 TL (+%0.41).",
+    "date": "07.12.2026",
+    "ready_at_tr": "09:30",
+    "title": "☀️ Güne Başlarken: Piyasalar ve Gündem",
+    "headline": "BIST 100 güne artıyla başlarken, iç ve dış piyasaların odağında merkez bankalarının faiz kararları yer alıyor.",
+    "notification_body": "BIST 100 geçtiğimiz işlem gününü %0,31 yükselişle 10.922 puandan tamamlarken, yeni günde merkez bankaları gündemi takip ediliyor.",
     "bullets": [
-      "Son işlem gününde BIST 100 10922.46 (+%0.31) seviyesinden kapandı; 625 ana hisseden 188 hisse artıda, 397 hisse ekside yer aldı.",
-      "Döviz ve emtia görünümü: Dolar/TL 50.9624 (+%0.08) · Gram Altın 6198.86 TL (+%0.41).",
-      "Gündem başlığı: Borsa İstanbul'un En Değerli 20 Şirketi (2026 Güncel).",
-      "Gündem başlığı: Yardeni'den Wall Street tahmini: Yıl sonu rallisi sınırlı kalacak, 2027'de yeni zirveler görülecek.",
-      "Gündem başlığı: Borsa İstanbul'da En Çok Kaybettiren 15 Hisse (Yıllık Analiz)."
+      "Önceki işlem gününde BIST 100 endeksi %0,31 değer kazanarak 10.922,46 puana yükselirken, BIST 30 endeksi de %0,4 artışla 13.719,64 seviyesinden kapandı.",
+      "Döviz tarafında Dolar/TL 50,9993 (%0,15), Euro/TL ise 55,1940 (%0,08) seviyelerinde işlem görürken; Gram Altın 6.203,35 TL'den alıcı buldu.",
+      "Bu hafta piyasaların en önemli gündem maddesini TCMB ve Fed'in yılın son faiz kararları ile perşembe günü açıklanacak kritik gelişmeler oluşturuyor.",
+      "ABD'den gelen Trump'ın faiz indirimi çağrıları ve küresel piyasalardaki merkez bankası beklentileri yakından izleniyor.",
+      "Aralık 2026 temettü listeleri, bedelli sermaye artırımı yapacak şirketler ve SPK başvurusunda bulunan hisselerdeki gelişmeler KAP gündeminde yer alıyor."
     ],
-    "ai_generated": false
+    "ai_generated": true
   },
   "evening": {
-    "id": "evening-2026-12-06",
+    "id": "evening-2026-12-07",
     "type": "evening",
-    "date": "06.12.2026",
-    "ready_at_tr": "kapali",
-    "title": "📊 Son İşlem Günü Özeti • BIST 100 10922.46 (+%0.31)",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seansta 188 yükselen, 397 düşen (06.12.2026)",
-    "notification_body": "BIST 100 10922.46 (+%0.31). 625 ana BIST hissesinden 397 tanesi düşüşte, 188 tanesi yükselişte kapattı.",
+    "date": "07.12.2026",
+    "ready_at_tr": "18:25",
+    "title": "🌙 Akşam Kapanışı: Borsa İstanbul Raporu",
+    "headline": "BIST 100 günü sınırlı bir yükselişle tamamlarken, piyasa genelinde düşüş ağırlıklı bir seyir izlendi.",
+    "notification_body": "BIST 100 %0,31 artışla 10.922 puandan kapanırken, taranan 625 hissenin 397'si değer kaybetti, 188'i ise yükseldi.",
     "bullets": [
-      "Taranan 625 ana BIST hissesinden 188 tanesi son işlem gününü yükselişle, 397 tanesi düşüşle tamamladı.",
-      "BIST 100 10922.46 (+%0.31) · Dolar/TL 50.9624 (+%0.08) · Gram Altın 6198.86 TL (+%0.41).",
-      "Son seansta öne çıkan yükselenler: MAKTK (+%10.00), INTEK (+%10.00), ACSEL (+%10.00).",
-      "Satış baskısının yoğunlaştığı hisseler: GUNDG (-%10.00), DUNYH (-%9.99), DSTKF (-%9.99).",
-      "Öne çıkan ekonomi başlığı: Borsa İstanbul'un En Değerli 20 Şirketi (2026 Güncel)."
+      "Borsa İstanbul'da bugün taranan 625 hisseden 188'i yükseliş kaydederken, 397 hisse düştü, 40 hisse ise yatay seyretti.",
+      "BIST 100 endeksi günü %0,31 artışla 10.922,46 puandan tamamlarken, Dolar/TL 50,99 ve Gram Altın 6.203 TL seviyelerinde yatay-pozitif bir hareket sergiledi.",
+      "Günün en çok yükselen hisseleri arasında %10'luk artışlarla MAKTK, INTEK ve ACSEL öne çıkarken; GUNDG, DUNYH ve DSTKF en çok düşenler arasında yer aldı.",
+      "Piyasa genelindeki satıcılı seyre rağmen THYAO, TUPRS ve ASTOR gibi büyük şirketlere yüklü para girişi olduğu görüldü.",
+      "Haftalık ajandada yer alan merkez bankası faiz kararları, enflasyon beklentileri ve Borsa İstanbul'daki 45 hisseye gelen tedbir kararları yatırımcıların takip ettiği ana başlıklar oldu."
     ],
-    "ai_generated": false
+    "ai_generated": true
   }
 }
