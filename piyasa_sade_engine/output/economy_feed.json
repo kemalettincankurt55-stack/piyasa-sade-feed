@@ -1,75 +1,75 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T05:41:41.215120+00:00",
+  "generated_at": "2026-12-08T17:14:10.885773+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
-      "id": "cluster-d87b014f1dab",
-      "headline": "Kıymetli Madenlerde Fiyat Hareketliliği Sürüyor",
-      "category": "Altın & Döviz",
-      "is_breaking": false,
-      "source_count": 2,
+      "id": "cluster-c1b1a47c74ee",
+      "headline": "Borsa İstanbul günü düşüşle kapattı: Altın yükseldi",
+      "category": "Borsa & KAP",
+      "is_breaking": true,
+      "source_count": 5,
       "sources": [
-        {
-          "name": "CNBC-e",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2ZGZHhrNmduRG9KNUM0S2xCSWM2Q0pQRWp5SFZ1UTgxQl9CYml6eVFQOWtFUUQ2R2VwSDBTcE9YLUJISy1pUGkySjJoWEQzRkxfWVRlQi0wMERhVlNvWVRjcElnNGNySlFYRDFSZHk5WGZZRC1LMXlhMFJsXzVRcXJjcEtvdkl4Z3pQcWtMQTVjRzVMT2E3R1RQNEtZU0Z2VkQ0SjMzVjBLeXhoS0NzYzU1aVlhLTA?oc=5"
-        },
-        {
-          "name": "Bigpara",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaldiMTRFdllpZGFUMS14anBpNlZNQnJtdGN4dm93VlZucmNwM3BBelpFZjEydG1ZU3paWF9kMGp2MGl4U2twMUxmNGZXRF9xUm9kWGgyUFdFLVJuUW1CLWNGYy0wUk9GTmpQR2l3bk04c1ZiZTlwMmhZX3RHdHBnOFdWQ180LVhGaEVkanRMeFBYMjhPY3ZZdFF4VWRBbHpRS2xRTm43ZVk1bU94VWlzVGI3Y3U2UGhP?oc=5"
-        }
-      ],
-      "published_at": "2026-12-08T04:59:28+00:00",
-      "bullets": [
-        "Fed kararları ve enflasyon verileri ekseninde altın ve gümüş fiyatlarında dalgalı bir seyir izlenmektedir.",
-        "Yaşanan bu gelişmelerin piyasalardaki risk algısını ve yatırımcıların varlık dağılımı tercihlerini etkilemesi beklenmektedir."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-7e812e91cf4e",
-      "headline": "Küresel Piyasalar ve Borsa Gündemi",
-      "category": "Altın & Döviz",
-      "is_breaking": false,
-      "source_count": 3,
-      "sources": [
-        {
-          "name": "Ekonomim",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZDlSRzJyUm1CMjRRZDVxU01veGxiY2hrS1BuRi1UcVJWSjdpbmRsVnZvM1ZXQ0ctQTBJenlWSmdaRVQ4SEVPN2hteTh4ZVR5Q2UtMnZ3U2dXSVAwaFdpbUt4U0l3NThPdlgtTHBONWZndHVuWDFXVWc2MnBNM2t4X1draTJXY21lRzc1UTdNVmU4OEJBNWZ3TzlFM0FraTBuVGdkMjBBX0NhYlpydnRkYjBWYkdIcHY0Wks3SUQ5UVFsZGdRemRRVTJGSE41RkJTeWJXZWhQQ3E?oc=5"
-        },
-        {
-          "name": "Foreks.com",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQVcwRjd3bWhISTM3NUFzSUZiT0twQ0tvRmU1dy1vLTFkR0wtT3ljSll2QUpHM0o1ZVRPYkVpN1RWM2kyd1lrTXRoeG5zS19rN3RTNE9ZVDVCZmFkV1NiNnRLR1dkcWd4ajZyLV9YdW9aRFVIWmNHeUpvSHhlc1l1clNtVE1iYzQ3SlhIM0hNeFJMQWVoSjBhTVI3UzFGb1NYeTVhOVlZMHlURTFYZDRCbG9nTXZCekRxQmhNc0todDRZQzk3MDRmMGl3R3FjbHhsaWc?oc=5"
-        },
         {
           "name": "Manşet Haber",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFEwNnFnNk9JVVFCUGttQUNmc09sZG9zdkVtRzRsV2ZOVmN4UmFCZVBKVE9fbWJHZnJITXlFS05fRnNFdG9VMW5BOGRKTU9aZWxxbE9COGZNU2lqRF96ZEZXNXpyN1owVnkzTlE2bU9VR2p6UUlhYldwOG5PQjdFekc1Qmt1Q2ppakE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWo5ZFB6RXdUYVRoX1JNMl9vSi1VRVlmT2ZRVWNVdDhTWXMyZ0t2SDU3UnRBUUZaWDFNSFJ1UThqWjBzbG5LSmtjQ3NsODBrSC1mQUd1bXdpMF90cXBmXzU4azVqazQ1a2pBUHU4X1BwNHpPWEhMVml4dUtQaUtpNGJhdmp5bDhqbGxv?oc=5"
+        },
+        {
+          "name": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRm5Kc3VsbDhTd2hqTjY1Szd0VmRqUm9TZVpIeXNVV2hkM1kyRV90Wk1SUDZncmpSRHdUejVhcGtUaUxXU1FXQThFeGdyaEhad3pGNHZuQk1FYzI5emEtcHl2X2E0Yk1MTl9iMWozR1lUeFE4WU9oU2NiSm14SzFWSGtkblFwcEszcV9BWlRzcEg2WFRJ?oc=5"
+        },
+        {
+          "name": "Konya Şehir Haberleri",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNUwwYVNoM2hnN05Rd0tJSXdHWjZuc2dVUUp1YUg2QWlZa2loZUNiOXAyYUowMTFXSGU5dzM0TUt6azJxUWlaZHNzTmphVzBJSE12T0JQSHl2OFRMTUZhZFhLa0VnN2VodlRPbU5XRHVZdUFpdFdlQkJ5Vk96VWpqRWJfbHltWFdtTHFzNlJpZFRxaUkxMGZNS1JMWTJpWS1QaG5XSXJFVdIBrAFBVV95cUxQTVhMbFU2MGNPMkVWU1E5ZTJzQl95bDByRTYwZEFnOW1iVzRaUVRYdDdOdHFBNzBxcVZpZFdocThxa3NYaWtHUzZJTF8wTVVYNndROUJvS09NbUFJdmJpQThSeGNuZnhXTjcySmhHZmh5bnlGdUhJQk9UY0NCcHFkOXJLTWxvbld1Q1ZrVzk2TnBDRkZPSkw0WUxUUjNQSkhlTTQzaGJ4UVpES0hs?oc=5"
+        },
+        {
+          "name": "Finans Hattı",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04V0NmNHRWUUZZVGNScGQ2ZnZmUmJxTjRpWHM2RExqclRIZExNYUp0Yi1CbXNWam5ZZ0htRElDTWFuNDJyMHl0ek5FUS1VOGVKQlFWUDY5TEZWVXVmcWZkYlU5RFp6dzBvbldZX2RYdw?oc=5"
         }
       ],
-      "published_at": "2026-12-08T04:12:00+00:00",
+      "published_at": "2026-12-08T15:47:00+00:00",
       "bullets": [
-        "Haftanın açılışında küresel borsalarda Fed toplantısı öncesi satış baskısı görülürken, BIST 100 endeksindeki hareketlilik ve güncel altın satış fiyatları yatırımcıların odağında yer alıyor.",
-        "Piyasalardaki bu gelişmeler, yatırımcıların risk iştahını ve fiyatlama davranışlarını yakından izlemesine neden olmaktadır."
+        "5 farklı ekonomi kaynağında öne çıkan başlık.",
+        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
+      ],
+      "ai_synthesized": false
+    },
+    {
+      "id": "cluster-ef9355201857",
+      "headline": "Altın ve Döviz Piyasalarında Kritik Gelişmeler",
+      "category": "Makro & TCMB",
+      "is_breaking": false,
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "Gazete Vatan",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSUZFRFJxZ1ZORm5JdzM4eXl6RzlObk5oQWZScDJqOWtTS3pEaDlUdVN4WTFZTVlSVU43LVh4bGM4VDhveFN3bWRnbGstUFUwaHh0NmtXZzB1ZlBtd2JmUmU2ZTRZUXJuMGpQaVNORDlEc3cxdkpDQVgtTjRUYjY2Z3lnWHU0ekV2OTNTNDFUZVM5SF9faURPRXNWX2pQdjJISFZWYWE1S1lSVEE2S01zSlhxZEZIeUtXSTEzVTl0bDJ4blFtZlZaS09PUU8yU09rWmM0S3pOQQ?oc=5"
+        }
+      ],
+      "published_at": "2026-12-08T14:20:00+00:00",
+      "bullets": [
+        "Küresel piyasalarda yaklaşan ekonomik veriler ve uluslararası bankaların 2027 yılı altın fiyatı öngörüleri yatırımcıların odağına yerleşti.",
+        "Söz konusu gelişmelerin piyasalarda oynaklığı artırabileceği ve varlık fiyatlarında dönemsel dalgalanmalara yol açabileceği değerlendirilmektedir."
       ],
       "ai_synthesized": true
     },
     {
-      "id": "cluster-f7a0d2e02540",
-      "headline": "Borsa İstanbul’da 26 Şirketten Pay Geri Alım Hamlesi",
-      "category": "Borsa & KAP",
+      "id": "cluster-a0e9008e43d1",
+      "headline": "Fed kararı yarın açıklanacak: Aralık ve 2027 için faiz beklentileri",
+      "category": "Makro & TCMB",
       "is_breaking": false,
       "source_count": 2,
       "sources": [
         {
-          "name": "Finans Hattı",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZkhwOWlhX05PR2dNWjJKbkNUQU5xcmI1WmxEU2M4RlVISXVQZEsyd1Zzc04zdTdKeXhtYVZUemVEcmwwLTcyVlA5WUJkdWpjZlJSaURiOWVJWVFBdzlrOWtsMjJCb0VDQ18teGpsNTcyd1FNaHhaU1FkUHYteVRNdmdB?oc=5"
+          "name": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0NfUnV2WXVoZnFMbkdnLUhyRkZ1a2tPb1RmQVlsaC1iUzFwQmxGOUFJUWFQdzZxT2ZYWUpSWnVVa1pub29ITlNZT0dhWnEyUkVtOTgwQVhVY0FzdlYzdUNaVEUyVi1xRlFORjUwaGN2dF8tb3ZtRzdQUjd5NUZjQVBFcXg3M2RrTG56b0xEWTg?oc=5"
         },
         {
-          "name": "Borsa Gundem",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2V194NUwyQ2UwYzQyX29hSUlJYW5ZUFNpa3VRV0JNa1dhcWZlT3Zvb2VleW9FN0dmRHBFal9GY3V1S3FycG1qSEdPaEQycVZZcS1kcmpMZ2tlUEV5ZHdFbGl6QU9QSTJ3RzdYNldDMlhqQ2taVlgwVWNmWQ?oc=5"
+          "name": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcngxNDZkLTl1SXN0bnZHRUktZFR4WjVXSFVaWjBKVE9HNGVZR3lJb2R4ODZEeEdoYjVacl9vR2FCaHVtN2xoVGt5M2FOWTR2NlVwcHlKcmlLMlNJbkZKOGJ5aUFIbWJuWDY1Zmg5ZVNnY1FuQmkwZlAyZWo4XzkyM01VZHFxQTdEUkRaUA?oc=5"
         }
       ],
-      "published_at": "2026-12-07T18:10:38+00:00",
+      "published_at": "2026-12-08T14:14:25+00:00",
       "bullets": [
         "2 farklı ekonomi kaynağında öne çıkan başlık.",
         "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
@@ -77,49 +77,272 @@
       "ai_synthesized": false
     },
     {
-      "id": "cluster-75d160bfd188",
-      "headline": "Borsa Günü Düşüşle Kapattı",
-      "category": "Borsa & KAP",
-      "is_breaking": true,
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDV0V25ibDJhS1pwX3htN19PNWcwTmFHVFdyamR5NHBNaU1KVVRaU29feWF5b1dBdDFBSld4VXRhalEwSE1YMnVQMU9VcEVudkdlSGtaTmhwLUwtcjhhdmU3aG9OeVA4TDZDVUZ3TDJVVmhUVHJ3RHpvelNlNnlyRlRxdG1lM0RYd1dRclJwRU5XMFlfdlk0?oc=5"
-        }
-      ],
-      "published_at": "2026-12-07T15:39:05+00:00",
-      "bullets": [
-        "Borsa İstanbul'da BIST 100 endeksi seansı satıcılı bir seyirle tamamladı.",
-        "Piyasadaki bu hareketlilik, yatırımcıların risk iştahını ve endeksin teknik seviyelerini yakından izlemesine neden olmaktadır."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-e689e876637c",
-      "headline": "Merkez Bankalarının Faiz Kararları Bekleniyor",
+      "id": "cluster-735d76e7edaf",
+      "headline": "Merkez Bankası'ndan faiz indirimi bekleyenlere kötü haber: Yabancı bankalar tarih verdi",
       "category": "Makro & TCMB",
       "is_breaking": false,
       "source_count": 2,
       "sources": [
         {
-          "name": "Platin Dergisi",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3dnRFJLMVVISDJsZUVvM0FMZGVYTzN5d3kxSkhjV0M2OTlOaUsxeDZST3ZxeXd4WnJPWG92c0hJZnoxZDJUek80bnlCWjZKM1dDUi1jTWp2NngzVVIzcHpCT21KNWF4UTNYaFV0TnpBMWpESmxLb3lzRzIxa2JNeXZJendRSEt4eGhCaUViaVhSS19XbUhua3dlNjI4aE5IWmhWYlp2RFZhcjdKblkycTFjS0g?oc=5"
+          "name": "12punto",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2NSaklkRXE3VlFQZVlDMlRQR2tiWUdzQXhBOTdtU2xjTG43UXZ3M3lPMEVlOXAxTlFLWW9OM2ZZekVmVTJMRFNGYWpJYXRhckNNdEd1dy1QM3lWWjdBRzE0aThZZ3JJaUpYZ3VDcGRlS250VHREeU9TaEhrSkJ3R1JXdlZqYkhkQXVJSkltNWRfc1FwRDA5Q2xRY3luaklxQUd4dG1rZXdWMzBhc0NYQ2V1T3pSUHY1MzE4Z1FvOEk?oc=5"
         },
         {
-          "name": "Sabah",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTFMdU9hRm82eUYzcy1ralVMVXBacEdDLUZlc3FnLVBwRC1nUngxVU1udkU3SEowS1lUMGtTMHFnYUlKZmpFV1J1bWpDTzZ6R2R5M0o0aG5rVVVQWGtnNFp6LThrVm9YWFdBSEYwMW1Ed0NUclRuU2hVakRlVFB1ZnpWTWJGVGtoV3NqOVJCa2dlZm1vT2pFRnREQWhqMHRWQl9xRmNxQkhhbGdEbWtuX3NoUFBNMmptTUxBZDNyQmNmQl9lOFHSAcgBQVVfeXFMUDV5cTFtTHBzaGJ5Rjc0LXNyalBjUHFMOFAxaXd0dTR5clJLRTV4c2o4Vm1CdDNRbnZsMGxoNl9ld2JzVjA2QW5Ja1FpZTd3cWFYT3FDQzdQUGV4VXFYSWV6UGZMdHotWkxJUFR5aEtYRTByRE9wNzlJXzRFLUwzbE00SEJvMW91Nnd5akh6OGx2b29lZF9XUGZtX0l0dFNwMEl3YTNsRkVnWGMyQ0xBNTlXZExLY1B1cnoyOTFSa280LTlPUjREV1I?oc=5"
+          "name": "CNN Türk",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM1lBYWI5a1o0Q05OUjZ4WC12Rkw3VVZDUFZDQ2stZEJtV1ZuQ1F2QzMyQmMzX0wyZS1NRjMxMjF4TV9Dc1F6SC05R0k2RmVYUm16MDJzZEM3Q0UzODRSeFhuVUNzaW5jTG5aSGZPS3NLSXU2VzVFdHQ3Vl85SEgzeVBCWENDcWd4dmJkeDRqNVVHN0NvSld0elFnNVFpbnVEV3F4aWdSSUY0MHZQNWtFaDBkVkpzQQ?oc=5"
         }
       ],
-      "published_at": "2026-12-07T12:17:06+00:00",
+      "published_at": "2026-12-08T07:21:00+00:00",
       "bullets": [
-        "Türkiye Cumhuriyet Merkez Bankası bu hafta yılın son faiz kararını açıklayacak.",
-        "Karar süreçlerinin piyasalardaki fiyatlamalar üzerinde yön belirleyici olması beklenmektedir."
+        "2 farklı ekonomi kaynağında öne çıkan başlık.",
+        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
       ],
-      "ai_synthesized": true
+      "ai_synthesized": false
     }
   ],
   "articles": [
+    {
+      "id": "72508b490869",
+      "title": "8 Aralık 2026 Piyasa Kapanışı: BIST 100 %0,25 düştü, dolar 51,0402 ₺, gram altın 6.226 ₺",
+      "source": "Aposto",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hSUNDX1M4dUp5Y3lJVjdDSXBXVmdZMkFya1FlTGNpcHVZMGtIU3hjM0RJb2ZUM1c5d1NVRFlTV2dZOUdpQ0Nsb2ktRDdBcjE5QXczb1ZkdmtIUGM?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-12-08T17:07:20+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": []
+    },
+    {
+      "id": "35eff726aa98",
+      "title": "Wall Street'te Nvidia depremi sürüyor",
+      "source": "Para Analiz",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1Z0l4VllDcmZoak05WU1vckJfbng1REliYVhvOHd6U1JUYUszUzRTWEUyamFTWnlsLU9QbWljQlRzX0tnY21Pb3haVkhWZ0V5SGl5ZmtRc1pYWW5RWXJzbUJXWEItZG12TWluaHNJVmNLWlZsOTJFaGxEaGhxQQ?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-08T16:23:26+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "id": "c1b1a47c74ee",
+      "title": "Borsa İstanbul günü düşüşle kapattı: Altın yükseldi",
+      "source": "Manşet Haber",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWo5ZFB6RXdUYVRoX1JNMl9vSi1VRVlmT2ZRVWNVdDhTWXMyZ0t2SDU3UnRBUUZaWDFNSFJ1UThqWjBzbG5LSmtjQ3NsODBrSC1mQUd1bXdpMF90cXBmXzU4azVqazQ1a2pBUHU4X1BwNHpPWEhMVml4dUtQaUtpNGJhdmp5bDhqbGxv?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-08T15:47:00+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": []
+    },
+    {
+      "id": "aa512f6c525d",
+      "title": "KAP — BORSA İSTANBUL A.Ş. — İşlem İptali",
+      "source": "Yeni Şafak",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRm5Kc3VsbDhTd2hqTjY1Szd0VmRqUm9TZVpIeXNVV2hkM1kyRV90Wk1SUDZncmpSRHdUejVhcGtUaUxXU1FXQThFeGdyaEhad3pGNHZuQk1FYzI5emEtcHl2X2E0Yk1MTl9iMWozR1lUeFE4WU9oU2NiSm14SzFWSGtkblFwcEszcV9BWlRzcEg2WFRJ?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-08T14:41:00+00:00",
+      "is_breaking": true,
+      "impact_level": "high",
+      "related_tickers": []
+    },
+    {
+      "id": "ef9355201857",
+      "title": "ALTIN VE DOLAR İÇİN KRİTİK 48 SAAT! Peş peşe 3 önemli açıklama yapılacak: Piyasaları neler bekliyor?",
+      "source": "Gazete Vatan",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSUZFRFJxZ1ZORm5JdzM4eXl6RzlObk5oQWZScDJqOWtTS3pEaDlUdVN4WTFZTVlSVU43LVh4bGM4VDhveFN3bWRnbGstUFUwaHh0NmtXZzB1ZlBtd2JmUmU2ZTRZUXJuMGpQaVNORDlEc3cxdkpDQVgtTjRUYjY2Z3lnWHU0ekV2OTNTNDFUZVM5SF9faURPRXNWX2pQdjJISFZWYWE1S1lSVEE2S01zSlhxZEZIeUtXSTEzVTl0bDJ4blFtZlZaS09PUU8yU09rWmM0S3pOQQ?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-08T14:20:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": []
+    },
+    {
+      "id": "a0e9008e43d1",
+      "title": "Fed kararı yarın açıklanacak: Aralık ve 2027 için faiz beklentileri",
+      "source": "Paratic Haber",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0NfUnV2WXVoZnFMbkdnLUhyRkZ1a2tPb1RmQVlsaC1iUzFwQmxGOUFJUWFQdzZxT2ZYWUpSWnVVa1pub29ITlNZT0dhWnEyUkVtOTgwQVhVY0FzdlYzdUNaVEUyVi1xRlFORjUwaGN2dF8tb3ZtRzdQUjd5NUZjQVBFcXg3M2RrTG56b0xEWTg?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-08T14:14:25+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": []
+    },
+    {
+      "id": "e00bd7633e1d",
+      "title": "2027 ALTIN FİYATLARI TAHMİNİ! Dev bankalardan peş peşe açıklamalar: 2027'de altın yükselecek mi?",
+      "source": "Gazete Vatan",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdEYzQ2VKeU9YSkpIVDU4a2N2MF96X24zdVhCZE4wcTVuWmVFQXZ0bUdHcUg1TXA4WHhjZG5WTEx3WlZxVndKVVZRTV9Va0xKb1pyOXVDZzVkYlJ4UW04OEhtRk1sNVNLLW9yUm00UFA2dXJYbmJZSGVQY0h5RnZGdDlaczdURFVPc3AzZGFXX1o3T2RBZWEyYkxneVpObVJHeWpNdWxSN2NveEpnSXVvUlpZSXVBTWNTeXNzdk9keG9uLTRjV2xicm9nUU9vZjRu?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-12-08T13:20:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": []
+    },
+    {
+      "id": "4b27fbd1916a",
+      "title": "Borsa İstanbul’da düşüş sürüyor! BIST 100 son 13 ayın dibinde",
+      "source": "Konya Şehir Haberleri",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNUwwYVNoM2hnN05Rd0tJSXdHWjZuc2dVUUp1YUg2QWlZa2loZUNiOXAyYUowMTFXSGU5dzM0TUt6azJxUWlaZHNzTmphVzBJSE12T0JQSHl2OFRMTUZhZFhLa0VnN2VodlRPbU5XRHVZdUFpdFdlQkJ5Vk96VWpqRWJfbHltWFdtTHFzNlJpZFRxaUkxMGZNS1JMWTJpWS1QaG5XSXJFVdIBrAFBVV95cUxQTVhMbFU2MGNPMkVWU1E5ZTJzQl95bDByRTYwZEFnOW1iVzRaUVRYdDdOdHFBNzBxcVZpZFdocThxa3NYaWtHUzZJTF8wTVVYNndROUJvS09NbUFJdmJpQThSeGNuZnhXTjcySmhHZmh5bnlGdUhJQk9UY0NCcHFkOXJLTWxvbld1Q1ZrVzk2TnBDRkZPSkw0WUxUUjNQSkhlTTQzaGJ4UVpES0hs?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-08T12:20:58+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": []
+    },
+    {
+      "id": "b280604804d7",
+      "title": "İşte Fed kararı öncesi masadaki senaryolar! Altın ve gümüşte satış baskısı neden arttı?",
+      "source": "Bigpara",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdHdMZ0dlT3lzNU5RSEhlTEtZOG9HdHg3U2VITmJ6LWN2WUdINWhuVHpzWndkUDNzYy1pRVZqLTYyeURuUGRMa2RlQ0hZZGlhdkR1R2tXSG4wODlfc3R2OGdfc1JCb0YxQXVWNG9LTUJUcGpkbkhXV0EzR0VzSlVBeDBSRkNZaTZZQ3lVY2FyQkZMLXJBcEhab2RHTmo5YUVRd0ZJZGZmT0c3ai0wdjRVZVF5dFhrbFE?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-08T11:32:33+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": []
+    },
+    {
+      "id": "b26d836a8ec9",
+      "title": "Borsa İstanbul'da 4 Hissede Fiili Dolaşım Oranı Değişti",
+      "source": "Finans Hattı",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04V0NmNHRWUUZZVGNScGQ2ZnZmUmJxTjRpWHM2RExqclRIZExNYUp0Yi1CbXNWam5ZZ0htRElDTWFuNDJyMHl0ek5FUS1VOGVKQlFWUDY5TEZWVXVmcWZkYlU5RFp6dzBvbldZX2RYdw?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-08T10:38:31+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": []
+    },
+    {
+      "id": "14c312450ea3",
+      "title": "BIST 100 endeksi 13 ayın en düşüğünde, bankacılıkta kötü tablo",
+      "source": "Paratic Haber",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFJ6dmRKSGhBOUduX1lJUmU5QWdQTEdNVFB4NVFXb0Z3czdUd2M4ZEdJOW9zTEhQLUE0ZTgwWnVwWXpVVGo4aW5BNFFNYVJoTDltRFQtNVNJMm90WU42MVh2emJtNXI3TEtKcUVaT2tpMmdjTjlraVgyY0FHMU8wOUZObE4xM19VS0E?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-08T10:10:04+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": []
+    },
+    {
+      "id": "ace319d6d69d",
+      "title": "Gözler yılın son faiz kararında! Beklentiler belli oldu",
+      "source": "Konya Şehir Haberleri",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNanA1QWJwWEpEV2E3ckdZeFJwSWN4WlRJQnl2bU5FM0R6bC1haDByRW1HeDVMdXNjRkRzRkVLdmo1VHFDdmlXenZiNGUxaGJlS0NzSWVGbXpNQVFja2pLbDR4SkxSYWJFbzNRUk9sbkJfV3Z0YUpGVTJVMmZReUVXQTFuc25kNUxWWkVQQW4xcHp1NGI5LXpOMUFIWkJ2RDhL0gGmAUFVX3lxTE1WdXItMTFRN2pnX3ZIdlVMX29TWk92M2tJeHYyZ1k2SURWR29CRHMtRjNyUE52dU4zekplOS1BbklBRU5pSW16bklqSDFzLU9VbWJFSmxzekxEcFNLaGg4Wk81bTd6NzRsRGtLc3N1WEN6S3BzLWxrR3k1a0ZYTUpMMVE5WXpMS3F5X01TV096ZmIwNjZOWXByX2tVc0JiUEZzZkJLWmc?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-08T07:35:37+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": []
+    },
+    {
+      "id": "6a17f16069d0",
+      "title": "Altın yeniden yükselişe geçti! Piyasalar Fed’e kilitlendi",
+      "source": "Saray Medya",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2o1QzJIWnhqOEhHVWxHTG5HdXR2eVdvZmIwdUg1OTJhTW5WN1B6YVpSRU1hNXFsMTlNVXBJMThVTGF0UzI2bE1scWhUMTdNbFppWjg4d19LVi1wTmxNRGJtYjVQRkNtSkJzaUJvTkRmcFpvN3Y2Z0piTElIeGlDZjEzOWZtTTJLNnlEcDFxNXZnczdzbTlqX3RDR0hWdw?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-08T07:34:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": []
+    },
+    {
+      "id": "735d76e7edaf",
+      "title": "Merkez Bankası'ndan faiz indirimi bekleyenlere kötü haber: Yabancı bankalar tarih verdi",
+      "source": "12punto",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2NSaklkRXE3VlFQZVlDMlRQR2tiWUdzQXhBOTdtU2xjTG43UXZ3M3lPMEVlOXAxTlFLWW9OM2ZZekVmVTJMRFNGYWpJYXRhckNNdEd1dy1QM3lWWjdBRzE0aThZZ3JJaUpYZ3VDcGRlS250VHREeU9TaEhrSkJ3R1JXdlZqYkhkQXVJSkltNWRfc1FwRDA5Q2xRY3luaklxQUd4dG1rZXdWMzBhc0NYQ2V1T3pSUHY1MzE4Z1FvOEk?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-08T07:21:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": []
+    },
+    {
+      "id": "345527546668",
+      "title": "Borsa güne 10.726,42 puandan başladı",
+      "source": "TRT Haber",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFVYZ0N6QVNRS1VIdXNVSm9fV3RMQ3VpOWJzQWY1UW4xV1A4TWFibUJ0LW1zRTBPdEtaMFJxQzBSRks0WTJTQjYzbTdFalFTeWE2TjJhWmxlQzVPazNKT1Y4YVkwSVZMc2dBODZSNEJOWl93UzdnbFI5azlwODhXb0dJdGZLMnhORy1CUnlB?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-08T07:20:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": []
+    },
+    {
+      "id": "ced16e5fd19e",
+      "title": "Küresel Piyasalar: Nasdaq vadelilerinde toparlanma, petrol 90 doların altında",
+      "source": "Para Analiz",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVXNja0hXWlJVVUZ0THVXVFd0VXhrMExNOUNPS1UzNzZOSTNLdW1NSWE2WlJneVRzUW92aGZEZkJFQ0hrQ1J6Q2VISjJieGtveGcwZHE3UURDd3lfdHZnOThYMUhTWHJqLWFqSDN2dklEbjktaE9DMjAyTkNhYUlLd0dIVE5LNzJ0dVBGcGtYZFdTZVhQb2kxcUxXM0NGNFRLdmYxZHdDX2JUOGpScEFBNg?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-08T07:09:17+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": []
+    },
+    {
+      "id": "cbfa563df7ed",
+      "title": "Küresel piyasalar Fed ve TCMB kararlarına kilitlendi",
+      "source": "Afyon Star Haber",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUkZpdlZJT25BcmUwTDhTemFtYk9CWGZqWlVsMEp0SGtkSHc4SlZqZlFLVjFRWU9SRVgwNHdndDNQR3RPNURzX1FHaGJ3a1BOSU9EbXRaV09FV3h0ZW85Uk5adHN3aVl1Qm1Dd1FfZDBvMTViSnNvSlN2dUg3c3BBaVEyTGF0MmVwRUxlY0c2cnFJUFlvTmc?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-08T06:40:05+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": []
+    },
+    {
+      "id": "1798e3f5dc2c",
+      "title": "Borsa İstanbul Şirket Haberleri (8 Aralık)",
+      "source": "Borsa Gundem",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZVmFQS0dZa1RiYmoyXzNtY2dWWjhfUm1EeDRZZ3Y1MjVkOXFrV2ttdk0ycXVzcDY5M1JKbzdvVjR1MU9VaEdFZC05X2UxeTMyWFAxQVJsRVpJTEVnX19PbGNrU2pUSGNQVHhnd3ZaTVRoeDR6LVFxbm56ZmdLZw?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-08T05:48:00+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": []
+    },
+    {
+      "id": "48b8e0adfda0",
+      "title": "Küresel piyasalar Fed kararına odaklandı",
+      "source": "hibya.com",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmVkdROFlzN1FwV2djMk1iQUFfOUxISTFwN3dYVk1OTTQ4dFZ4c2U3NzFjdUF5VTEyWE9oUWpGYzFiY082ODBXM3V4TzNMMkFJRlNwS0VuZ1FFT3ZXenNubDZSVlVzSlh1ODFidm56X29Zallv?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-08T05:45:20+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": []
+    },
+    {
+      "id": "bc23dac03a98",
+      "title": "Küresel altın fiyatları Fed'in faiz kararı öncesinde dengelendi",
+      "source": "EKOTÜRK",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcngxNDZkLTl1SXN0bnZHRUktZFR4WjVXSFVaWjBKVE9HNGVZR3lJb2R4ODZEeEdoYjVacl9vR2FCaHVtN2xoVGt5M2FOWTR2NlVwcHlKcmlLMlNJbkZKOGJ5aUFIbWJuWDY1Zmg5ZVNnY1FuQmkwZlAyZWo4XzkyM01VZHFxQTdEUkRaUA?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-08T05:34:20+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": []
+    },
     {
       "id": "647c9cff9c0a",
       "title": "Güne Başlarken Bilmeniz Gerekenler: Piyasalar Fed'e kilitlendi, teknoloji devlerinde kriz büyüyor",
@@ -130,126 +353,6 @@
       "published_at": "2026-12-08T05:31:01+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "ad78f114ba4e",
-      "title": "Altın Fed öncesi geriledi: Analistlerden 3.600 ve 3.953 dolar senaryosu",
-      "source": "Foreks.com",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUmRrdHpwZVFFSlM1WkJxcWZBeWhoYU5tcnYtc3hzbndUWnR2UVFkOWF3dFhlaEhFUVdSREdkTUYwZkJHd2ZmZFRmaWVzOVlpMl9ldlMwMFBES0VfQzAza283Yk1ZZzhjNUlvVy1sN2c4TGNGSS11ZGFqeXp6MEhtQnVLUHRHRzUzb3gxcHR0ZkJyeEw3Y1BBb1Q5YWVWdUR5SWItTUlVN2pTQzNZdUE4bXFRM1lYa0FGbTZ3d0FtOHd5VUEtZ3E3dTZPQndZZ2JrSjNpb1JhRmpSZklZSG5yU1dURQ?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-08T05:22:39+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "37fa5173caf5",
-      "title": "Gözler Merkez Bankası'nın faiz kararında olacak",
-      "source": "TRT Haber",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORlAzX2RWV2c5aURNMHdydWJBM1dXS2gwMl9SdnNyTzFwTUthSHZIck9yNUcweGVpVnZhRnFmRnNfNWhCeTJBUzhWdTgtWGxDVmpBQ0pfQWx0X3AwSHcyc3hJYVJNSjQ3MHh2QWIyVGsydG1oWjFBdUZESnNSWXdPenF5aFNQMjBUbndIYkdFZ09WRUV4MjFfOVlOX1NmUQ?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-08T05:22:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "d87b014f1dab",
-      "title": "Altın ve gümüşte yüksek tansiyon: Fed ve enflasyon haftasında yükseliş hız kesmedi",
-      "source": "CNBC-e",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2ZGZHhrNmduRG9KNUM0S2xCSWM2Q0pQRWp5SFZ1UTgxQl9CYml6eVFQOWtFUUQ2R2VwSDBTcE9YLUJISy1pUGkySjJoWEQzRkxfWVRlQi0wMERhVlNvWVRjcElnNGNySlFYRDFSZHk5WGZZRC1LMXlhMFJsXzVRcXJjcEtvdkl4Z3pQcWtMQTVjRzVMT2E3R1RQNEtZU0Z2VkQ0SjMzVjBLeXhoS0NzYzU1aVlhLTA?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-08T04:59:28+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "7e812e91cf4e",
-      "title": "Altın güne nasıl başladı? İşte 8 Aralık 2026 çeyrek, gram ve yarım altın satış fiyatları",
-      "source": "Ekonomim",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZDlSRzJyUm1CMjRRZDVxU01veGxiY2hrS1BuRi1UcVJWSjdpbmRsVnZvM1ZXQ0ctQTBJenlWSmdaRVQ4SEVPN2hteTh4ZVR5Q2UtMnZ3U2dXSVAwaFdpbUt4U0l3NThPdlgtTHBONWZndHVuWDFXVWc2MnBNM2t4X1draTJXY21lRzc1UTdNVmU4OEJBNWZ3TzlFM0FraTBuVGdkMjBBX0NhYlpydnRkYjBWYkdIcHY0Wks3SUQ5UVFsZGdRemRRVTJGSE41RkJTeWJXZWhQQ3E?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-08T04:12:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "7bdb6126adb5",
-      "title": "Fon dolandırıcılarına hapis cezası 10 yıla çıkıyor",
-      "source": "Sabah",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT0RuQVpXRzN0Ul9CUDBuZ3ZGV2NTTmYwVUE5RllLcVpzOFd4bWpBNlo4b0xHaG5fRzVNVFVEaUUyaE1lNEVoZUZkbnktMUhKWlNkdVJDWnZTdncxNDlBcW5jcWlTUXB4N2dVNlpkVEJkMHdCZEhUaVpZU1gyS1JteEF4OXZYNmpGRUFOOUpTMXZFUkxEdVHSAZgBQVVfeXFMTUE3MEp0VE5tVmtzVU84YkRQT1pQVTlLWEFQQlZ3VV9pTzNCZWNKVGxJOVYyLUFUN3hJZVRzSzdGLUxoc1lxR3RISUg0Rk1KRWRUSDVkeV94UXRQUUVFZTBFZTJsZ3RMOThWNkk2UGt5Nzd1OHhTVk9XU0NKcGRtT1o0VU1tbUgwa1VIc09iU1VLVE5Qd2trSjc?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-08T04:01:43+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "ce166bc738e8",
-      "title": "BIST 100’de Dikkat Çeken 15 Hissede Özel Emirle İşlem Yapıldı",
-      "source": "Finans Hattı",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWXRPWTN4QkxkcExQNUFvZWxMQ2lEa0EwUmI2ZnNVQlZLX0l2emlVMHBpM1Fhbkp4SnNkWEQtVERzczJOREFGNGpibTloZElpYmNvd2prM0tkRHlCYUVlSDNoVndHNXJpUmk1VElKd0dOU2lDdDhhQzZiaHpUajdmT0R2dlFIRkUyemQ3eE1R?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-07T19:55:04+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "8d0160302dd5",
-      "title": "BIST 100 Düşerken Para Girişi Olan Hisseler - 7 Aralık",
-      "source": "Finans Hattı",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEliMHJRZzAxLVpHZkhUU0lkV2VEMklaVUFlYmRNUzRFY0FxSnlzX01McWc3LXNHMzVVRzFjcG84UEpMXzBrSTNqM3YyRmFkbUpxWGljQmlfUnh5YjZMeVpUcU5XZHNWNUoxYTZLU0ZPUFRuLTE1cUlYUlJmTnBZMExyOEhKaG5sLTJ6ZzlB?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-07T18:38:13+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "f7a0d2e02540",
-      "title": "Borsa İstanbul’da 26 Şirketten Pay Geri Alım Hamlesi",
-      "source": "Finans Hattı",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZkhwOWlhX05PR2dNWjJKbkNUQU5xcmI1WmxEU2M4RlVISXVQZEsyd1Zzc04zdTdKeXhtYVZUemVEcmwwLTcyVlA5WUJkdWpjZlJSaURiOWVJWVFBdzlrOWtsMjJCb0VDQ18teGpsNTcyd1FNaHhaU1FkUHYteVRNdmdB?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-07T18:10:38+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "75d160bfd188",
-      "title": "SON DAKİKA HABERİ: Borsa günü düşüşle tamamladı",
-      "source": "CNN Türk",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDV0V25ibDJhS1pwX3htN19PNWcwTmFHVFdyamR5NHBNaU1KVVRaU29feWF5b1dBdDFBSld4VXRhalEwSE1YMnVQMU9VcEVudkdlSGtaTmhwLUwtcjhhdmU3aG9OeVA4TDZDVUZ3TDJVVmhUVHJ3RHpvelNlNnlyRlRxdG1lM0RYd1dRclJwRU5XMFlfdlk0?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-07T15:39:05+00:00",
-      "is_breaking": true,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "6431c97c2f53",
-      "title": "BIST 100’de 90 hisse geriledi: Satışlar yayıldı",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01LTZTT04tZFM3Vl92NEVlS2dHRVc2c1lMeFlHMFlHLVV2WGtRY2l3Mk4xRGtYczIxcVZpOU9vZ0xuREJuVm5QdFpRWXNYcTFyLU1SOGlTTjZtanZmcEdHLXdZOHY1dHpnUHpxZTR4QVlXR29B?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-07T14:20:57+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
       "related_tickers": []
     },
     {
@@ -265,60 +368,12 @@
       "related_tickers": []
     },
     {
-      "id": "e689e876637c",
-      "title": "TCMB, yılın son faiz kararını perşembe günü açıklayacak: Beklentiler ne?",
-      "source": "Platin Dergisi",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3dnRFJLMVVISDJsZUVvM0FMZGVYTzN5d3kxSkhjV0M2OTlOaUsxeDZST3ZxeXd4WnJPWG92c0hJZnoxZDJUek80bnlCWjZKM1dDUi1jTWp2NngzVVIzcHpCT21KNWF4UTNYaFV0TnpBMWpESmxLb3lzRzIxa2JNeXZJendRSEt4eGhCaUViaVhSS19XbUhua3dlNjI4aE5IWmhWYlp2RFZhcjdKblkycTFjS0g?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-07T12:17:06+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "d2263dc08dd7",
-      "title": "Nagel: AMB’nin faiz artırması sürpriz olmamalı",
-      "source": "Bloomberght",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeHhiU2xQRWhNeEMzTjMxY016TkJwOGlsdC13WUIxTlJtUnVXX3hDanRKeXBfeU1hUkdKODM5R3h6aDE2V2pVM0R5cXdiMmF3M3YzVmpxc0lNbmVkZXRXR0V4NU9HcjlyT2pybnBEQmdOdWprQ2FlZXRnRmFRZGQ1U3dPVjFOeEU?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-07T11:55:10+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "dd9f8dcb7a88",
-      "title": "Borsa yatırımcıları dikkat! SPK'dan önemli düzenleme",
-      "source": "ŞehirMedya",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckZCVGZKYXh4TUxXeHpmVmM3cXVfdm4yWTJJak5xalc2UVMyUW1FSk1UWVhIVWlnSEVkNDktWVlKV3F2TzZWajBxN2lOYUpYbFZSVnp4dnh5RjZlX1ZFQmI0b2U4RU9UZTR3cThTeGhUZm5zTXJpZHVCVzZ0dGxINWxtTThHRjNHRWZPMC0wU3BGU0pYcW1wX2J3Qkg4QQ?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-07T11:47:01+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "f85c874bf37d",
-      "title": "SPK, yatırım fonları aracılığıyla işlenen suçların cezalarını ağırlaştırmaya hazırlanıyor- Evrensel",
-      "source": "Evrensel",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMWhNeDZLQTRDT01tekdJM3RCTlgwcFRoWFIxUEY0TzRhMnhaNU1uRzlqUHV3c2pBYzFQVzhFaG5rNzlUM2RhR1A3OTZ1RU9YR2NJQkNSWUNtZzJXaC1MQS1FTDMzbzIzZ05jSVRnOVBucFlBNnFuQUh3bF9VZ0p6V1pUcDV6THBBTUczb3o1eDlPWFpHeHN2TGR0LXlfLWs5SEp2UE8xN2pDM0E2RUtQRFoxTmlwYlR0ZGt5aTR4dXludEdwYk1lblMya0NobjZoZmtDbW94VEVPaDhORkdlaDVHLXV3UUFjbkc2d0tQYUpXOTZKVF9OeFA5UEJKM1NQcFJxSTNlMUFudDd6UnpDQUFEempEYndyM1VF?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-07T09:03:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
       "id": "cf7b5688fb54",
       "title": "ABD’de Fed ve enflasyon haftası, küresel piyasalar hangi gelişmeleri izleyecek?",
       "source": "Paratic Haber",
       "source_tier": 2,
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbEJ2eTVNTU5aNWJ0aHgxczJDNHFVNlkzR1lXMDVnQjhyR25CVTNOa0UtSExIN3N5cUJZS0gwSnA0MjBSQXFIY294TXVBMUFCTHB0a1pIN0JrMW9EUHVzeEJnLVRVLU41a0JXT0hxZW41TW8zS2xBRDhGczdRRTEzWmRLVWR3Q2NDcE5YRWdVa2d0SGNpajd4b3BweUNpQQ?oc=5",
-      "category": "Makro & TCMB",
+      "category": "Küresel",
       "published_at": "2026-12-07T08:20:50+00:00",
       "is_breaking": false,
       "impact_level": "high",
@@ -330,273 +385,39 @@
       "source": "CNN Türk",
       "source_tier": 1,
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM1lBYWI5a1o0Q05OUjZ4WC12Rkw3VVZDUFZDQ2stZEJtV1ZuQ1F2QzMyQmMzX0wyZS1NRjMxMjF4TV9Dc1F6SC05R0k2RmVYUm16MDJzZEM3Q0UzODRSeFhuVUNzaW5jTG5aSGZPS3NLSXU2VzVFdHQ3Vl85SEgzeVBCWENDcWd4dmJkeDRqNVVHN0NvSld0elFnNVFpbnVEV3F4aWdSSUY0MHZQNWtFaDBkVkpzQQ?oc=5",
-      "category": "Makro & TCMB",
+      "category": "Küresel",
       "published_at": "2026-12-07T08:17:18+00:00",
       "is_breaking": false,
       "impact_level": "high",
       "related_tickers": []
     },
     {
-      "id": "bea22b7edb18",
-      "title": "SPK, sermaye piyasalarında şeffaflığı ve güveni artıracak yeni adımlar atıyor",
-      "source": "DHA | Demirören Haber Ajansı",
+      "id": "1acaeba548e2",
+      "title": "Küresel piyasalar yeni haftaya satış baskısıyla başladı - Ekonomi Haberleri",
+      "source": "A Para",
       "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeV9wSVA0Yk1UTlAtNXdsZll2RzVrbkZfdFNkUjJQSzg0VTdVWDcwWjJIUXpPTWYyWlA4YlIwTENEVUVrMnR1VldSOGh0eTJmTUdxMXNFT0NadWtXUDRXNjlfX0lGVWhQeURwYm95M25NTHVwTjRpR29qdjV2bFNPNll3cjdGam9iRFFFU29PaDBmR2g3bDBkYTN0WDhZRHJ5VzNMX2Q2UWd4bmJIZ3M0aFo5Vk9JZw?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-07T07:53:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "776eaab916ea",
-      "title": "SPK, sermaye piyasalarında atılan adımları ve gelecek planlarını duyurdu",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1ljOW1BWU1QUjR2RXRXXzhEZGZqNGhvbXZmSG1UUk5Qb1A2R3pRUGZzdlpocVJkY2hSdk9uTkpfOWwyZUJjTnhzZktMb2daNFozQ0xsel9vXzdlRmZPdUl6TVotR0pYV2NmcGxvbGI3ekdraHZzZ3BBdzJQNzZCUG1oTHhEUm1Uc1JXalNvOXJvM1AzeDZr?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-07T07:50:30+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "3cef5cd9deb0",
-      "title": "» SPK’dan yeni düzenleme: Nitelikli yatırımcı sayılmanın alt sınırı 50 milyon TL oldu",
-      "source": "10Haber",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMktQWXRBYld0NFp6aElkeGt0eHI3WE5qRzlQanlYbnNoRmoxdkMyanMyZGptekdacmh0RWZpUDFGNklJdUcwdFBTLXUzUjU2dXB0NXU2RGVyeFpNYUY2RW5LSlgzNXVtanllb3dvUVU2TDZPYVFSc0NGeWw2R0M3WUdkYnlVRk9fRlhvN1R0NzZNRDBfM0lHaGZnc2REWkJoMk8zMUxBSkQwbURLNk45TFRra3lYdw?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-07T07:32:32+00:00",
-      "is_breaking": true,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "7497a2df7084",
-      "title": "Piyasaların gözü merkez bankalarında! TCMB'den ve Fed'den hangi kararlar çıkacak?",
-      "source": "gdh dijital",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY2ZuRjB6dmtjNEpGdlZGYWJ6bkQ1QWVmZEk4bWIydVlfeW5Kb1ZnclpCcnVrbUxOWGczTFpFajlFQ3pNcGFmRXVqUjRMNTNkVFctT2ZTc2xwVnBzUjFpYl93eS1ZYXBxd1NCNFdJZXRLWUpDQnFsVURoeTNaeTBodnZ0cjZSeFdyYm5aem5rVk1hWXpadXVicVk5NUxnRWprek16QTRTaVBoUjFINW5jTVUzMjZIZmZSMXNiNg?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-07T07:27:36+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "acd0ce20c8dc",
-      "title": "Küresel borsalar Fed haftasına satış baskısıyla başladı",
-      "source": "Foreks.com",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQVcwRjd3bWhISTM3NUFzSUZiT0twQ0tvRmU1dy1vLTFkR0wtT3ljSll2QUpHM0o1ZVRPYkVpN1RWM2kyd1lrTXRoeG5zS19rN3RTNE9ZVDVCZmFkV1NiNnRLR1dkcWd4ajZyLV9YdW9aRFVIWmNHeUpvSHhlc1l1clNtVE1iYzQ3SlhIM0hNeFJMQWVoSjBhTVI3UzFGb1NYeTVhOVlZMHlURTFYZDRCbG9nTXZCekRxQmhNc0todDRZQzk3MDRmMGl3R3FjbHhsaWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVjN0N24xTlc4amVUM1J5VjNlblhYQlJta0dKMFRNQlJfSzJKbVh0X0pRNXRkNzRoR19PN050c1lJdHNUUFMtNTJTTkpqT2dYVy03dHZDSVdEdnZsblRRSnhtSmVkSzZ0UVk2cnNvcjZqeXk2X09yaFduOGxEeHk0bkROVDdnMEM0RzExUEJPQmNoVGhkZm1yVnNaWTRvZC1P?oc=5",
       "category": "Küresel",
       "published_at": "2026-12-07T07:23:25+00:00",
       "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "c25fc9913103",
-      "title": "Borsa neden düşüyor? 7 Aralık 2026 BIST 100 endeksi",
-      "source": "Manşet Haber",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFEwNnFnNk9JVVFCUGttQUNmc09sZG9zdkVtRzRsV2ZOVmN4UmFCZVBKVE9fbWJHZnJITXlFS05fRnNFdG9VMW5BOGRKTU9aZWxxbE9COGZNU2lqRF96ZEZXNXpyN1owVnkzTlE2bU9VR2p6UUlhYldwOG5PQjdFekc1Qmt1Q2ppakE?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-07T07:03:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "df4b5f383c0c",
-      "title": "Küresel Piyasalar Haftaya Yapay Zeka Ve Jeopolitik Baskıyla Başladı",
-      "source": "N Gazete",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjdqZ2xJR3ZBVjU4dDFOUzJ0aWxXejZuSEtJdnNxUERPMVRleldCYWlkamhrT1J2WlZJVWp5YXA5VTV1M2VORWZobFN4Yy1ReUlEVnpYd3Y4OXA5UXZiMjJkMmNKdGtWRDR4bVhnamllVXJ6MzdkMWRNajN6WTExbDZGT1FjMVhLVUN6QWx5d0h3LUYxY1FVZXhIa1MxNm5rbmJLNmp1S1l3M253WDlQSzRkZHZxd9IBtgFBVV95cUxPdjdqZ2xJR3ZBVjU4dDFOUzJ0aWxXejZuSEtJdnNxUERPMVRleldCYWlkamhrT1J2WlZJVWp5YXA5VTV1M2VORWZobFN4Yy1ReUlEVnpYd3Y4OXA5UXZiMjJkMmNKdGtWRDR4bVhnamllVXJ6MzdkMWRNajN6WTExbDZGT1FjMVhLVUN6QWx5d0h3LUYxY1FVZXhIa1MxNm5rbmJLNmp1S1l3M253WDlQSzRkZHZxdw?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-07T06:54:25+00:00",
-      "is_breaking": false,
       "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "52a1846c640e",
-      "title": "SPK'dan yeni düzenleme açıklaması: Yapay zeka destekli erken uyarı sistemi oluşturulacak",
-      "source": "Gazete Oksijen",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm9zZklTcGVUS0lUSVhiQ0dRckN2am5wcEZDV0hVYjR2b0cwc2ZiTDBORW9SR0VzTm8yYXA2dThwMTdMUmxyUEltYW5LTHh2Ql9FUVVGSXFUdm56S1lDWlpKMlJudjFNUVRhdjFDMEFJNmNVdjhGVmtFbXNlUEpwT3VfcnAwS2NzdGU2VXozaWZEeTBwWDdxek16YnhieWpRd2loQUloeC04M0JjMnUwX3FPMEdIQjhZMjZtdXVJOUFHMTRxMFE?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-07T06:47:00+00:00",
-      "is_breaking": true,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "e16e2a0ba7ff",
-      "title": "SPK, Borsa ve fonlara ilişkin düzenleme gündemini açıkladı",
-      "source": "Borsa Gundem",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1dLTkkyaHd3VnRtNEhyY0tkZGg1MGRFMXhaSUQ1X1NheXBoUS00RHdDa3dqMTNwejBHLW5SSVZteGNNa2paVm5MUExOdXg2TGxtWmt6THNJU2N3RzM5YUIwSEMzclhDMmhyZzVCX2NLMTlOTXNJaVA4NlZIMThMWGRUQ0hZTUlkS3E0ODZZWGtWUQ?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-07T06:38:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "51c2e872d836",
-      "title": "SPK yeni düzenlemeleri açıkladı",
-      "source": "Haber Global",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ia1pPXzBkRlBKMzJPTWw3U2hXUWRpdDZjWkVOSTIzYU1rTmJGRFdGS2tBelVRUWhnWUVETHRNbWtVVnVQRnlWLTllQmxmLWhVVDBMRFR4TTk5VThwMFRrdjJDQ3EwWFFURUxJZnRoT0d5cVBRNlplcmpB?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-07T06:34:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "59acac90d041",
-      "title": "SPK'dan piyasa suçlarına karşı yeni hamle: Ağır ceza ve yapay zekâ destekli denetim hazırlığı",
-      "source": "Ekonomim",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb2FSVGY0Y3BuaU9IUExkNWhCVVFxODZKd09Pdm93dFQ1LWIyV3QzOFNGNXd4UUdiMnk0WTdzMy1TRG9TYmxpVjJQenhpYjBKelUxb01aVDdaWnVwSXlxRXZZZnVjenJlWWlPNm9DbVZRcWxOTzNKRjcwR2h6UUZMN2t1YmRraUpvTGdlZW5mUVZHQXdxVGdFR01TZXc5LXJXdGF6bkh5RE1aSF9yN1l1TFRtbVFMdndYbk9JZkxkbjhhNXNMelBkSGNhYlJqQzJXR3lkTk9kMlhOTWlSdC1Zd0x1NGxfb28?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-07T06:30:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "408edce9ea4d",
-      "title": "Borsa İstanbul Şirket Haberleri (7 Aralık)",
-      "source": "Borsa Gundem",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2V194NUwyQ2UwYzQyX29hSUlJYW5ZUFNpa3VRV0JNa1dhcWZlT3Zvb2VleW9FN0dmRHBFal9GY3V1S3FycG1qSEdPaEQycVZZcS1kcmpMZ2tlUEV5ZHdFbGl6QU9QSTJ3RzdYNldDMlhqQ2taVlgwVWNmWQ?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-07T06:05:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "265548dfede9",
-      "title": "Küresel Piyasalar: Nvidia skandalı derinleşiyor, YZ hisselerinde satış baskısı artıyor",
-      "source": "Para Analiz",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3plM2N6S2xHQjlOdVVyNS1xNDF0NmNGaldxMGdfQmFKbGtKbHdCOFBwSTAtNnFkVVFMRmxMMnpLZEpPdTdpYmVRdS1CTmxqN0MzUDZpODh1SHc0bDQ3YWdsNGh5X0FhanhqemZDTUpnVTRsbnVteXpoUXBkTWJxeUptZHBpb3V6N2EtdVNEc0lkNHJ2cFpKbU1NNE1CcnNqNllzSFNpd1Q1Z284aDduQ3VtWFJ3M28?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-07T05:53:41+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "id": "7fd2877b2eae",
-      "title": "Faiz hesapları değişti, altın ve gümüşte rüzgar tersine döndü",
-      "source": "Bigpara",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaldiMTRFdllpZGFUMS14anBpNlZNQnJtdGN4dm93VlZucmNwM3BBelpFZjEydG1ZU3paWF9kMGp2MGl4U2twMUxmNGZXRF9xUm9kWGgyUFdFLVJuUW1CLWNGYy0wUk9GTmpQR2l3bk04c1ZiZTlwMmhZX3RHdHBnOFdWQ180LVhGaEVkanRMeFBYMjhPY3ZZdFF4VWRBbHpRS2xRTm43ZVk1bU94VWlzVGI3Y3U2UGhP?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-07T05:22:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "4bb66ddfae86",
-      "title": "Piyasalar için 2027’nin ön gösterimi bu hafta! Fed ve TCMB’nin faiz kararı ne olacak?",
-      "source": "Sabah",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTFMdU9hRm82eUYzcy1ralVMVXBacEdDLUZlc3FnLVBwRC1nUngxVU1udkU3SEowS1lUMGtTMHFnYUlKZmpFV1J1bWpDTzZ6R2R5M0o0aG5rVVVQWGtnNFp6LThrVm9YWFdBSEYwMW1Ed0NUclRuU2hVakRlVFB1ZnpWTWJGVGtoV3NqOVJCa2dlZm1vT2pFRnREQWhqMHRWQl9xRmNxQkhhbGdEbWtuX3NoUFBNMmptTUxBZDNyQmNmQl9lOFHSAcgBQVVfeXFMUDV5cTFtTHBzaGJ5Rjc0LXNyalBjUHFMOFAxaXd0dTR5clJLRTV4c2o4Vm1CdDNRbnZsMGxoNl9ld2JzVjA2QW5Ja1FpZTd3cWFYT3FDQzdQUGV4VXFYSWV6UGZMdHotWkxJUFR5aEtYRTByRE9wNzlJXzRFLUwzbE00SEJvMW91Nnd5akh6OGx2b29lZF9XUGZtX0l0dFNwMEl3YTNsRkVnWGMyQ0xBNTlXZExLY1B1cnoyOTFSa280LTlPUjREV1I?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-07T04:58:15+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "6e3a92c44a7c",
-      "title": "Bu meslek sahipleri fona yatırım yapamayacak!",
-      "source": "Haber Global",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQck1pa2wxUXpmTE1NSXJKbEpIaXJTWXZLbGZReTZGMUNBajBaMW1SZ1BWdFVKcTZLaWVqQXZYRnc1WWI4dGNPQ2xHM3YwNGJKQUw0UTlsQ1V2X01BWDhxZnlGV3lNUFhSb0QwMlg0VmxzRklNUUE3cWE4Rl93V2R2ZWota0NBWnN5WU1B?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-07T04:58:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "792f8a844522",
-      "title": "Piyasalarda karar haftası: 2027'nin ilk sinyalleri gelecek",
-      "source": "CNBC-e",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamU4WmdKWGVabW5fRVJseHR0VEN2R2kxd3J0STVsZWptTkFrQnZpaHBEam9ucDNFZnFQQkRtNlFLS0lnWHM5OTJ1dV9waFZBTnBVX0dud2FkVWJaUGdkODRLbEVYOFl5T0E3dTRCMzYxajBKOFN0dzZPOVFreHV4UHpibkxDdlNoaXBUMUg1ZUVGWXdKeXVpQmpPYw?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-07T04:45:59+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "bf018642fd48",
-      "title": "Fed’in faiz artırımı piyasaları nasıl etkiler? Brooks açıkladı",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaDYybm9XZ2VHUmw1a2s4aDNXbi1RMkFicDVsRzlzdGVoOGo3VDdZNUV2UFNGXzRDLWhzNEp4VVIxZFdiS0k2SUdXa1dxbkdXY280TWg5cU5vQkRKdFV2TkM1LXJUMzYxTlc1bUxJOVc2UFFCOW5kSkVPTnMzT2FXRzF4d0x4Zlkw?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-06T16:04:08+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
       "related_tickers": []
     }
   ],
   "notification_candidates": [
     {
-      "id": "75d160bfd188",
-      "notification_key": "926eadc51521",
-      "title": "Borsa & KAP • CNN Türk",
-      "headline": "SON DAKİKA HABERİ: Borsa günü düşüşle tamamladı",
-      "body": "SON DAKİKA HABERİ: Borsa günü düşüşle tamamladı",
-      "source": "CNN Türk",
+      "id": "aa512f6c525d",
+      "notification_key": "ebf88b549286",
+      "title": "Borsa & KAP • Yeni Şafak",
+      "headline": "KAP — BORSA İSTANBUL A.Ş. — İşlem İptali",
+      "body": "KAP — BORSA İSTANBUL A.Ş. — İşlem İptali",
+      "source": "Yeni Şafak",
       "category": "Borsa & KAP",
       "ai_summary": "",
-      "impact_level": "normal",
-      "related_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDV0V25ibDJhS1pwX3htN19PNWcwTmFHVFdyamR5NHBNaU1KVVRaU29feWF5b1dBdDFBSld4VXRhalEwSE1YMnVQMU9VcEVudkdlSGtaTmhwLUwtcjhhdmU3aG9OeVA4TDZDVUZ3TDJVVmhUVHJ3RHpvelNlNnlyRlRxdG1lM0RYd1dRclJwRU5XMFlfdlk0?oc=5",
-      "published_at": "2026-12-07T15:39:05+00:00"
-    },
-    {
-      "id": "3cef5cd9deb0",
-      "notification_key": "d5c03ac9eb30",
-      "title": "Gündem & X • 10Haber",
-      "headline": "» SPK’dan yeni düzenleme: Nitelikli yatırımcı sayılmanın alt sınırı 50 milyon TL oldu",
-      "body": "» SPK’dan yeni düzenleme: Nitelikli yatırımcı sayılmanın alt sınırı 50 milyon TL oldu",
-      "source": "10Haber",
-      "category": "Gündem & X",
-      "ai_summary": "",
       "impact_level": "high",
       "related_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMktQWXRBYld0NFp6aElkeGt0eHI3WE5qRzlQanlYbnNoRmoxdkMyanMyZGptekdacmh0RWZpUDFGNklJdUcwdFBTLXUzUjU2dXB0NXU2RGVyeFpNYUY2RW5LSlgzNXVtanllb3dvUVU2TDZPYVFSc0NGeWw2R0M3WUdkYnlVRk9fRlhvN1R0NzZNRDBfM0lHaGZnc2REWkJoMk8zMUxBSkQwbURLNk45TFRra3lYdw?oc=5",
-      "published_at": "2026-12-07T07:32:32+00:00"
-    },
-    {
-      "id": "52a1846c640e",
-      "notification_key": "8f946b7be8a9",
-      "title": "Gündem & X • Gazete Oksijen",
-      "headline": "SPK'dan yeni düzenleme açıklaması: Yapay zeka destekli erken uyarı sistemi oluşturulacak",
-      "body": "SPK'dan yeni düzenleme açıklaması: Yapay zeka destekli erken uyarı sistemi oluşturulacak",
-      "source": "Gazete Oksijen",
-      "category": "Gündem & X",
-      "ai_summary": "",
-      "impact_level": "high",
-      "related_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm9zZklTcGVUS0lUSVhiQ0dRckN2am5wcEZDV0hVYjR2b0cwc2ZiTDBORW9SR0VzTm8yYXA2dThwMTdMUmxyUEltYW5LTHh2Ql9FUVVGSXFUdm56S1lDWlpKMlJudjFNUVRhdjFDMEFJNmNVdjhGVmtFbXNlUEpwT3VfcnAwS2NzdGU2VXozaWZEeTBwWDdxek16YnhieWpRd2loQUloeC04M0JjMnUwX3FPMEdIQjhZMjZtdXVJOUFHMTRxMFE?oc=5",
-      "published_at": "2026-12-07T06:47:00+00:00"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRm5Kc3VsbDhTd2hqTjY1Szd0VmRqUm9TZVpIeXNVV2hkM1kyRV90Wk1SUDZncmpSRHdUejVhcGtUaUxXU1FXQThFeGdyaEhad3pGNHZuQk1FYzI5emEtcHl2X2E0Yk1MTl9iMWozR1lUeFE4WU9oU2NiSm14SzFWSGtkblFwcEszcV9BWlRzcEg2WFRJ?oc=5",
+      "published_at": "2026-12-08T14:41:00+00:00"
     }
   ]
 }
