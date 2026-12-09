@@ -1,8 +1,27 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T17:14:10.885773+00:00",
+  "generated_at": "2026-12-09T02:39:09.988102+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
+    {
+      "id": "cluster-1d0612a36bcc",
+      "headline": "Merkez Bankaları Faiz Kararları ve Piyasaların Gözü Beklentilerde",
+      "category": "Makro & TCMB",
+      "is_breaking": false,
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZll5RTRsTGZSMDJNVVVzMzdQUnN1M3l3Y0h4b09KZ1psWkpXLXdoY0VBVlE0UGItTHJFWG5lRElMSXhvejN2cldHRnd1X2tzRm02cnAxRjNfT3BnTGJLaFAwZF9sRHRESmtTaUVkT1RGU2ZCOTBiV3JRdWwzZ052OTdmdk9jdjJCOXc?oc=5"
+        }
+      ],
+      "published_at": "2026-12-08T19:14:59+00:00",
+      "bullets": [
+        "Yatırımcılar, TCMB'nin yılın son faiz kararını ve Fed'in güncel faiz beklentilerini yakından takip ediyor.",
+        "Açıklanacak kararların döviz kuru, tahvil faizleri ve genel piyasa oynaklığı üzerinde belirleyici olması beklenmektedir."
+      ],
+      "ai_synthesized": true
+    },
     {
       "id": "cluster-c1b1a47c74ee",
       "headline": "Borsa İstanbul günü düşüşle kapattı: Altın yükseldi",
@@ -36,7 +55,7 @@
     },
     {
       "id": "cluster-ef9355201857",
-      "headline": "Altın ve Döviz Piyasalarında Kritik Gelişmeler",
+      "headline": "Kıymetli Madenler ve Döviz Piyasasında Gözler Yaklaşık Veri ve Açıklamalarda",
       "category": "Makro & TCMB",
       "is_breaking": false,
       "source_count": 1,
@@ -48,59 +67,98 @@
       ],
       "published_at": "2026-12-08T14:20:00+00:00",
       "bullets": [
-        "Küresel piyasalarda yaklaşan ekonomik veriler ve uluslararası bankaların 2027 yılı altın fiyatı öngörüleri yatırımcıların odağına yerleşti.",
-        "Söz konusu gelişmelerin piyasalarda oynaklığı artırabileceği ve varlık fiyatlarında dönemsel dalgalanmalara yol açabileceği değerlendirilmektedir."
+        "Küresel piyasalarda yaklaşan ekonomik veriler ve uluslararası finans kuruluşlarının uzun vadeli altın fiyatı tahminleri yatırımcıların odağına yerleşti.",
+        "Söz konusu gelişmelerin döviz kurları ve kıymetli maden fiyatlarında oynaklığı artırabileceği değerlendirilmektedir."
       ],
       "ai_synthesized": true
     },
     {
-      "id": "cluster-a0e9008e43d1",
-      "headline": "Fed kararı yarın açıklanacak: Aralık ve 2027 için faiz beklentileri",
-      "category": "Makro & TCMB",
+      "id": "cluster-3f290c0d1354",
+      "headline": "Yatırım Fonlarında Yaşanan Kayıplar ve Yasal Düzenleme Beklentisi",
+      "category": "Gündem & X",
       "is_breaking": false,
       "source_count": 2,
       "sources": [
         {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0NfUnV2WXVoZnFMbkdnLUhyRkZ1a2tPb1RmQVlsaC1iUzFwQmxGOUFJUWFQdzZxT2ZYWUpSWnVVa1pub29ITlNZT0dhWnEyUkVtOTgwQVhVY0FzdlYzdUNaVEUyVi1xRlFORjUwaGN2dF8tb3ZtRzdQUjd5NUZjQVBFcXg3M2RrTG56b0xEWTg?oc=5"
+          "name": "TR724",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQml6OFlxWUlmck84WWxKWXBfODFfWlMzbzRwLU5FbmtXZHBYT2tFeHA5YmFqYnQzVk50X0FtN2VpNDAxeVRVUWpnWFl1Wjh3TWZzOFE4OGt3NWdGSXA3MmFZN1B0QVVkd2tUZmlGUEpzNXlzdkN3UGVSMXBWclh0MWMtZmQ3d1AzcEpZOVV2NzJqUQ?oc=5"
         },
         {
-          "name": "EKOTÜRK",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcngxNDZkLTl1SXN0bnZHRUktZFR4WjVXSFVaWjBKVE9HNGVZR3lJb2R4ODZEeEdoYjVacl9vR2FCaHVtN2xoVGt5M2FOWTR2NlVwcHlKcmlLMlNJbkZKOGJ5aUFIbWJuWDY1Zmg5ZVNnY1FuQmkwZlAyZWo4XzkyM01VZHFxQTdEUkRaUA?oc=5"
+          "name": "Evrensel",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMWhNeDZLQTRDT01tekdJM3RCTlgwcFRoWFIxUEY0TzRhMnhaNU1uRzlqUHV3c2pBYzFQVzhFaG5rNzlUM2RhR1A3OTZ1RU9YR2NJQkNSWUNtZzJXaC1MQS1FTDMzbzIzZ05jSVRnOVBucFlBNnFuQUh3bF9VZ0p6V1pUcDV6THBBTUczb3o1eDlPWFpHeHN2TGR0LXlfLWs5SEp2UE8xN2pDM0E2RUtQRFoxTmlwYlR0ZGt5aTR4dXludEdwYk1lblMya0NobjZoZmtDbW94VEVPaDhORkdlaDVHLXV3UUFjbkc2d0tQYUpXOTZKVF9OeFA5UEJKM1NQcFJxSTNlMUFudDd6UnpDQUFEempEYndyM1VF?oc=5"
         }
       ],
-      "published_at": "2026-12-08T14:14:25+00:00",
+      "published_at": "2026-12-08T07:49:11+00:00",
       "bullets": [
-        "2 farklı ekonomi kaynağında öne çıkan başlık.",
-        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
+        "Son dönemde yaşanan fon suistimalleri ve piyasa dalgalanmaları neticesinde, yatırım fonlarının toplam büyüklüğünde son iki ayda 511,5 milyar TL'lik bir azalma kaydedilmiştir.",
+        "Sermaye Piyasası Kurulu (SPK), yatırım fonları üzerinden işlenen suçlara yönelik cezai yaptırımları artırmak amacıyla yeni düzenlemeler üzerinde çalışmaktadır."
       ],
-      "ai_synthesized": false
+      "ai_synthesized": true
     },
     {
-      "id": "cluster-735d76e7edaf",
-      "headline": "Merkez Bankası'ndan faiz indirimi bekleyenlere kötü haber: Yabancı bankalar tarih verdi",
-      "category": "Makro & TCMB",
+      "id": "cluster-dd9f8dcb7a88",
+      "headline": "SPK'dan Borsa ve Fonlara Yönelik Yeni Düzenlemeler",
+      "category": "Gündem & X",
       "is_breaking": false,
       "source_count": 2,
       "sources": [
         {
-          "name": "12punto",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2NSaklkRXE3VlFQZVlDMlRQR2tiWUdzQXhBOTdtU2xjTG43UXZ3M3lPMEVlOXAxTlFLWW9OM2ZZekVmVTJMRFNGYWpJYXRhckNNdEd1dy1QM3lWWjdBRzE0aThZZ3JJaUpYZ3VDcGRlS250VHREeU9TaEhrSkJ3R1JXdlZqYkhkQXVJSkltNWRfc1FwRDA5Q2xRY3luaklxQUd4dG1rZXdWMzBhc0NYQ2V1T3pSUHY1MzE4Z1FvOEk?oc=5"
+          "name": "ŞehirMedya",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckZCVGZKYXh4TUxXeHpmVmM3cXVfdm4yWTJJak5xalc2UVMyUW1FSk1UWVhIVWlnSEVkNDktWVlKV3F2TzZWajBxN2lOYUpYbFZSVnp4dnh5RjZlX1ZFQmI0b2U4RU9UZTR3cThTeGhUZm5zTXJpZHVCVzZ0dGxINWxtTThHRjNHRWZPMC0wU3BGU0pYcW1wX2J3Qkg4QQ?oc=5"
         },
         {
-          "name": "CNN Türk",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM1lBYWI5a1o0Q05OUjZ4WC12Rkw3VVZDUFZDQ2stZEJtV1ZuQ1F2QzMyQmMzX0wyZS1NRjMxMjF4TV9Dc1F6SC05R0k2RmVYUm16MDJzZEM3Q0UzODRSeFhuVUNzaW5jTG5aSGZPS3NLSXU2VzVFdHQ3Vl85SEgzeVBCWENDcWd4dmJkeDRqNVVHN0NvSld0elFnNVFpbnVEV3F4aWdSSUY0MHZQNWtFaDBkVkpzQQ?oc=5"
+          "name": "Borsa Gundem",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1dLTkkyaHd3VnRtNEhyY0tkZGg1MGRFMXhaSUQ1X1NheXBoUS00RHdDa3dqMTNwejBHLW5SSVZteGNNa2paVm5MUExOdXg2TGxtWmt6THNJU2N3RzM5YUIwSEMzclhDMmhyZzVCX2NLMTlOTXNJaVA4NlZIMThMWGRUQ0hZTUlkS3E0ODZZWGtWUQ?oc=5"
         }
       ],
-      "published_at": "2026-12-08T07:21:00+00:00",
+      "published_at": "2026-12-07T11:47:01+00:00",
       "bullets": [
-        "2 farklı ekonomi kaynağında öne çıkan başlık.",
-        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
+        "Sermaye Piyasası Kurulu (SPK), borsa ve yatırım fonlarının işleyişine ilişkin yeni düzenleme gündemini kamuoyu ile paylaştı.",
+        "Söz konusu düzenlemelerin, piyasaların şeffaflığı ve işleyiş mekanizmaları üzerinde uzun vadeli yapısal etkiler doğurması beklenmektedir."
       ],
-      "ai_synthesized": false
+      "ai_synthesized": true
     }
   ],
   "articles": [
+    {
+      "id": "20596fc358a7",
+      "title": "Küresel Piyasalar: Wall Street toparlandı, Asya borsalarında Fed tedirginliği",
+      "source": "Para Analiz",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUUUtRFQ2bXhkX1hXV2V6SXRpaWVqV3M2LXpQUF90VG1pVk9qeENKMlM5WnhZV1poTXFzZURfenhmRlRiX29PcWlaYUhTcnhUbG1ibTBRV19NMVJiLUk0b2U0aE1XU1JfSXl2MGUyRUNMT3o1SGRUQXB5MDZGTzI0aEJNSlBKLXZJMEpqdERWNGNONm11SDRBUWpjVVZyX3IxaEZIcFBOQ2lZWjdxcmpjRg?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-09T01:05:49+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Wall Street piyasalarında toparlanma görülürken, Asya borsalarında Fed kaynaklı tedirginlikler takip ediliyor. Küresel hisse senedi piyasalarında bu gelişmeler etkili oldu."
+    },
+    {
+      "id": "334320b2b450",
+      "title": "SPK’dan TFG İstanbul’a geçici faaliyet durdurma kararı",
+      "source": "Cumhuriyet",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjFjeS1OZFR3d0x2U21UX0l6ZUd4M0dIaURpRVRQaDd5dXZBNXJaZDJnSlMtbkJwZGZyQWdubUt6ZUtDeXBwakVjaHAyVnE3VkEyWkF4UDRYbVNPSlUwOWRQOFZKOWt4Nnp3UUMyeV9EbG8taDN0VHQ0YkNlNmJkWWhxZkgwYUFGNUFqU1lId1VXSVJDN0paZzgzWUpTMEhrNlE?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-08T20:49:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Sermaye Piyasası Kurulu (SPK), TFG İstanbul hakkında geçici faaliyet durdurma kararı aldı. Alınan bu karar aracı kurumun faaliyetlerini doğrudan etkiliyor."
+    },
+    {
+      "id": "1d0612a36bcc",
+      "title": "TCMB’nin yılın son faiz kararı için hangi beklenti öne çıkıyor?",
+      "source": "Paratic Haber",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZll5RTRsTGZSMDJNVVVzMzdQUnN1M3l3Y0h4b09KZ1psWkpXLXdoY0VBVlE0UGItTHJFWG5lRElMSXhvejN2cldHRnd1X2tzRm02cnAxRjNfT3BnTGJLaFAwZF9sRHRESmtTaUVkT1RGU2ZCOTBiV3JRdWwzZ052OTdmdk9jdjJCOXc?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-08T19:14:59+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) yılın son faiz kararına yönelik piyasa beklentileri ön plana çıkmaya başladı. Para politikasındaki bu süreç ekonomide yakından izleniyor."
+    },
     {
       "id": "72508b490869",
       "title": "8 Aralık 2026 Piyasa Kapanışı: BIST 100 %0,25 düştü, dolar 51,0402 ₺, gram altın 6.226 ₺",
@@ -111,21 +169,8 @@
       "published_at": "2026-12-08T17:07:20+00:00",
       "is_breaking": false,
       "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "35eff726aa98",
-      "title": "Wall Street'te Nvidia depremi sürüyor",
-      "source": "Para Analiz",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1Z0l4VllDcmZoak05WU1vckJfbng1REliYVhvOHd6U1JUYUszUzRTWEUyamFTWnlsLU9QbWljQlRzX0tnY21Pb3haVkhWZ0V5SGl5ZmtRc1pYWW5RWXJzbUJXWEItZG12TWluaHNJVmNLWlZsOTJFaGxEaGhxQQ?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-08T16:23:26+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [
-        "NVDA"
-      ]
+      "related_tickers": [],
+      "ai_summary": "8 Aralık 2026 piyasa kapanış verilerine göre BIST 100 endeksi yüzde 0,25 oranında geriledi. Aynı kapanışta dolar 51,0402 TL, gram altın ise 6.226 TL seviyesinde gerçekleşti."
     },
     {
       "id": "c1b1a47c74ee",
@@ -137,7 +182,8 @@
       "published_at": "2026-12-08T15:47:00+00:00",
       "is_breaking": false,
       "impact_level": "medium",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul seansı düşüşle tamamlarken, altın fiyatlarında yukarı yönlü hareketler görüldü. Borsa ve kıymetli madenler piyasası bu kapanış verileriyle günü tamamladı."
     },
     {
       "id": "aa512f6c525d",
@@ -149,7 +195,8 @@
       "published_at": "2026-12-08T14:41:00+00:00",
       "is_breaking": true,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul A.Ş. tarafından Kamuyu Aydınlatma Platformu'na (KAP) yapılan bildirimde bazı işlemlerin iptal edildiği açıklandı. Söz konusu duyuru Borsa İstanbul pay piyasasını ilgilendiriyor."
     },
     {
       "id": "ef9355201857",
@@ -161,7 +208,8 @@
       "published_at": "2026-12-08T14:20:00+00:00",
       "is_breaking": false,
       "impact_level": "normal",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Altın ve dolar piyasaları açısından önümüzdeki 48 saat içinde yapılacak kritik açıklamalar bekleniyor. Piyasalar bu açıklamaların varlık fiyatları üzerindeki etkilerini izliyor."
     },
     {
       "id": "a0e9008e43d1",
@@ -173,7 +221,23 @@
       "published_at": "2026-12-08T14:14:25+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "ABD Merkez Bankası'nın (Fed) faiz kararı yarın kamuoyuna açıklanacak. Aralık ayı ve 2027 yılına ilişkin faiz beklentileri küresel piyasalarda odak noktası oldu."
+    },
+    {
+      "id": "40e5fc202df2",
+      "title": "Borsa İstanbul: VERTU hissesinde devre kesici uygulandı",
+      "source": "Yeni Şafak",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUVpWcFBBbkpXckVabXpaUE11cm5jRFFRYm9KZG5fdkFqNUJCZjVoUHVDSkpEd2VoNkxtX1VYaUl3MjEzaHVJMTA3WDE5WUsyY2FlUE9iUnNqclFEYVJVWTZmZGtfczE5dlVXbFN2OEdOSTBBcnF2bVZfS3ptbmJzSUlqczB6MUN0TGtTWnh1Ukw0U3NfOW9aeVYzajJhM2JhTmhnbkpkZXBFaVRoMGp4MFF3UjhGRS1Vcko3WDc0Vl8xa1I2ZU9sOVFhNmxNYmEzNnhyQm1BYVFvN0R4UHZKRQ?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-08T14:13:00+00:00",
+      "is_breaking": true,
+      "impact_level": "high",
+      "related_tickers": [
+        "VERTU"
+      ],
+      "ai_summary": "Borsa İstanbul'da işlem gören VERTU hisselerinde devre kesici uygulaması devreye sokuldu. Bu önlem ilgili pay senedindeki aşırı fiyat hareketleri nedeniyle alındı."
     },
     {
       "id": "e00bd7633e1d",
@@ -185,7 +249,8 @@
       "published_at": "2026-12-08T13:20:00+00:00",
       "is_breaking": false,
       "impact_level": "normal",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Küresel bankalar 2027 yılı altın fiyatı tahminlerine ilişkin art arda değerlendirmelerde bulundu. Analistler ve banka raporları gelecek dönemdeki kıymetli maden seyrini ele alıyor."
     },
     {
       "id": "4b27fbd1916a",
@@ -197,19 +262,8 @@
       "published_at": "2026-12-08T12:20:58+00:00",
       "is_breaking": false,
       "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "b280604804d7",
-      "title": "İşte Fed kararı öncesi masadaki senaryolar! Altın ve gümüşte satış baskısı neden arttı?",
-      "source": "Bigpara",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdHdMZ0dlT3lzNU5RSEhlTEtZOG9HdHg3U2VITmJ6LWN2WUdINWhuVHpzWndkUDNzYy1pRVZqLTYyeURuUGRMa2RlQ0hZZGlhdkR1R2tXSG4wODlfc3R2OGdfc1JCb0YxQXVWNG9LTUJUcGpkbkhXV0EzR0VzSlVBeDBSRkNZaTZZQ3lVY2FyQkZMLXJBcEhab2RHTmo5YUVRd0ZJZGZmT0c3ai0wdjRVZVF5dFhrbFE?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-08T11:32:33+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da BIST 100 endeksi düşüş eğilimini sürdürerek son 13 ayın en düşük seviyesine geriledi. Hisse senetleri piyasasındaki bu zayıf görünüm devam ediyor."
     },
     {
       "id": "b26d836a8ec9",
@@ -221,7 +275,8 @@
       "published_at": "2026-12-08T10:38:31+00:00",
       "is_breaking": false,
       "impact_level": "medium",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da işlem gören 4 farklı şirketin hisselerinde fiili dolaşım oranları değiştirildi. Bu oran güncellemeleri ilgili pay senetlerinin piyasa yapılarını etkiliyor."
     },
     {
       "id": "14c312450ea3",
@@ -233,43 +288,21 @@
       "published_at": "2026-12-08T10:10:04+00:00",
       "is_breaking": false,
       "impact_level": "medium",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "BIST 100 endeksi son 13 ayın en düşük seviyesine gerilerken, bankacılık sektöründe zayıf bir tablo izlendi. Borsa İstanbul genelindeki bu düşüş hisse endekslerine yansıdı."
     },
     {
-      "id": "ace319d6d69d",
-      "title": "Gözler yılın son faiz kararında! Beklentiler belli oldu",
-      "source": "Konya Şehir Haberleri",
+      "id": "3f290c0d1354",
+      "title": "Fon vurgununun ardından yatırım fonları eridi: İki ayda 511,5 milyar TL kayıp",
+      "source": "TR724",
       "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNanA1QWJwWEpEV2E3ckdZeFJwSWN4WlRJQnl2bU5FM0R6bC1haDByRW1HeDVMdXNjRkRzRkVLdmo1VHFDdmlXenZiNGUxaGJlS0NzSWVGbXpNQVFja2pLbDR4SkxSYWJFbzNRUk9sbkJfV3Z0YUpGVTJVMmZReUVXQTFuc25kNUxWWkVQQW4xcHp1NGI5LXpOMUFIWkJ2RDhL0gGmAUFVX3lxTE1WdXItMTFRN2pnX3ZIdlVMX29TWk92M2tJeHYyZ1k2SURWR29CRHMtRjNyUE52dU4zekplOS1BbklBRU5pSW16bklqSDFzLU9VbWJFSmxzekxEcFNLaGg4Wk81bTd6NzRsRGtLc3N1WEN6S3BzLWxrR3k1a0ZYTUpMMVE5WXpMS3F5X01TV096ZmIwNjZOWXByX2tVc0JiUEZzZkJLWmc?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-08T07:35:37+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQml6OFlxWUlmck84WWxKWXBfODFfWlMzbzRwLU5FbmtXZHBYT2tFeHA5YmFqYnQzVk50X0FtN2VpNDAxeVRVUWpnWFl1Wjh3TWZzOFE4OGt3NWdGSXA3MmFZN1B0QVVkd2tUZmlGUEpzNXlzdkN3UGVSMXBWclh0MWMtZmQ3d1AzcEpZOVV2NzJqUQ?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-08T07:49:11+00:00",
       "is_breaking": false,
       "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "6a17f16069d0",
-      "title": "Altın yeniden yükselişe geçti! Piyasalar Fed’e kilitlendi",
-      "source": "Saray Medya",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2o1QzJIWnhqOEhHVWxHTG5HdXR2eVdvZmIwdUg1OTJhTW5WN1B6YVpSRU1hNXFsMTlNVXBJMThVTGF0UzI2bE1scWhUMTdNbFppWjg4d19LVi1wTmxNRGJtYjVQRkNtSkJzaUJvTkRmcFpvN3Y2Z0piTElIeGlDZjEzOWZtTTJLNnlEcDFxNXZnczdzbTlqX3RDR0hWdw?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-08T07:34:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "735d76e7edaf",
-      "title": "Merkez Bankası'ndan faiz indirimi bekleyenlere kötü haber: Yabancı bankalar tarih verdi",
-      "source": "12punto",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2NSaklkRXE3VlFQZVlDMlRQR2tiWUdzQXhBOTdtU2xjTG43UXZ3M3lPMEVlOXAxTlFLWW9OM2ZZekVmVTJMRFNGYWpJYXRhckNNdEd1dy1QM3lWWjdBRzE0aThZZ3JJaUpYZ3VDcGRlS250VHREeU9TaEhrSkJ3R1JXdlZqYkhkQXVJSkltNWRfc1FwRDA5Q2xRY3luaklxQUd4dG1rZXdWMzBhc0NYQ2V1T3pSUHY1MzE4Z1FvOEk?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-08T07:21:00+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Yaşanan fon vurgununun ardından yatırım fonlarında önemli miktarda sermaye çıkışı ve erime meydana geldi. İki aylık süreçte fon piyasasında toplam 511,5 milyar TL tutarında kayıp yaşandı."
     },
     {
       "id": "345527546668",
@@ -281,7 +314,8 @@
       "published_at": "2026-12-08T07:20:00+00:00",
       "is_breaking": false,
       "impact_level": "normal",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul seansa 10.726,42 puan seviyesinden başlangıç yaptı. Hisse senedi piyasası günün ilk işlemlerini bu değerle açtı."
     },
     {
       "id": "ced16e5fd19e",
@@ -293,7 +327,8 @@
       "published_at": "2026-12-08T07:09:17+00:00",
       "is_breaking": false,
       "impact_level": "medium",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalarda Nasdaq vadeli kontratlarında toparlanma görülürken petrol fiyatları 90 doların altında seyrediyor. Emtia ve vadeli işlem piyasalarında bu seviyeler takip ediliyor."
     },
     {
       "id": "cbfa563df7ed",
@@ -305,7 +340,47 @@
       "published_at": "2026-12-08T06:40:05+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalar ABD Merkez Bankası (Fed) ve Türkiye Cumhuriyet Merkez Bankası'nın (TCMB) alacağı faiz kararlarına odaklandı. Para politikasındaki bu beklentiler piyasaların yönünü şekillendiriyor."
+    },
+    {
+      "id": "fe8b78bf7d87",
+      "title": "Küresel piyasalar karışık seyrediyor",
+      "source": "Gazete3",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrOUVLUnQxNkpDOHhoWkQ0SlR5blJmTmtQNjZhaXVLdFZkUDlrM0xoRVphSGNzZlBZeXVlbDVUMkZIYWVfbFptVi1ValM1UkpwMGx4bmRQVWZSeFpZbGI1WlpsOGQtTHRObWEzaHB3OHN2UzNBcnc?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-08T06:39:30+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Küresel hisse senedi ve emtia piyasaları hafta boyunca karışık bir seyir izliyor. Uluslararası borsalardaki bu dalgalanma yatırımcılarca takip ediliyor."
+    },
+    {
+      "id": "7f29ad5ea258",
+      "title": "Altında kritik eşik aşıldı! Gözler Fed'in faiz kararında",
+      "source": "Posta",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMFVtZFE2ekJteDVKeExlendjb21UbnBfdklIdlM1MjVyRzEtb0Fwdzg4UXpHM3psMk80UlhLZjg2R1B5eG9QZGNWbnllWWJZZVVwY2Z0Z2o5TW5tNk9VODVHaTNZRTBWQVdGc1c1OV9pRDZZOGFVSlhVcXZJTHFHSjJnaDctc1VvWWxFRDMxNXRfT0liZzlQenNB?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-08T06:33:30+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Altın fiyatlarında kritik eşikler geride bırakılırken piyasaların dikkati Fed'in faiz kararına çevrildi. Kıymetli maden fiyatları bu beklentilerle hareket ediyor."
+    },
+    {
+      "id": "006a6d36e410",
+      "title": "Küresel piyasalar Fed kararına odaklandı",
+      "source": "Afyon Star Haber",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSGJlcUVxT0d6WWF5Y3lXMHZ2c3hndGszZmFNUmd3MTVRSXk0YmNCNzIyUFF1ZUdfdUVGdkNfME92cVMxeEIzVHoxVTFlb0J4QXJHakYxWDRXd3czSHhzWUpxeEVoMWVZREdET2VjYlBpYmFlZGRxNkp3ZEFhWFpNTno5eVpvQQ?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-08T05:55:03+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Küresel finans piyasaları tamamen ABD Merkez Bankası'nın (Fed) açıklayacağı faiz kararına odaklandı. Yatırımcılar para politikası adımlarını yakından izliyor."
     },
     {
       "id": "1798e3f5dc2c",
@@ -317,31 +392,8 @@
       "published_at": "2026-12-08T05:48:00+00:00",
       "is_breaking": false,
       "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "48b8e0adfda0",
-      "title": "Küresel piyasalar Fed kararına odaklandı",
-      "source": "hibya.com",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmVkdROFlzN1FwV2djMk1iQUFfOUxISTFwN3dYVk1OTTQ4dFZ4c2U3NzFjdUF5VTEyWE9oUWpGYzFiY082ODBXM3V4TzNMMkFJRlNwS0VuZ1FFT3ZXenNubDZSVlVzSlh1ODFidm56X29Zallv?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-08T05:45:20+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
-    },
-    {
-      "id": "bc23dac03a98",
-      "title": "Küresel altın fiyatları Fed'in faiz kararı öncesinde dengelendi",
-      "source": "EKOTÜRK",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcngxNDZkLTl1SXN0bnZHRUktZFR4WjVXSFVaWjBKVE9HNGVZR3lJb2R4ODZEeEdoYjVacl9vR2FCaHVtN2xoVGt5M2FOWTR2NlVwcHlKcmlLMlNJbkZKOGJ5aUFIbWJuWDY1Zmg5ZVNnY1FuQmkwZlAyZWo4XzkyM01VZHFxQTdEUkRaUA?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-08T05:34:20+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul şirketlerine ilişkin 8 Aralık tarihli gelişmeler haber akışında yer aldı. İlgili şirketlerin duyuruları yatırımcıların takibine sunuldu."
     },
     {
       "id": "647c9cff9c0a",
@@ -353,7 +405,8 @@
       "published_at": "2026-12-08T05:31:01+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalarda Fed'in adımları odak noktası haline geldi. Teknoloji sektöründeki gelişmeler de piyasaların gündeminde yer aldı."
     },
     {
       "id": "d1385a373c8c",
@@ -365,7 +418,34 @@
       "published_at": "2026-12-07T13:17:24+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "JPMorgan, Türkiye Cumhuriyet Merkez Bankası'na yönelik Mart ayına ilişkin öngörülerini paylaştı. Bankanın bu konudaki beklentileri raporlandı."
+    },
+    {
+      "id": "dd9f8dcb7a88",
+      "title": "Borsa yatırımcıları dikkat! SPK'dan önemli düzenleme",
+      "source": "ŞehirMedya",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckZCVGZKYXh4TUxXeHpmVmM3cXVfdm4yWTJJak5xalc2UVMyUW1FSk1UWVhIVWlnSEVkNDktWVlKV3F2TzZWajBxN2lOYUpYbFZSVnp4dnh5RjZlX1ZFQmI0b2U4RU9UZTR3cThTeGhUZm5zTXJpZHVCVzZ0dGxINWxtTThHRjNHRWZPMC0wU3BGU0pYcW1wX2J3Qkg4QQ?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-07T11:47:01+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Sermaye Piyasası Kurulu borsada işlem yapan yatırımcıları ilgilendiren yeni bir düzenleme duyurdu. Yapılan açıklamalar piyasa katılımcılarıyla paylaşıldı."
+    },
+    {
+      "id": "f85c874bf37d",
+      "title": "SPK, yatırım fonları aracılığıyla işlenen suçların cezalarını ağırlaştırmaya hazırlanıyor- Evrensel",
+      "source": "Evrensel",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMWhNeDZLQTRDT01tekdJM3RCTlgwcFRoWFIxUEY0TzRhMnhaNU1uRzlqUHV3c2pBYzFQVzhFaG5rNzlUM2RhR1A3OTZ1RU9YR2NJQkNSWUNtZzJXaC1MQS1FTDMzbzIzZ05jSVRnOVBucFlBNnFuQUh3bF9VZ0p6V1pUcDV6THBBTUczb3o1eDlPWFpHeHN2TGR0LXlfLWs5SEp2UE8xN2pDM0E2RUtQRFoxTmlwYlR0ZGt5aTR4dXludEdwYk1lblMya0NobjZoZmtDbW94VEVPaDhORkdlaDVHLXV3UUFjbkc2d0tQYUpXOTZKVF9OeFA5UEJKM1NQcFJxSTNlMUFudDd6UnpDQUFEempEYndyM1VF?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-07T09:03:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Sermaye Piyasası Kurulu, yatırım fonları aracılığıyla işlenen suçlara yönelik cezaları artırma hazırlığı yapıyor. Mevzuat değişiklikleriyle ilgili çalışmalar sürdürülüyor."
     },
     {
       "id": "cf7b5688fb54",
@@ -377,7 +457,8 @@
       "published_at": "2026-12-07T08:20:50+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Amerika Birleşik Devletleri'nde enflasyon verileri ve Fed'in kararları haftanın ana gündemini oluşturuyor. Küresel piyasalar bu gelişmeler etrafında şekilleniyor."
     },
     {
       "id": "eb4c03320815",
@@ -389,7 +470,47 @@
       "published_at": "2026-12-07T08:17:18+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Donald Trump, Federal Rezerv'e faiz indirimi çağrısında bulundu. Piyasalar ise faiz politikalarına yönelik beklentilerini değerlendiriyor."
+    },
+    {
+      "id": "bea22b7edb18",
+      "title": "SPK, sermaye piyasalarında şeffaflığı ve güveni artıracak yeni adımlar atıyor",
+      "source": "DHA | Demirören Haber Ajansı",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeV9wSVA0Yk1UTlAtNXdsZll2RzVrbkZfdFNkUjJQSzg0VTdVWDcwWjJIUXpPTWYyWlA4YlIwTENEVUVrMnR1VldSOGh0eTJmTUdxMXNFT0NadWtXUDRXNjlfX0lGVWhQeURwYm95M25NTHVwTjRpR29qdjV2bFNPNll3cjdGam9iRFFFU29PaDBmR2g3bDBkYTN0WDhZRHJ5VzNMX2Q2UWd4bmJIZ3M0aFo5Vk9JZw?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-07T07:53:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Sermaye Piyasası Kurulu, sermaye piyasalarında şeffaflığı ve güveni artırmak amacıyla yeni tedbirler alıyor. Açıklanan adımlar piyasanın işleyişini etkileyecek."
+    },
+    {
+      "id": "776eaab916ea",
+      "title": "SPK, sermaye piyasalarında atılan adımları ve gelecek planlarını duyurdu",
+      "source": "Paratic Haber",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1ljOW1BWU1QUjR2RXRXXzhEZGZqNGhvbXZmSG1UUk5Qb1A2R3pRUGZzdlpocVJkY2hSdk9uTkpfOWwyZUJjTnhzZktMb2daNFozQ0xsel9vXzdlRmZPdUl6TVotR0pYV2NmcGxvbGI3ekdraHZzZ3BBdzJQNzZCUG1oTHhEUm1Uc1JXalNvOXJvM1AzeDZr?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-07T07:50:30+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Sermaye Piyasası Kurulu, piyasalarda atılan adımları ve gelecek dönem planlamalarını kamuoyuna açıkladı. Yapılan duyurular stratejik hedefleri kapsıyor."
+    },
+    {
+      "id": "7d37936ded28",
+      "title": "SPK'den yeni düzenleme: Nitelikli yatırımcı sınırı 50 milyon TL oldu",
+      "source": "Manşet Haber",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnd4UDJYaVB1UE9HTV9nb240RTVsMnB4SDU4Mm5BLVpsZEMzQzlZYVMxLVpySHJWNldteG5FS0drQ3JhN0RYWkZSM0lhOHdvOGY5elVYNnQ0OVdTbzdMTFlBMkpjcjd3X0hZb3NiUlhBWlZGSFEzcy1MU0VNdWpkNnZIMHk5dGhjbENCTkh6NHFKOTFTOVNsOUZ2T2t4SGc?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-07T07:30:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Sermaye Piyasası Kurulu yeni bir düzenlemeyle nitelikli yatırımcı sınırını 50 milyon TL olarak belirledi. Karar resmi süreçlerin ardından yürürlüğe girdi."
     },
     {
       "id": "1acaeba548e2",
@@ -401,7 +522,60 @@
       "published_at": "2026-12-07T07:23:25+00:00",
       "is_breaking": false,
       "impact_level": "normal",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalar haftanın ilk işlemlerinde satış baskısıyla karşılaştı. Uluslararası borsalarda bu eğilimle birlikte hareketlilik gözlendi."
+    },
+    {
+      "id": "52a1846c640e",
+      "title": "SPK'dan yeni düzenleme açıklaması: Yapay zeka destekli erken uyarı sistemi oluşturulacak",
+      "source": "Gazete Oksijen",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm9zZklTcGVUS0lUSVhiQ0dRckN2am5wcEZDV0hVYjR2b0cwc2ZiTDBORW9SR0VzTm8yYXA2dThwMTdMUmxyUEltYW5LTHh2Ql9FUVVGSXFUdm56S1lDWlpKMlJudjFNUVRhdjFDMEFJNmNVdjhGVmtFbXNlUEpwT3VfcnAwS2NzdGU2VXozaWZEeTBwWDdxek16YnhieWpRd2loQUloeC04M0JjMnUwX3FPMEdIQjhZMjZtdXVJOUFHMTRxMFE?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-07T06:47:00+00:00",
+      "is_breaking": true,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Sermaye Piyasası Kurulu yeni düzenleme kapsamında yapay zeka destekli erken uyarı sistemi kurulacağını açıkladı. Bu sistemle piyasa denetimlerinin etkinliği artırılacak."
+    },
+    {
+      "id": "e16e2a0ba7ff",
+      "title": "SPK, Borsa ve fonlara ilişkin düzenleme gündemini açıkladı",
+      "source": "Borsa Gundem",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1dLTkkyaHd3VnRtNEhyY0tkZGg1MGRFMXhaSUQ1X1NheXBoUS00RHdDa3dqMTNwejBHLW5SSVZteGNNa2paVm5MUExOdXg2TGxtWmt6THNJU2N3RzM5YUIwSEMzclhDMmhyZzVCX2NLMTlOTXNJaVA4NlZIMThMWGRUQ0hZTUlkS3E0ODZZWGtWUQ?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-07T06:38:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Sermaye Piyasası Kurulu borsa ve yatırım fonlarına yönelik güncel düzenleme gündemini paylaştı. Kurulun yeni dönem çalışma alanları netleşti."
+    },
+    {
+      "id": "51c2e872d836",
+      "title": "SPK yeni düzenlemeleri açıkladı",
+      "source": "Haber Global",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ia1pPXzBkRlBKMzJPTWw3U2hXUWRpdDZjWkVOSTIzYU1rTmJGRFdGS2tBelVRUWhnWUVETHRNbWtVVnVQRnlWLTllQmxmLWhVVDBMRFR4TTk5VThwMFRrdjJDQ3EwWFFURUxJZnRoT0d5cVBRNlplcmpB?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-07T06:34:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Sermaye Piyasası Kurulu sermaye piyasalarına yönelik yeni düzenlemelerini kamuoyuna duyurdu. Açıklanan kararlar piyasa genelini ilgilendiriyor."
+    },
+    {
+      "id": "59acac90d041",
+      "title": "SPK'dan piyasa suçlarına karşı yeni hamle: Ağır ceza ve yapay zekâ destekli denetim hazırlığı",
+      "source": "Ekonomim",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb2FSVGY0Y3BuaU9IUExkNWhCVVFxODZKd09Pdm93dFQ1LWIyV3QzOFNGNXd4UUdiMnk0WTdzMy1TRG9TYmxpVjJQenhpYjBKelUxb01aVDdaWnVwSXlxRXZZZnVjenJlWWlPNm9DbVZRcWxOTzNKRjcwR2h6UUZMN2t1YmRraUpvTGdlZW5mUVZHQXdxVGdFR01TZXc5LXJXdGF6bkh5RE1aSF9yN1l1TFRtbVFMdndYbk9JZkxkbjhhNXNMelBkSGNhYlJqQzJXR3lkTk9kMlhOTWlSdC1Zd0x1NGxfb28?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-07T06:30:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Sermaye Piyasası Kurulu piyasa suçlarına karşı daha ağır cezalar ve yapay zekâ destekli denetim mekanizmaları hazırlıyor. Yeni hamleyle denetim kapasitesinin artırılması hedefleniyor."
     }
   ],
   "notification_candidates": [
@@ -413,11 +587,25 @@
       "body": "KAP — BORSA İSTANBUL A.Ş. — İşlem İptali",
       "source": "Yeni Şafak",
       "category": "Borsa & KAP",
-      "ai_summary": "",
+      "ai_summary": "Borsa İstanbul A.Ş. tarafından Kamuyu Aydınlatma Platformu'na (KAP) yapılan bildirimde bazı işlemlerin iptal edildiği açıklandı. Söz konusu duyuru Borsa İstanbul pay piyasasını ilgilendiriyor.",
       "impact_level": "high",
       "related_tickers": [],
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRm5Kc3VsbDhTd2hqTjY1Szd0VmRqUm9TZVpIeXNVV2hkM1kyRV90Wk1SUDZncmpSRHdUejVhcGtUaUxXU1FXQThFeGdyaEhad3pGNHZuQk1FYzI5emEtcHl2X2E0Yk1MTl9iMWozR1lUeFE4WU9oU2NiSm14SzFWSGtkblFwcEszcV9BWlRzcEg2WFRJ?oc=5",
       "published_at": "2026-12-08T14:41:00+00:00"
+    },
+    {
+      "id": "52a1846c640e",
+      "notification_key": "8f946b7be8a9",
+      "title": "Gündem & X • Gazete Oksijen",
+      "headline": "SPK'dan yeni düzenleme açıklaması: Yapay zeka destekli erken uyarı sistemi oluşturulacak",
+      "body": "SPK'dan yeni düzenleme açıklaması: Yapay zeka destekli erken uyarı sistemi oluşturulacak",
+      "source": "Gazete Oksijen",
+      "category": "Gündem & X",
+      "ai_summary": "Sermaye Piyasası Kurulu yeni düzenleme kapsamında yapay zeka destekli erken uyarı sistemi kurulacağını açıkladı. Bu sistemle piyasa denetimlerinin etkinliği artırılacak.",
+      "impact_level": "high",
+      "related_tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbm9zZklTcGVUS0lUSVhiQ0dRckN2am5wcEZDV0hVYjR2b0cwc2ZiTDBORW9SR0VzTm8yYXA2dThwMTdMUmxyUEltYW5LTHh2Ql9FUVVGSXFUdm56S1lDWlpKMlJudjFNUVRhdjFDMEFJNmNVdjhGVmtFbXNlUEpwT3VfcnAwS2NzdGU2VXozaWZEeTBwWDdxek16YnhieWpRd2loQUloeC04M0JjMnUwX3FPMEdIQjhZMjZtdXVJOUFHMTRxMFE?oc=5",
+      "published_at": "2026-12-07T06:47:00+00:00"
     }
   ]
 }

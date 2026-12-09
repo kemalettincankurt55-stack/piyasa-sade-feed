@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T17:14:15.590571+00:00",
-  "istanbul_time": "08.12.2026 20:14",
-  "date": "08.12.2026",
+  "generated_at": "2026-12-09T02:39:14.502776+00:00",
+  "istanbul_time": "09.12.2026 05:39",
+  "date": "09.12.2026",
   "market_status": "closed",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
@@ -19,7 +19,7 @@
       "price": 10665.3,
       "previous_close": 10692.37,
       "change_percent": -0.25,
-      "as_of": "2026-12-08T17:14:11.417016+00:00"
+      "as_of": "2026-12-09T02:39:10.578304+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,73 +27,71 @@
       "price": 13414.95,
       "previous_close": 13446.83,
       "change_percent": -0.24,
-      "as_of": "2026-12-08T17:14:11.417016+00:00"
+      "as_of": "2026-12-09T02:39:10.578304+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.0423,
-      "previous_close": 51.0189,
-      "change_percent": 0.05,
-      "as_of": "2026-12-08T17:14:11.417016+00:00"
+      "price": 51.068,
+      "previous_close": 51.0627,
+      "change_percent": 0.01,
+      "as_of": "2026-12-09T02:39:10.578304+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.5019,
-      "previous_close": 55.4009,
-      "change_percent": 0.18,
-      "as_of": "2026-12-08T17:14:11.417016+00:00"
+      "price": 55.5042,
+      "previous_close": 55.4639,
+      "change_percent": 0.07,
+      "as_of": "2026-12-09T02:39:10.578304+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3795.1,
-      "previous_close": 3784.8,
-      "change_percent": 0.27,
-      "as_of": "2026-12-08T17:14:11.417016+00:00"
+      "price": 3771.3,
+      "previous_close": 3797.1,
+      "change_percent": -0.68,
+      "as_of": "2026-12-09T02:39:10.578304+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6227.94,
-      "previous_close": 6208.19,
-      "change_percent": 0.32,
-      "as_of": "2026-12-08T17:14:11.417016+00:00"
+      "price": 6192.0,
+      "previous_close": 6233.71,
+      "change_percent": -0.67,
+      "as_of": "2026-12-09T02:39:10.578304+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-08",
+    "id": "morning-2026-12-09",
     "type": "morning",
-    "date": "08.12.2026",
+    "date": "09.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Piyasa Açılışına 30 dk • 08.12.2026",
-    "headline": "BIST açılışı öncesi piyasa görünümü ve günün başlıkları (08.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10665.3 (-%0.25). Döviz ve emtia görünümü: Dolar/TL 51.0423 (+%0.05) · Gram Altın 6227.94 TL (+%0.32).",
+    "title": "☀️ Güne Başlarken: Piyasalar ve Gündem",
+    "headline": "BIST 100 endeksi önceki günü yüzde 0,25 düşüşle tamamlarken, gözler TCMB ve Fed kararlarına çevrildi.",
+    "notification_body": "BIST 100 yüzde 0,25 gerilerken, bugün TCMB ve Fed beklentileri ile küresel gelişmeler takip ediliyor.",
     "bullets": [
-      "Son işlem gününde BIST 100 10665.3 (-%0.25) seviyesinden kapandı; 625 ana hisseden 277 hisse artıda, 316 hisse ekside yer aldı.",
-      "Döviz ve emtia görünümü: Dolar/TL 51.0423 (+%0.05) · Gram Altın 6227.94 TL (+%0.32).",
-      "Gündem başlığı: 8 Aralık 2026 Piyasa Kapanışı: BIST 100 %0,25 düştü, dolar 51,0402 ₺, gram altın 6.226 ₺.",
-      "Gündem başlığı: Wall Street'te Nvidia depremi sürüyor.",
-      "Gündem başlığı: Borsa İstanbul günü düşüşle kapattı: Altın yükseldi."
+      "Önceki işlem gününde BIST 100 endeksi yüzde 0,25 değer kaybederek 10.665,30 puan seviyesinden kapanış gerçekleştirdi.",
+      "Döviz tarafında Dolar/TL 51,0680 seviyesinden işlem görürken, Euro/TL 55,5042 seviyesinde yer aldı.",
+      "Kıymetli madenlerde Ons altın 3.771,30 dolara gerilerken, gram altın 6.192 TL seviyesinden karşılık buldu.",
+      "Bugün piyasaların odağında TCMB'nin yılın son faiz kararı beklentileri, Fed'in yaklaşan faiz kararları ve küresel ekonomik veriler bulunuyor."
     ],
-    "ai_generated": false
+    "ai_generated": true
   },
   "evening": {
-    "id": "evening-2026-12-08",
+    "id": "evening-2026-12-09",
     "type": "evening",
-    "date": "08.12.2026",
+    "date": "09.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti • BIST 100 10665.3 (-%0.25)",
-    "headline": "Borsa İstanbul gün sonu özeti: 277 yükselen, 316 düşen (08.12.2026)",
-    "notification_body": "BIST 100 10665.3 (-%0.25). 625 ana BIST hissesinden 316 tanesi düşüşte, 277 tanesi yükselişte kapattı.",
+    "title": "🌙 Akşam Kapanış Özeti: Borsa ve Veriler",
+    "headline": "Borsa İstanbul'da negatif seyir devam ederken, 316 hisse değer kaybetti.",
+    "notification_body": "BIST 100 endeksi günü düşüşle tamamlarken, 316 hisse geriledi, 277 hisse yükseldi.",
     "bullets": [
-      "Taranan 625 ana BIST hissesinden 277 tanesi günü yükselişle, 316 tanesi düşüşle tamamladı.",
-      "BIST 100 10665.3 (-%0.25) · Dolar/TL 51.0423 (+%0.05) · Gram Altın 6227.94 TL (+%0.32).",
-      "Son seansta öne çıkan yükselenler: BRKVY (+%10.00), GZNMI (+%10.00), NETGL (+%10.00).",
-      "Satış baskısının yoğunlaştığı hisseler: ARMGD (-%10.00), PRZMA (-%10.00), GUNDG (-%9.98).",
-      "Öne çıkan ekonomi başlığı: 8 Aralık 2026 Piyasa Kapanışı: BIST 100 %0,25 düştü, dolar 51,0402 ₺, gram altın 6.226 ₺."
+      "Bugün Borsa İstanbul genelinde taranan 625 hissenin 316'sı düşerken, 277 hisse yükseldi, 32 hisse ise yatay seyretti.",
+      "BIST 100 endeksi günü yüzde 0,25 oranında düşüşle 10.665,30 puandan kapattı.",
+      "Günlük bazda en çok yükselen hisseler arasında BRKVY, GZNMI ve NETGL yüzde 10 artışla öne çıktı.",
+      "ARMGD, PRZMA ve GUNDG ise günün en çok düşüş yaşayan hisseleri arasında yer aldı."
     ],
-    "ai_generated": false
+    "ai_generated": true
   }
 }
