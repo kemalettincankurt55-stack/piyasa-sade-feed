@@ -1,97 +1,99 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T19:00:19.329928+00:00",
-  "istanbul_time": "09.12.2026 22:00",
-  "date": "09.12.2026",
-  "market_status": "closed",
-  "active_mode": "evening",
+  "generated_at": "2026-12-10T08:19:34.016082+00:00",
+  "istanbul_time": "10.12.2026 11:19",
+  "date": "10.12.2026",
+  "market_status": "open",
+  "active_mode": "morning",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 355,
-    "decliners": 225,
-    "unchanged": 45,
-    "total": 625
+    "advancers": 302,
+    "decliners": 246,
+    "unchanged": 74,
+    "total": 622
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10812.17,
-      "previous_close": 10665.3,
-      "change_percent": 1.38,
-      "as_of": "2026-12-09T19:00:01.918616+00:00"
+      "price": 10764.25,
+      "previous_close": 10812.17,
+      "change_percent": -0.44,
+      "as_of": "2026-12-10T08:19:29.417748+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13626.32,
-      "previous_close": 13414.95,
-      "change_percent": 1.58,
-      "as_of": "2026-12-09T19:00:01.918616+00:00"
+      "price": 13556.65,
+      "previous_close": 13626.32,
+      "change_percent": -0.51,
+      "as_of": "2026-12-10T08:19:29.417748+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.0207,
-      "previous_close": 51.0627,
-      "change_percent": -0.08,
-      "as_of": "2026-12-09T19:00:01.918616+00:00"
+      "price": 51.0927,
+      "previous_close": 51.0553,
+      "change_percent": 0.07,
+      "as_of": "2026-12-10T08:19:29.417748+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.3755,
-      "previous_close": 55.4639,
-      "change_percent": -0.16,
-      "as_of": "2026-12-09T19:00:01.918616+00:00"
+      "price": 55.553,
+      "previous_close": 55.6135,
+      "change_percent": -0.11,
+      "as_of": "2026-12-10T08:19:29.417748+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3806.7,
-      "previous_close": 3797.1,
-      "change_percent": 0.25,
-      "as_of": "2026-12-09T19:00:01.918616+00:00"
+      "price": 3780.6,
+      "previous_close": 3801.8,
+      "change_percent": -0.56,
+      "as_of": "2026-12-10T08:19:29.417748+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6244.33,
-      "previous_close": 6233.71,
-      "change_percent": 0.17,
-      "as_of": "2026-12-09T19:00:01.918616+00:00"
+      "price": 6210.27,
+      "previous_close": 6240.53,
+      "change_percent": -0.48,
+      "as_of": "2026-12-10T08:19:29.417748+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-09",
+    "id": "morning-2026-12-10",
     "type": "morning",
-    "date": "09.12.2026",
+    "date": "10.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Güne Başlarken: Piyasalar ve Gündem",
-    "headline": "BIST 100 endeksi önceki günü yüzde 0,25 düşüşle tamamlarken, gözler TCMB ve Fed kararlarına çevrildi.",
-    "notification_body": "BIST 100 yüzde 0,25 gerilerken, bugün TCMB ve Fed beklentileri ile küresel gelişmeler takip ediliyor.",
+    "title": "☀️ Piyasa Açılışına 30 dk • 10.12.2026",
+    "headline": "BIST açılışı öncesi piyasa görünümü ve günün başlıkları (10.12.2026)",
+    "notification_body": "Son kapanış: BIST 100 10764.25 (-%0.44). Döviz ve emtia görünümü: Dolar/TL 51.0927 (+%0.07) · Gram Altın 6210.27 TL (-%0.48).",
     "bullets": [
-      "Önceki işlem gününde BIST 100 endeksi yüzde 0,25 değer kaybederek 10.665,30 puan seviyesinden kapanış gerçekleştirdi.",
-      "Döviz tarafında Dolar/TL 51,0680 seviyesinden işlem görürken, Euro/TL 55,5042 seviyesinde yer aldı.",
-      "Kıymetli madenlerde Ons altın 3.771,30 dolara gerilerken, gram altın 6.192 TL seviyesinden karşılık buldu.",
-      "Bugün piyasaların odağında TCMB'nin yılın son faiz kararı beklentileri, Fed'in yaklaşan faiz kararları ve küresel ekonomik veriler bulunuyor."
+      "Son işlem gününde BIST 100 10764.25 (-%0.44) seviyesinden kapandı; 622 ana hisseden 302 hisse artıda, 246 hisse ekside yer aldı.",
+      "Döviz ve emtia görünümü: Dolar/TL 51.0927 (+%0.07) · Gram Altın 6210.27 TL (-%0.48).",
+      "Gündem başlığı: Borsa güne düşüşle başladı.",
+      "Gündem başlığı: Piyasalarda Günün İlk Rakamları: Dolar ve Borsa İstanbul’da Son Durum!.",
+      "Gündem başlığı: Küresel Piyasalar ABD Enflasyon Verisine, Yurt İçi Piyasalar İse TCMB Kararına Odaklandı."
     ],
-    "ai_generated": true
+    "ai_generated": false
   },
   "evening": {
-    "id": "evening-2026-12-09",
+    "id": "evening-2026-12-10",
     "type": "evening",
-    "date": "09.12.2026",
+    "date": "10.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: BIST 100 Yükseldi",
-    "headline": "Borsa İstanbul günü alıcılı bir seyirle tamamlarken, 625 hisseden 355'i günü yükselişle kapattı.",
-    "notification_body": "BIST 100 %1,38 artışla 10.812 puana yükseldi. Genişlik raporuna göre 355 hisse değer kazanırken 225 hisse geriledi.",
+    "title": "🌙 Borsa Kapanış Özeti • BIST 100 10764.25 (-%0.44)",
+    "headline": "Borsa İstanbul gün sonu özeti: 302 yükselen, 246 düşen (10.12.2026)",
+    "notification_body": "BIST 100 10764.25 (-%0.44). 622 ana BIST hissesinden 246 tanesi düşüşte, 302 tanesi yükselişte kapattı.",
     "bullets": [
-      "Borsa İstanbul'da bugün taranan 625 hissenin 355'i yükselirken, 225 hisse değer kaybetti, 45 hisse ise yatay kaldı.",
-      "BIST 100 endeksi günü %1,38 artışla 10.812,17 seviyesinden, BIST 30 endeksi ise %1,58 yükselişle 13.626,32 puandan tamamladı.",
-      "Dolar/TL 51,02 (%-0,08) ve Euro/TL 55,37 (%-0,16) seviyelerinde hafif geri çekilme yaşarken, gram altın 6.244 TL (%0,17) civarında alıcı buldu.",
-      "HEDEF, LYDYE, PATEK, ISDMR ve SMART hisseleri günlük bazda en çok yükselen ilk 5 şirket arasında yer aldı."
+      "Taranan 622 ana BIST hissesinden 302 tanesi günü yükselişle, 246 tanesi düşüşle tamamladı.",
+      "BIST 100 10764.25 (-%0.44) · Dolar/TL 51.0927 (+%0.07) · Gram Altın 6210.27 TL (-%0.48).",
+      "Son seansta öne çıkan yükselenler: PRKAB (+%9.99), MANAS (+%9.97), ANELE (+%9.95).",
+      "Satış baskısının yoğunlaştığı hisseler: TRHOL (-%9.95), KERVN (-%9.90), ALVES (-%9.30).",
+      "Öne çıkan ekonomi başlığı: Borsa güne düşüşle başladı."
     ],
-    "ai_generated": true
+    "ai_generated": false
   }
 }
