@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T21:59:45.773980+00:00",
-  "istanbul_time": "12.12.2026 00:59",
+  "generated_at": "2026-12-12T20:46:07.685489+00:00",
+  "istanbul_time": "12.12.2026 23:46",
   "date": "12.12.2026",
   "market_status": "weekend",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
     "advancers": 199,
-    "decliners": 395,
+    "decliners": 396,
     "unchanged": 30,
-    "total": 624
+    "total": 625
   },
   "indices": {
     "XU100": {
@@ -19,7 +19,7 @@
       "price": 10775.95,
       "previous_close": 10839.46,
       "change_percent": -0.59,
-      "as_of": "2026-12-11T21:59:44.083814+00:00"
+      "as_of": "2026-12-12T20:46:06.083410+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,39 +27,39 @@
       "price": 13591.05,
       "previous_close": 13652.88,
       "change_percent": -0.45,
-      "as_of": "2026-12-11T21:59:44.083814+00:00"
+      "as_of": "2026-12-12T20:46:06.083410+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.1718,
+      "price": 51.152,
       "previous_close": 51.1353,
-      "change_percent": 0.07,
-      "as_of": "2026-12-11T21:59:44.083814+00:00"
+      "change_percent": 0.03,
+      "as_of": "2026-12-12T20:46:06.083410+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2072,
+      "price": 55.1619,
       "previous_close": 55.0815,
-      "change_percent": 0.23,
-      "as_of": "2026-12-11T21:59:44.083814+00:00"
+      "change_percent": 0.15,
+      "as_of": "2026-12-12T20:46:06.083410+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3753.2,
+      "price": 3743.7,
       "previous_close": 3745.8,
-      "change_percent": 0.2,
-      "as_of": "2026-12-11T21:59:44.083814+00:00"
+      "change_percent": -0.06,
+      "as_of": "2026-12-12T20:46:06.083410+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6174.81,
+      "price": 6156.8,
       "previous_close": 6158.24,
-      "change_percent": 0.27,
-      "as_of": "2026-12-11T21:59:44.083814+00:00"
+      "change_percent": -0.02,
+      "as_of": "2026-12-12T20:46:06.083410+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "kapali",
     "title": "📅 Hafta Sonu Piyasa Özeti • 12.12.2026",
     "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seans ve ekonomi gündemi (12.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10775.95 (-%0.59). Döviz ve emtia görünümü: Dolar/TL 51.1718 (+%0.07) · Gram Altın 6174.81 TL (+%0.27).",
+    "notification_body": "Son kapanış: BIST 100 10775.95 (-%0.59). Döviz ve emtia görünümü: Dolar/TL 51.152 (+%0.03) · Gram Altın 6156.8 TL (-%0.02).",
     "bullets": [
-      "Son işlem gününde BIST 100 10775.95 (-%0.59) seviyesinden kapandı; 624 ana hisseden 199 hisse artıda, 395 hisse ekside yer aldı.",
-      "Döviz ve emtia görünümü: Dolar/TL 51.1718 (+%0.07) · Gram Altın 6174.81 TL (+%0.27).",
-      "Gündem başlığı: Borsa İstanbul haftayı kayıpla tamamladı.",
-      "Gündem başlığı: Haftanın kazandıran ve kaybettiren yatırımları belli oldu: Bir fon bir de dolar kazandırdı.",
-      "Gündem başlığı: Borsa İstanbul'dan 5 Hissede Tedbir Uygulaması Başladı."
+      "Son işlem gününde BIST 100 10775.95 (-%0.59) seviyesinden kapandı; 625 ana hisseden 199 hisse artıda, 396 hisse ekside yer aldı.",
+      "Döviz ve emtia görünümü: Dolar/TL 51.152 (+%0.03) · Gram Altın 6156.8 TL (-%0.02).",
+      "Gündem başlığı: Bakan Şimşek fon mağdurlarına yapılan ödemeyi açıkladı: 200 milyar lira dağıtıldı.",
+      "Gündem başlığı: Maliye Bakanı Şimşek, muhalefetin fon eleştirilerine yanıt verdi: 'Yaptırım yetkisi bakanlıkta değil, SPK’de'- Evrensel.",
+      "Gündem başlığı: 2027 Bütçesi Genel Kurul’da: İYİ Partili Erhan Usta’dan Bakan Şimşek’e Fon Tepkisi."
     ],
     "ai_generated": false
   },
@@ -85,14 +85,14 @@
     "date": "12.12.2026",
     "ready_at_tr": "kapali",
     "title": "📊 Son İşlem Günü Özeti • BIST 100 10775.95 (-%0.59)",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seansta 199 yükselen, 395 düşen (12.12.2026)",
-    "notification_body": "BIST 100 10775.95 (-%0.59). 624 ana BIST hissesinden 395 tanesi düşüşte, 199 tanesi yükselişte kapattı.",
+    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seansta 199 yükselen, 396 düşen (12.12.2026)",
+    "notification_body": "BIST 100 10775.95 (-%0.59). 625 ana BIST hissesinden 396 tanesi düşüşte, 199 tanesi yükselişte kapattı.",
     "bullets": [
-      "Taranan 624 ana BIST hissesinden 199 tanesi son işlem gününü yükselişle, 395 tanesi düşüşle tamamladı.",
-      "BIST 100 10775.95 (-%0.59) · Dolar/TL 51.1718 (+%0.07) · Gram Altın 6174.81 TL (+%0.27).",
-      "Son seansta öne çıkan yükselenler: MANAS (+%10.00), PRZMA (+%10.00), INVES (+%10.00).",
+      "Taranan 625 ana BIST hissesinden 199 tanesi son işlem gününü yükselişle, 396 tanesi düşüşle tamamladı.",
+      "BIST 100 10775.95 (-%0.59) · Dolar/TL 51.152 (+%0.03) · Gram Altın 6156.8 TL (-%0.02).",
+      "Son seansta öne çıkan yükselenler: MANAS (+%10.00), PRZMA (+%10.00), VERUS (+%10.00).",
       "Satış baskısının yoğunlaştığı hisseler: DURDO (-%9.98), ANELE (-%9.97), TRHOL (-%9.95).",
-      "Öne çıkan ekonomi başlığı: Borsa İstanbul haftayı kayıpla tamamladı."
+      "Öne çıkan ekonomi başlığı: Bakan Şimşek fon mağdurlarına yapılan ödemeyi açıkladı: 200 milyar lira dağıtıldı."
     ],
     "ai_generated": false
   }
