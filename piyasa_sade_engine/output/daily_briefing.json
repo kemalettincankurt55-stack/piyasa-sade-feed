@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T01:14:33.176763+00:00",
-  "istanbul_time": "16.12.2026 04:14",
+  "generated_at": "2026-12-16T16:00:28.874474+00:00",
+  "istanbul_time": "16.12.2026 19:00",
   "date": "16.12.2026",
   "market_status": "closed",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 256,
-    "decliners": 333,
-    "unchanged": 35,
+    "advancers": 98,
+    "decliners": 516,
+    "unchanged": 10,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10896.56,
-      "previous_close": 10888.3,
-      "change_percent": 0.08,
-      "as_of": "2026-12-16T01:14:28.170641+00:00"
+      "price": 10707.79,
+      "previous_close": 10896.56,
+      "change_percent": -1.73,
+      "as_of": "2026-12-16T16:00:17.535732+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13719.73,
-      "previous_close": 13708.68,
-      "change_percent": 0.08,
-      "as_of": "2026-12-16T01:14:28.170641+00:00"
+      "price": 13458.2,
+      "previous_close": 13719.73,
+      "change_percent": -1.91,
+      "as_of": "2026-12-16T16:00:17.535732+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.263,
+      "price": 51.2749,
       "previous_close": 51.2474,
-      "change_percent": 0.03,
-      "as_of": "2026-12-16T01:14:28.170641+00:00"
+      "change_percent": 0.05,
+      "as_of": "2026-12-16T16:00:17.535732+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1512,
+      "price": 54.8211,
       "previous_close": 55.152,
-      "change_percent": -0.0,
-      "as_of": "2026-12-16T01:14:28.170641+00:00"
+      "change_percent": -0.6,
+      "as_of": "2026-12-16T16:00:17.535732+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3715.1,
+      "price": 3646.9,
       "previous_close": 3738.1,
-      "change_percent": -0.62,
-      "as_of": "2026-12-16T01:14:28.170641+00:00"
+      "change_percent": -2.44,
+      "as_of": "2026-12-16T16:00:17.535732+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6123.02,
+      "price": 6012.01,
       "previous_close": 6159.05,
-      "change_percent": -0.59,
-      "as_of": "2026-12-16T01:14:28.170641+00:00"
+      "change_percent": -2.39,
+      "as_of": "2026-12-16T16:00:17.535732+00:00"
     }
   },
   "morning": {
@@ -83,14 +83,14 @@
     "type": "evening",
     "date": "16.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti",
-    "headline": "Borsa İstanbul'da satıcılı seyrin ardından piyasa genelinde düşüşler öne çıktı.",
-    "notification_body": "BIST 100 günü sınırlı bir değişimle tamamlarken, taranan hisselerin çoğunluğunda satıcılı bir seyir izlendi.",
+    "title": "🌙 Borsa Kapanış Özeti: BIST ve Altında Düşüş Derinleşti",
+    "headline": "Borsa İstanbul'da satış ağırlıklı bir gün geride kalırken, altın fiyatlarında da geri çekilme kaydedildi.",
+    "notification_body": "BIST 100 endeksi günü %1,73 düşüşle tamamlarken, toplam 516 hisse değer kaybetti; gram altın 6.012 TL oldu.",
     "bullets": [
-      "Borsa İstanbul'da taranan 624 hissenin 333'ü günü düşüşle tamamlarken, 256 hisse yükseldi, 35 hisse ise yatay kaldı.",
-      "BIST 100 endeksi günü %0,08 artışla 10.896,56 puandan kapatırken, BIST 30 endeksi de %0,08 değer kazancıyla paralel bir görünüm sergiledi.",
-      "Dolar/TL %0,03 sınırlı artışla 51,26 seviyesinden işlem görürken, gram altın %0,59 düşüşle 6.123,02 TL seviyesinde kapandı.",
-      "SANEL, EMKEL ve SKYLP günlük bazda %10,0 artışla en çok yükselen hisseler arasında yer alırken; FZLGY ve ODINE %10,0 düşüşle en çok gerileyenler oldu."
+      "Borsa İstanbul'da bugün taranan 624 hissenin 516'sı düşerken, yalnızca 98 hisse yükseliş kaydetti ve genelinde satış baskısı hâkim oldu.",
+      "BIST 100 endeksi günü yüzde 1,73 düşüşle 10.707,79 puandan, BIST 30 endeksi ise yüzde 1,91 kayıpla 13.458,20 puandan kapattı.",
+      "Dolar/TL sınırlı bir artışla 51,27 seviyesinden işlem görürken, ons altındaki yüzde 2,44'lük düşüşe paralel olarak gram altın 6.012,01 TL'ye geriledi.",
+      "Günün öne çıkan şirket gelişmelerinden biri Meditera'nın Altera Medikal’i devralarak birleşme kararı alması oldu."
     ],
     "ai_generated": true
   }
