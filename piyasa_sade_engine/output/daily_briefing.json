@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T11:42:27.493609+00:00",
-  "istanbul_time": "17.12.2026 14:42",
+  "generated_at": "2026-12-17T17:21:22.095932+00:00",
+  "istanbul_time": "17.12.2026 20:21",
   "date": "17.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 364,
-    "decliners": 219,
-    "unchanged": 41,
+    "advancers": 299,
+    "decliners": 286,
+    "unchanged": 39,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10899.45,
+      "price": 10891.46,
       "previous_close": 10707.79,
-      "change_percent": 1.79,
-      "as_of": "2026-12-17T11:42:22.347128+00:00"
+      "change_percent": 1.72,
+      "as_of": "2026-12-17T17:21:14.941382+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13723.57,
+      "price": 13711.58,
       "previous_close": 13458.2,
-      "change_percent": 1.97,
-      "as_of": "2026-12-17T11:42:22.347128+00:00"
+      "change_percent": 1.88,
+      "as_of": "2026-12-17T17:21:14.941382+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.3016,
+      "price": 51.2984,
       "previous_close": 51.2907,
       "change_percent": 0.02,
-      "as_of": "2026-12-17T11:42:22.347128+00:00"
+      "as_of": "2026-12-17T17:21:14.941382+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0369,
+      "price": 55.0626,
       "previous_close": 54.8111,
-      "change_percent": 0.41,
-      "as_of": "2026-12-17T11:42:22.347128+00:00"
+      "change_percent": 0.46,
+      "as_of": "2026-12-17T17:21:14.941382+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3692.6,
+      "price": 3706.2,
       "previous_close": 3638.8,
-      "change_percent": 1.48,
-      "as_of": "2026-12-17T11:42:22.347128+00:00"
+      "change_percent": 1.85,
+      "as_of": "2026-12-17T17:21:14.941382+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6090.52,
+      "price": 6112.57,
       "previous_close": 6000.51,
-      "change_percent": 1.5,
-      "as_of": "2026-12-17T11:42:22.347128+00:00"
+      "change_percent": 1.87,
+      "as_of": "2026-12-17T17:21:14.941382+00:00"
     }
   },
   "morning": {
@@ -83,16 +83,15 @@
     "type": "evening",
     "date": "17.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti • BIST 100 10899.45 (+%1.79)",
-    "headline": "Borsa İstanbul gün sonu özeti: 364 yükselen, 219 düşen (17.12.2026)",
-    "notification_body": "BIST 100 10899.45 (+%1.79). 624 ana BIST hissesinden 219 tanesi düşüşte, 364 tanesi yükselişte kapattı.",
+    "title": "🌙 Borsa Kapanış Özeti: 17 Aralık 2026",
+    "headline": "Borsa İstanbul günü yükselişle tamamlarken, 299 hisse değer kazandı.",
+    "notification_body": "BIST 100 %1,72 yükseldi, 299 hisse güne pozitif kapanışla yansıdı. Detaylar ve kapanış verileri bültende.",
     "bullets": [
-      "Taranan 624 ana BIST hissesinden 364 tanesi günü yükselişle, 219 tanesi düşüşle tamamladı.",
-      "BIST 100 10899.45 (+%1.79) · Dolar/TL 51.3016 (+%0.02) · Gram Altın 6090.52 TL (+%1.50).",
-      "Son seansta öne çıkan yükselenler: NETAS (+%10.00), HATSN (+%9.98), PKART (+%9.98).",
-      "Satış baskısının yoğunlaştığı hisseler: KARTN (-%9.97), GUNDG (-%9.96), DURKN (-%9.93).",
-      "Öne çıkan ekonomi başlığı: TCMB: Enflasyonun ana eğilimi kasımda yüzde 1,7’ye geriledi."
+      "Borsa İstanbul'da bugün taranan 624 hissenin 299'u yükselirken, 286 hisse düştü ve 39 hisse yatay seyretti.",
+      "BIST 100 endeksi günü %1,72 artışla 10.891,46 puandan tamamlarken, BIST 30 endeksi de %1,88'lik kazançla 13.711,58 puana ulaştı.",
+      "Dolar/TL 51,2984 seviyesinde yatay bir hareket sergilerken, gram altın %1,87'lik artışla 6.112,57 TL seviyesine yükseldi.",
+      "Günün en çok yükselen hisseleri arasında EUHOL, NETAS ve KUVVA yer alırken; RUZYE, BINBN ve SKYLP en çok düşüş yaşayan paylar oldu."
     ],
-    "ai_generated": false
+    "ai_generated": true
   }
 }
