@@ -1,71 +1,87 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T16:57:15.105615+00:00",
+  "generated_at": "2026-12-18T21:10:33.581854+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
-      "id": "cluster-da1c5f36ce08",
-      "headline": "Borsa Günü Pozitif Kapattı: BIST 100 Yükseldi, Döviz Ve Altın Son Durum",
+      "id": "cluster-ce73956533a9",
+      "headline": "Borsa İstanbul'da Yeni Dönem ve Piyasa Gelişmeleri",
       "category": "Borsa & KAP",
       "is_breaking": false,
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         {
           "name": "Finans Hattı",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTZ4T3F3U1JVSW5wN3hlWmtYOWFJUVI5NDdEbHVzMzc4Y3lQd2NBcUUwS3BDcWRQTUkzc0toVThBVG1UQVRlcHhxN1N1QWNSbjJHbEhtWURYQU1xS253R05vUnFETnBOTExrY204RjNPQ1hQc3BEdmZiX3V0TFlxa0lvU3oya2RVVUdWZE5LUEx6NTVNU0U2NG1qOA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2lzVTd6VVZzc0FEUlhaRF94c1dEd1F3cjdFUTJnQllvcGFmcjktMDFIVUJMdjZydl80cXN2WV8xTEhVeUVhUVdFQ0gzWWstLWpGWWtCV2FwQ3pXQ1dyYmFOSUpMSGRiQUhvN3NoNXdNdFBBZWJkZmxKY0ZSWkpEZnZJcUhJekxCOVgyTGxfRmJadw?oc=5"
         },
         {
-          "name": "Nirvana Haber",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JNmF0X0UwSGJIc0dQODExMXRYUnR6YzZ1SHB5SzBmMWItTGtSTVdpQXRWUVcwMktQeWt5dWpRZWZoLW02WlphQ1JmMlRuclYtQTRTOVllanRlWThfeXdndWwxeGt1SWtXYzZnUnpwNmVCdXB1N3dv?oc=5"
+          "name": "Borsa Gundem",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNG01Ym9kWnlzejY4T01yTkxqVzBWM29NXzlQN2ZjR3BOTXMxMnNzZzZuVFZUcWdOT2FJVVZpclBUMlJEMzhLQ1YxampPR012OG5wSXFXcXRGYmplQmg0SWVwSGFrUTl2SWdtaXFLbGVxM3VZWlhFZjh0RktLSlI2elZlbExPZDRGVXM2UFNHeHI4Z1RnalE?oc=5"
+        },
+        {
+          "name": "borsagundem.com.tr",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbG94YXg3eXFFWGc1RFNReWpVMkxjRGozUzVYSE85Rk9COWpzUFJ2dzVocXh4RXR5WUxobXVIUy1oM0R5cGFMM1dNRFJJWUFVVnFuZVVkckJVa0ZPaUtVa0RkbkNRQTBXN2V6bWtXM0YzVERUX0E0Yll5MU42QmlBeHRza0traTRGLUk1NjA0SWZRMTI0NC1YamxleGNoTUk?oc=5"
         },
         {
           "name": "Ekovitrin Haber",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWjA3RXdTeG16bHZUdmdJZkhXNUEwOFZ6cnBwSFNZai1rTFM5aHA3bEw3ckJpVXlXdUZIclNoeG5wYl9fQWxjMHlyY0hXRk5vVzBMLTJ1OXI0YXV2R0gweWtjLWlmZHVIQk5VeUk3cUpjQjhBeHA0UnB4cDFyeDE4SkpRWV9QNU1lYXVrSzY2ZnB3YjJkN0gwVExwSHJmbzA?oc=5"
         }
       ],
-      "published_at": "2026-12-18T15:45:12+00:00",
+      "published_at": "2026-12-18T20:52:40+00:00",
       "bullets": [
-        "3 farklı ekonomi kaynağında öne çıkan başlık.",
-        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
-      ],
-      "ai_synthesized": false
-    },
-    {
-      "id": "cluster-7a428a977d6e",
-      "headline": "Borsa Haftayı Yükselişle Kapattı",
-      "category": "Borsa & KAP",
-      "is_breaking": true,
-      "source_count": 1,
-      "sources": [
-        {
-          "name": "CNN Türk",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnA2R3pTZ3BobG5MbkI1Z21BNHFCWUN3N2NpOGtUNGFMR25RYml4U1REamJya1YybVdEZll0b1ZYTWxXYXZ1dmRyMDF1WnNndXZIZ1NfYjAyQXRsRElJVDZCRGVRNFItWEUwRmhEdFVrdDhaT1prTllNZjFaaklZZ1VzLVd4dHRkdGgySkZR?oc=5"
-        }
-      ],
-      "published_at": "2026-12-18T15:35:54+00:00",
-      "bullets": [
-        "Borsa İstanbul, haftanın son işlem gününü yukarı yönlü bir seyirle tamamladı.",
-        "Piyasadaki bu hareketlilik, yatırımcıların hafta kapanışındaki genel fiyatlamalarını ve risk iştahını yansıttı."
+        "Borsa İstanbul'da pazar güncellemeleri kapsamında yeni hisse dağılımları duyurulurken, BIST 100 endeksi gün içinde 11 bin puan seviyesini test etti.",
+        "Piyasadaki bu gelişmelerin ardından yatırımcılar hisse bazlı para giriş-çıkışları ile tavan ve tabandaki lot hareketlerini yakından takip ediyor."
       ],
       "ai_synthesized": true
     },
     {
-      "id": "cluster-65a4180acf6c",
-      "headline": "Borsa İstanbul'da para girişi ve çıkışının yoğun olduğu hisseler",
+      "id": "cluster-bfacaec26b52",
+      "headline": "Küresel Para Politikaları ve Merkez Bankalarının Yol Haritaları Gündemde",
+      "category": "Makro & TCMB",
+      "is_breaking": false,
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Yenigün Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEpwLWQzVmM2YjYxQjlFVXRmc0RqQkxHVndZX0h0Vm1RQUhZOUFUekstelNzSGVnNjcwektBbTVIb1p5LThxSDhXUzY4c3pMUmVkaHhubFRlOUxVT0NVQzhwaU9vYjlDd0tHVjVheC1zMHd5RF9WVWx5WG94bWxlNThsaE9zSUUtMGJ5eTQxUzdIRzJpWjVuWXVxWGNIQWhwNXdZVEtyRERrZExaWDdlaTZkbm43VFdFU3V0aw?oc=5"
+        },
+        {
+          "name": "Akdenizmanset",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXQtd3AwTzNZUlJacmh6Y1ZTekQtbDhoejNSUXhYNnQyY3dZUGN0b1lNdzk5T2FuWVg0UFFMeGhMbHZnYS1PNFZuWjNhNmtPXzh2TG11S1A2YWlrS3A5aTFCQmEtLU51UjFoaHU5NkFHWW96NE1WY1BLT0xMdExFdm5yU3R2emFXRUZIdDNYNnVrV0l4aXQza25CeW40Vl81UDlB?oc=5"
+        },
+        {
+          "name": "Bigpara",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVi1NbTFKaWdmMEwxR3pmTnFOR1h6V3BrMEYxRnAwb2dGeC1XRXhJX04wUWp4TnRKcEZBbWhrQ1pnaFpLaFRPSEZpemRSRVVyby1PeTkwQlBGYlluZkhIemhBeVdwTnd3VXdLRzZEQ01OMzZxTlpuU0VlVW1zYU5WLWlmVXBvakpDRkRSdXk2ZGRtbXdWMHNKRzAyUDVQMzVsWFBCREF3NW4?oc=5"
+        },
+        {
+          "name": "Para Analiz",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0l1UFlUX0FCQ1Q1UlBuaEl0c2RIZmI2bzlXbENpS3lNZ3VmYkUyOEJDVW1pWkN0MlU4NXdzdmdwSl9BY1RRWFlnWWl0NVZjRUdPcFdQSDhSZGFhZ2trU3lLNWtCZkNlOXFyVjFYOXpPU0xBZEtEb0p2Y2RlLWFnUFB2cklJYjd6djdqdER2TXBEeXhuYTRFTzdaNVZYOE14ZXVnTEFNbnU5eEZacXBiOERmb2RmMW8?oc=5"
+        }
+      ],
+      "published_at": "2026-12-18T19:08:00+00:00",
+      "bullets": [
+        "Merkez bankaları enflasyon hedefleri, faiz kararları ve orta vadeli yol haritalarını kamuoyuyla paylaştı.",
+        "Açıklanan veriler ve küresel gelişmeler piyasalarda yakından takip edilirken, yatırımcılar makroekonomik verileri izlemeye devam ediyor."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-94d85c9aef8f",
+      "headline": "Borsa günü yükselişle tamamladı",
       "category": "Borsa & KAP",
       "is_breaking": false,
       "source_count": 2,
       "sources": [
         {
-          "name": "borsagundem.com.tr",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbG94YXg3eXFFWGc1RFNReWpVMkxjRGozUzVYSE85Rk9COWpzUFJ2dzVocXh4RXR5WUxobXVIUy1oM0R5cGFMM1dNRFJJWUFVVnFuZVVkckJVa0ZPaUtVa0RkbkNRQTBXN2V6bWtXM0YzVERUX0E0Yll5MU42QmlBeHRza0traTRGLUk1NjA0SWZRMTI0NC1YamxleGNoTUk?oc=5"
+          "name": "Kibris Gerçek",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81SVdQMU03MmhoM1l5c0c5bV9FMGw5X3FubDF3M0VoYUhVQjlKMW1kaGRHWUNKVFZjS3VrN0NuYk81X2loa2ZSV1NhOVAtUFZOaTBiZ2dRRmtsYVVIRlZrSnFuVWwyYnBlTHgxTFRqb00?oc=5"
         },
         {
-          "name": "Borsa Gundem",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmNrRDY3TmFLU0U0N1R2YTljZXUwckQ2a09TVlhHTzVkRXdvemlsV1IyM050MFJhQ3loajFYSnlWMVlzN1NzV0FRQmVFcTh0T3dlOTlfMlB3YjlLQ1JDOGxYTVM2ek5SSWt4WElUT09xMktXTjZ6UGgteWFJVW80cUJLcl90WUQ1RkpXYmltRTA?oc=5"
+          "name": "12punto",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVk5SQ3FmNGZaMjBQU1JNT2s4Y1FlTHBUelpHeWV0MVgxa3ZxTW1yTlNoRzktdlVTNUxacDROS2luYWszajVNcDVEaDcxN19QYkdWaktkM0k2YU45cnE5Rk5KYjlHME1uZFpXTVI5ZHdnTTVUaElHYlhSa3N3UEluc0FyN2RMYTY5dmNhRWZuUnFael9DendsZjZrRHdLT3B1eG5GcEpRRS1LalJNaUpBNTNkOEcwSHc?oc=5"
         }
       ],
-      "published_at": "2026-12-18T15:34:00+00:00",
+      "published_at": "2026-12-18T17:40:00+00:00",
       "bullets": [
         "2 farklı ekonomi kaynağında öne çıkan başlık.",
         "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
@@ -90,8 +106,8 @@
       ],
       "published_at": "2026-12-18T15:20:11+00:00",
       "bullets": [
-        "Gram altın piyasada 6.000 TL'nin altındaki seviyelerden işlem görmeye başladı.",
-        "Fiyat hareketliliklerinin yatırımcıların portföy tercihlerini ve piyasa hacmini etkilemesi beklenmektedir."
+        "Gram altın fiyatı 6.000 TL seviyesinin altına gerilerken piyasalardaki güncel satış fiyatları yatırımcılar tarafından takip edilmektedir.",
+        "Fiyat hareketlilikleri piyasanın genel seyrine ve dönemsel dalgalanmalara bağlı olarak şekillenmektedir."
       ],
       "ai_synthesized": true
     },
@@ -100,15 +116,11 @@
       "headline": "Bitcoin (BTC) ve altın için risk: Japonya Merkez Bankası ve Fed öncülüğündeki küresel sıkılaşma döngüsü",
       "category": "Küresel",
       "is_breaking": false,
-      "source_count": 5,
+      "source_count": 3,
       "sources": [
         {
           "name": "CoinDesk",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVUpnLXhZX01RQXB5anlkeTRJZ29UVmlvR0lZcGhidDYtMzQ3N2dxZjZmYklZWlVpMW5IM0FkMklmR01ZQ2QyVnQ4OU9tcnpOejcyd1NaUWMtMWtNNEQtSFIwTHNUa0NFSU02T0VZWTRfektmZER6WkpEMl9ueG5DOUVWTnlVeGdpVGdObUpIbGRDVm1sam1ITWt2dWVYZHdzaUNZSWhoSHBWZmkwOEczQW5sWHA2RlVjdThib1BNR3h4RXVaa1ZublBYR2ZPdHdIalFoeXNLVQ?oc=5"
-        },
-        {
-          "name": "Bigpara",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVi1NbTFKaWdmMEwxR3pmTnFOR1h6V3BrMEYxRnAwb2dGeC1XRXhJX04wUWp4TnRKcEZBbWhrQ1pnaFpLaFRPSEZpemRSRVVyby1PeTkwQlBGYlluZkhIemhBeVdwTnd3VXdLRzZEQ01OMzZxTlpuU0VlVW1zYU5WLWlmVXBvakpDRkRSdXk2ZGRtbXdWMHNKRzAyUDVQMzVsWFBCREF3NW4?oc=5"
         },
         {
           "name": "hibya.com",
@@ -121,7 +133,7 @@
       ],
       "published_at": "2026-12-18T12:30:06+00:00",
       "bullets": [
-        "5 farklı ekonomi kaynağında öne çıkan başlık.",
+        "3 farklı ekonomi kaynağında öne çıkan başlık.",
         "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
       ],
       "ai_synthesized": false
@@ -129,52 +141,108 @@
   ],
   "articles": [
     {
-      "id": "1ce328db295d",
-      "title": "TCMB’nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5",
-      "source": "Paratic Haber",
+      "id": "ce73956533a9",
+      "title": "Borsa İstanbul Pazar Güncellemesi: Yeni Hisse Dağılımları Açıklandı",
+      "source": "Finans Hattı",
       "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc05NZHRhTFRES0lRbm4wNzduZ2pJbUdpVEtMaTlWMWRUNWVaTXN4c2ZhTUtfRk1lcGJad0otd3h0V1B4V29JMEhzM3ZJOGpiclpYMXVIcndkd1VYM1pDVHdKX0FHbzBnbWF5N0FyaTdpRUp4bG1NeERSamN5ckQ0U19jeTc3THVnNEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2lzVTd6VVZzc0FEUlhaRF94c1dEd1F3cjdFUTJnQllvcGFmcjktMDFIVUJMdjZydl80cXN2WV8xTEhVeUVhUVdFQ0gzWWstLWpGWWtCV2FwQ3pXQ1dyYmFOSUpMSGRiQUhvN3NoNXdNdFBBZWJkZmxKY0ZSWkpEZnZJcUhJekxCOVgyTGxfRmJadw?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-18T20:52:40+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da pazar güncellemesi yapıldı ve yeni hisse dağılımları kamuoyuna duyuruldu. Pazar yapısındaki bu değişiklikler Borsa İstanbul bünyesindeki hisseleri ilgilendiriyor."
+    },
+    {
+      "id": "bfacaec26b52",
+      "title": "2027 yılında enflasyon ne kadar olacak? İlk faiz kararı o gün açıklanacak",
+      "source": "Yenigün Gazetesi",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEpwLWQzVmM2YjYxQjlFVXRmc0RqQkxHVndZX0h0Vm1RQUhZOUFUekstelNzSGVnNjcwektBbTVIb1p5LThxSDhXUzY4c3pMUmVkaHhubFRlOUxVT0NVQzhwaU9vYjlDd0tHVjVheC1zMHd5RF9WVWx5WG94bWxlNThsaE9zSUUtMGJ5eTQxUzdIRzJpWjVuWXVxWGNIQWhwNXdZVEtyRERrZExaWDdlaTZkbm43VFdFU3V0aw?oc=5",
       "category": "Makro & TCMB",
-      "published_at": "2026-12-18T16:32:40+00:00",
+      "published_at": "2026-12-18T19:08:00+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "2027 yılı enflasyon beklentileri ve ilk faiz kararının açıklanacağı tarih gündeme geldi. Ekonomi yönetimi tarafından belirlenen takvim kapsamında kararlar duyurulacak."
+    },
+    {
+      "id": "008acd7c794d",
+      "title": "Merkez Bankası 2027 yol haritasını açıkladı! Enflasyon hedefi yüzde 5",
+      "source": "Akdenizmanset",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXQtd3AwTzNZUlJacmh6Y1ZTekQtbDhoejNSUXhYNnQyY3dZUGN0b1lNdzk5T2FuWVg0UFFMeGhMbHZnYS1PNFZuWjNhNmtPXzh2TG11S1A2YWlrS3A5aTFCQmEtLU51UjFoaHU5NkFHWW96NE1WY1BLT0xMdExFdm5yU3R2emFXRUZIdDNYNnVrV0l4aXQza25CeW40Vl81UDlB?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-18T18:32:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Merkez Bankası 2027 yılına ilişkin yol haritasını kamuoyuyla paylaştı. Açıklanan planda 2027 yılı enflasyon hedefi yüzde 5 olarak belirlendi."
+    },
+    {
+      "id": "676489c58b7d",
+      "title": "TCMB 2027 Yılı Para Politikası'nı yayımladı",
+      "source": "Bigpara",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHowWlFhZ2t2N21QbHhURlAwTGJsTUNrSTJscXE1cDlrRE42Rjd6azRPY09oajNXMU5KRXROQ19hQWRHTGVpaE1MdDRLQS15SlFwNl9EcXRVUURDYWVubWRxNFRwZEQwOW8wOXNBMWgyVElmUHRGXzk4bDdZUUFlbG1WeWE5U2ZRMS1iTlhPdjdpVEVDQVlnR3hSc2hXb1BQNl9CM3EtNzdqRzRmX01NRXhvNkI?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-18T18:22:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Türkiye Cumhuriyet Merkez Bankası 2027 Yılı Para Politikası metnini yayımladı. Yayımlanan politika belgesinde gelecek döneme ait stratejiler yer aldı."
+    },
+    {
+      "id": "94d85c9aef8f",
+      "title": "Borsa günü yükselişle tamamladı",
+      "source": "Kibris Gerçek",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81SVdQMU03MmhoM1l5c0c5bV9FMGw5X3FubDF3M0VoYUhVQjlKMW1kaGRHWUNKVFZjS3VrN0NuYk81X2loa2ZSV1NhOVAtUFZOaTBiZ2dRRmtsYVVIRlZrSnFuVWwyYnBlTHgxTFRqb00?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-18T17:40:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da seans yükselişle tamamlandı. Günlük kapanış verileri endeksteki artışa işaret etti."
+    },
+    {
+      "id": "2249939b7782",
+      "title": "BIST 100 günü yükselişle kapattı: Dolar 51,42 TL, gram altın 6 bin TL seviyesinde",
+      "source": "12punto",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVk5SQ3FmNGZaMjBQU1JNT2s4Y1FlTHBUelpHeWV0MVgxa3ZxTW1yTlNoRzktdlVTNUxacDROS2luYWszajVNcDVEaDcxN19QYkdWaktkM0k2YU45cnE5Rk5KYjlHME1uZFpXTVI5ZHdnTTVUaElHYlhSa3N3UEluc0FyN2RMYTY5dmNhRWZuUnFael9DendsZjZrRHdLT3B1eG5GcEpRRS1LalJNaUpBNTNkOEcwSHc?oc=5",
+      "category": "Altın & Döviz",
+      "published_at": "2026-12-18T16:54:51+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "BIST 100 endeksi günü yükselişle kapattı. Kapanış verilerinde dolar 51,42 TL, gram altın ise 6 bin TL seviyesinde gerçekleşti."
+    },
+    {
+      "id": "d890332be6f4",
+      "title": "Borsa İstanbul’da gün sonu: Tavan ve tabanda bekleyen lotlar",
+      "source": "Borsa Gundem",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNG01Ym9kWnlzejY4T01yTkxqVzBWM29NXzlQN2ZjR3BOTXMxMnNzZzZuVFZUcWdOT2FJVVZpclBUMlJEMzhLQ1YxampPR012OG5wSXFXcXRGYmplQmg0SWVwSGFrUTl2SWdtaXFLbGVxM3VZWlhFZjh0RktLSlI2elZlbExPZDRGVXM2UFNHeHI4Z1RnalE?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-18T16:32:00+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da gün sonu verileri açıklandı. Veriler kapsamında tavan ve tabanda bekleyen lot miktarları listelendi."
     },
     {
       "id": "821fba23fee3",
       "title": "Borsada en çok işlemi hangi aracı kurumlar yaptı?",
-      "source": "www.borsagundem.com.tr",
+      "source": "Borsa Gundem",
       "source_tier": 1,
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDRPMjNnWk9tN0I1em1DRkQ5SzhMN3BmLWdMV0xWbExKc19lVzAyVUp3M2RJbE1wcFpsZ0l4dkluZTZpLS0zcEY4aGV6NWdSN3VUbG5aNHVHQjVTNlBmNFMtall3ZElnT2c3Y2JDdEt6MUZUem1wUU12TXluWHBZY2lRZTF4OThu?oc=5",
       "category": "Borsa & KAP",
       "published_at": "2026-12-18T16:27:00+00:00",
       "is_breaking": false,
       "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "da1c5f36ce08",
-      "title": "Borsa Günü Pozitif Kapattı: BIST 100 Yükseldi, Döviz Ve Altın Son Durum",
-      "source": "Finans Hattı",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTZ4T3F3U1JVSW5wN3hlWmtYOWFJUVI5NDdEbHVzMzc4Y3lQd2NBcUUwS3BDcWRQTUkzc0toVThBVG1UQVRlcHhxN1N1QWNSbjJHbEhtWURYQU1xS253R05vUnFETnBOTExrY204RjNPQ1hQc3BEdmZiX3V0TFlxa0lvU3oya2RVVUdWZE5LUEx6NTVNU0U2NG1qOA?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-18T15:45:12+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "7a428a977d6e",
-      "title": "SON DAKİKA | Borsa haftayı yükselişle tamamladı",
-      "source": "CNN Türk",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnA2R3pTZ3BobG5MbkI1Z21BNHFCWUN3N2NpOGtUNGFMR25RYml4U1REamJya1YybVdEZll0b1ZYTWxXYXZ1dmRyMDF1WnNndXZIZ1NfYjAyQXRsRElJVDZCRGVRNFItWEUwRmhEdFVrdDhaT1prTllNZjFaaklZZ1VzLVd4dHRkdGgySkZR?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-18T15:35:54+00:00",
-      "is_breaking": true,
-      "impact_level": "normal",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da en çok işlem gerçekleştiren aracı kurumlar belirlendi. İşlem hacmi verileri aracı kurum bazında raporlandı."
     },
     {
       "id": "65a4180acf6c",
@@ -186,23 +254,12 @@
       "published_at": "2026-12-18T15:34:00+00:00",
       "is_breaking": false,
       "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "8acb6fb518c4",
-      "title": "BIST 100 kapanışı: Endeks günü yükselişle bitirdi",
-      "source": "Nirvana Haber",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JNmF0X0UwSGJIc0dQODExMXRYUnR6YzZ1SHB5SzBmMWItTGtSTVdpQXRWUVcwMktQeWt5dWpRZWZoLW02WlphQ1JmMlRuclYtQTRTOVllanRlWThfeXdndWwxeGt1SWtXYzZnUnpwNmVCdXB1N3dv?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-18T15:20:45+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da para girişi ve çıkışının yoğunlaştığı hisseler belirlendi. Sermaye hareketlerinin yoğunlaştığı pay senetleri açıklandı."
     },
     {
       "id": "efd963a43493",
-      "title": "Gram altın 6.000 TL'nin altına indi",
+      "title": "Gram altın 6.000 TL altına indi: Son durum",
       "source": "Nirvana Haber",
       "source_tier": 1,
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYlNKMHdYUGFHOFZDb1RGaEcwcFNVOGRNb1lHT3ZlLUF0dHpxbHRxUjNtckNkbmdhZGtwVUxuMjZOOEpHQV94NkxYVW1mMDZBdGVIa2xMS2pMQnJSSVhEZ2RHMHFmbFlfRWRPRXVDZ2xNcWlvcVkxb3ExWkVtaXNTYU9kcms3UQ?oc=5",
@@ -210,19 +267,8 @@
       "published_at": "2026-12-18T15:20:11+00:00",
       "is_breaking": false,
       "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "063f7e88ede8",
-      "title": "Borsa İstanbul’da pay alım satımları ve işlem fiyatları",
-      "source": "Borsa Gundem",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmNrRDY3TmFLU0U0N1R2YTljZXUwckQ2a09TVlhHTzVkRXdvemlsV1IyM050MFJhQ3loajFYSnlWMVlzN1NzV0FRQmVFcTh0T3dlOTlfMlB3YjlLQ1JDOGxYTVM2ek5SSWt4WElUT09xMktXTjZ6UGgteWFJVW80cUJLcl90WUQ1RkpXYmltRTA?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-18T13:04:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Gram altın fiyatı 6.000 TL'nin altına geriledi. Kıymetli maden piyasasındaki güncel fiyat hareketleri raporda yer aldı."
     },
     {
       "id": "9607b263b491",
@@ -234,7 +280,8 @@
       "published_at": "2026-12-18T12:30:06+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Japonya Merkez Bankası ve Fed öncülüğündeki küresel sıkılaşma döngüsü Bitcoin ve altın için risk unsuru olarak değerlendirildi. Küresel para politikalarındaki gelişmeler kripto para ve kıymetli maden piyasalarını etkiliyor."
     },
     {
       "id": "30e32aa72b56",
@@ -246,7 +293,8 @@
       "published_at": "2026-12-18T12:15:33+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Rusya Merkez Bankası yeni faiz kararını açıkladı. Alınan para politikası kararı ülkenin finans piyasaları için duyuruldu."
     },
     {
       "id": "009420ea0068",
@@ -258,31 +306,8 @@
       "published_at": "2026-12-18T10:53:00+00:00",
       "is_breaking": false,
       "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "2afd42981620",
-      "title": "BIST 100 ilk yarıyı günün zirvesinde tamamladı",
-      "source": "Borsa Gundem",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONWpHVWttTU01b2R2N2I4RHpManVMZ2NtclB5dGRjMVBORS1Bb0RCT0t4RnpxTS0yV3dxVXRiR3B2eV9Qb1pTMHMwTmxtMC1id0R2VDR6Wm1teVNHWS1hOUp5eTZuYUd3ai16eTRtVHZYa2RvbklaYS1VdDFRTHNYdTFXMA?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-18T10:22:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": []
-    },
-    {
-      "id": "f8d16fa800b3",
-      "title": "SON DAKİKA 18 ARALIK CUMA ALTIN FİYATLARI |",
-      "source": "Yeni Asır",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdVdXRTRRZk5PQTZVd2hZcmsyNHE2WTZfUlFDOHpOeU5jLVROdGRCb3A2RGtfbFFmUWhBUVZXOWFNNzFKZlN2V2N0OEZzYTdfb1BocWVPMHZEVU5VSWZaZ2RvM25TZHl6Ym1xRnVyejRIWVZaSWxfV1JEZmEwb2JkLXNkNnZzbHpQeU1aRkFRcHBVZ0V0WlQxM3NVRkR5elNMYXQyMGpuc1plbUNVRnYzM0xwQmpWRzN1bmRyTzBvMk1tLUg2UlhPMGp6TTBvVjczeC1odVJKR2FiczhFQ3ZvT2Z3cWRhQklPZUI0ZEJaZXdlckhldm13LVBvWFU?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-18T09:44:12+00:00",
-      "is_breaking": true,
-      "impact_level": "normal",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul'da BIST 100 endeksi gün ortasında zirve yaparak 11 bin puan seviyesini gördü. Endeks seans içinde tarihi eşiklerden birini test etti."
     },
     {
       "id": "cc482d5d3d46",
@@ -297,16 +322,17 @@
       "related_tickers": []
     },
     {
-      "id": "955a4234d10b",
-      "title": "Dönem borcu dilimleri ve kredi kartı azami faiz oranları güncellendi: İşte yeni sınırlar",
-      "source": "Takvim",
+      "id": "c368814a5b11",
+      "title": "TCMB açıkladı: Türkiye'nin net UYP'si belli oldu",
+      "source": "Sabah",
       "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGtCNjhnM1EzMTNjQVlJOVhyMjNiMS1XUGxhTzFiOG95QjNkZmhqY19xVDQ4ZGlibG9xbnFhREY1QkctdV9OTXNFU3pJd29LRjF1LVBzbFllY0lEckhfZU9vV2N2V1cySVFfdVB6RWpEZWlNVWVXX2JqWE5YVlE0ODVfSmhmbGRhTmdyLQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR3FwUjdSaVIyVllEcmJ4bGRPVXlCbUJWTW9IREZMLUl5M2ZMOHlwYk5xTVBxa3FLMEw1OWdUMzBDRC1Hd2pNeFoxTmVzTklpWnBwQ3ZKNy1LZHdzUEtjWl9lMngxWkdudnNWWGFUX0VtOC1WRGNBTWpLNVBGOUg5N21HUi1qc3cyZXAtTE85VdIBkgFBVV95cUxNRFg0WXZNZV8xLWNTZzZjVmxNQVFfTzUwS25TLV9MMVNHQmZqNkhmU3JtbE9YZFprSnY2LWF0TElRQUN6T2JVSzBZVXpncGc5R0JqV1FkTDd4b1VULVpONGZjcE1CQ1czWGllTF9jN2dIQm9VMG96azljRFpRX0pQSC1QcDBnSlZicnh1bVI3TzNsZw?oc=5",
       "category": "Makro & TCMB",
-      "published_at": "2026-12-18T07:52:26+00:00",
+      "published_at": "2026-12-18T07:27:34+00:00",
       "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "TCMB tarafından Türkiye'nin net uluslararası yatırım pozisyonu (UYP) açıklandı. Açıklanan veriler ülkenin dış finansal varlık ve yükümlülük dengesini gösteriyor."
     },
     {
       "id": "e2e7b16c6980",
@@ -318,7 +344,8 @@
       "published_at": "2026-12-18T07:25:10+00:00",
       "is_breaking": false,
       "impact_level": "normal",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalarda merkez bankalarının faiz politikaları ve jeopolitik riskler yakından izleniyor. Uluslararası piyasalardaki bu gelişmeler yatırımcılar tarafından takip ediliyor."
     },
     {
       "id": "cf00c856105e",
@@ -330,7 +357,8 @@
       "published_at": "2026-12-18T06:11:16+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "İngiltere'nin faiz artırımlarında ara vermesi piyasa analizlerine konu oldu. Bu durumun Fed'in 2027 yılına yönelik beklentilerini nasıl etkileyeceği değerlendiriliyor."
     },
     {
       "id": "0ffd0cb43e0d",
@@ -342,19 +370,8 @@
       "published_at": "2026-12-18T04:14:00+00:00",
       "is_breaking": false,
       "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "49ef5417cb15",
-      "title": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenleme",
-      "source": "TRT Haber",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmlVbVNZa3RJM3FrU3M5YWhZNmEwMlRLekp3M1NwWG53NUtqYzdTdnhDSWllaWpxTmdadmJvRFhvajhkX2FvajJYZGYwYWtxd2dDQTUwNGU4dWxNOVpIdTdSb2dGbjlZRnRwbUNKUEhMbS1hcm4xY3dlQUprMHNpb1ZLLUxqRERFT1B5bmZlYlNGZWxwRzR0U3ZIMjhwMDhxMDE4Rlc0UEF0WTZYU1FhZ293anBkdTdT?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-17T21:21:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Altın fiyatları 18 Aralık 2026 tarihinde güne başlangıç yaptı. Çeyrek, gram ve yarım altın satış fiyatları piyasalarda işlem görmeye başladı."
     },
     {
       "id": "26a4883bf6f9",
@@ -366,20 +383,8 @@
       "published_at": "2026-12-17T18:42:52+00:00",
       "is_breaking": false,
       "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "3ba1194bbd44",
-      "title": "Faizi değiştirmeyen İngiltere'den Şubat sinyali",
-      "source": "Bloomberght",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGVJM0NRVE1Id01YUUhiYXBnVHFJMm4waWNlaDFaV01qcjNtbUFDalBLZmZNZi1pcUs0NFhWOE5aUjRJTFY2VG50Q2k3SG5fSklHVzg0Rjh4bkY2by1CakNHQVNJdEtja0lOS29hY2k5eG1jSzZVQ2RXZjQ2NWlTM3Vwd0RtNTZ3Sko2U3VB?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-17T12:02:01+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
       "related_tickers": [],
-      "ai_summary": "İngiltere Merkez Bankası faiz oranlarında değişikliğe gitmedi. Banka şubat ayına ilişkin sinyaller verdi."
+      "ai_summary": "Borsadaki toplam servet kaybının 185 milyar dolara yükseldiği açıklandı. Yaşanan düşüşler piyasalardaki fon ve sermaye hareketleri bağlamında ele alındı."
     },
     {
       "id": "1f5e1c45e80a",
@@ -395,16 +400,17 @@
       "ai_summary": "Dolarda yaşanan küresel artış piyasalarda hareketliliğe neden oldu. Bu durum dot-com krizi endişelerini gündeme getirdi."
     },
     {
-      "id": "5f59caa92794",
-      "title": "AYM'den kripto para kararı! SPK'nın bazı yetkileri iptal edildi",
-      "source": "Nirvana Haber",
+      "id": "6654bb304b64",
+      "title": "Resmi Gazete'de yayımlandı: AYM'den SPK'nın erişim engelleme yetkisine iptal",
+      "source": "KARAR",
       "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcFFsbFZleW1jM0paQXV4bUhVaUl0aDBwazFhempZWG5aMkVsaWlDR1ZKV3BFbEhFQmVSd3JycEZYNnoyOGFlQmc5STN2VHRKbU5UNktGOVI0a3hIckZfX2gzb19OZklhZWlHQi1iZThQamRCTlY3aXNJaU5QRHltdE45ZDJ6ekhBVUtJU1Q5VjNOOU5YdkVnUg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa05OM3oxRTQtZlplQkFIbEItNzlJVkpONUxoQTVCMFhZVlpFNlhQR0lwOGtlZXEzaW5wQzVKcmFnZW9jblA5NjNLeUY0TW16a3lKcUNDN0xXYkpXQTlrR2ZkR080SThpWVJxaF9yYTZzbDdoQThoRENYVHhOYXdxdVJUUTl0SWZ3RTNsZHJDX25mM2VsclM1a0JiQld2dTVnYVVHUkVUNHBwWGY0SDVLdlNyZE9zYmplTGc?oc=5",
       "category": "Gündem & X",
-      "published_at": "2026-12-17T06:53:00+00:00",
+      "published_at": "2026-12-17T06:52:00+00:00",
       "is_breaking": false,
       "impact_level": "high",
-      "related_tickers": []
+      "related_tickers": [],
+      "ai_summary": "Resmi Gazete'de yayımlanan karara göre Anayasa Mahkemesi SPK'nın erişim engelleme yetkisini iptal etti. Alınan bu karar hukuki ve düzenleyici süreçleri ilgilendiriyor."
     },
     {
       "id": "6099924b06cf",
@@ -444,6 +450,18 @@
       "ai_summary": "Altın piyasasında hareketlilik yeniden başladı. Dolar ise son 21 ayın en yüksek seviyesine ulaştı."
     },
     {
+      "id": "ee15bc08f86f",
+      "title": "AYM, SPK’nın kripto piyasasındaki bazı yetkilerini iptal etti",
+      "source": "Paratic Haber",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTnhqS2M1M2RuSmZWQ0ZqeDdLalVPbjZqX1NzdW9kSmpIYjVrcVFoT3hhSV9zWjBORTdSWXR4XzduOFJ0TldnWkVTeFVURTBUbGVrY3UxUHFWTlVNSzEwQnQ2S1dmNUQ0OWJHM2VtU3NKMi14V1M2SjUwOWczMmgzd3QxeWZCWDQ?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-17T06:03:03+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": []
+    },
+    {
       "id": "9b6267b846e8",
       "title": "Küresel altın fiyatlarında yön değişti: Gözler faiz kararlarında",
       "source": "EKOTÜRK",
@@ -467,30 +485,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Fed kararlarının ardından piyasaların dikketi Avrupa'ya yöneldi. Piyasalar iki faiz artırımı ihtimaline hazırlanıyor."
-    },
-    {
-      "id": "a059cc84d48f",
-      "title": "Gümüş fiyatları yükseldi ancak faiz baskısı sürüyor",
-      "source": "EKOTÜRK",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUjZtbjJrU3FKVFZObXBtR1ZXSUNJUlU3OXlhZ0pJRWpQM2VFMVlWZ0pBYVpIZ3k0VE4xSGFJN2ZBUmgyTVhSbkFyVXlseWE0OTZrWlozSkJpWGQ5OW5uZTBoOF9MNVVKN2REak5vOHZIV1dIXzhZdG93Y1N1UkxCMzFJRzFaUXpT?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-17T02:12:34+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
-    },
-    {
-      "id": "d8a1e6095768",
-      "title": "Küresel piyasalarda altın ve doların savaşı",
-      "source": "Dünya Gazetesi",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0VNcS1ObHBJMGhiajhoU2NqSktDek5wRnZ1TklIcEVoczZRazI5bDRIOHVzaUtqclNiWlc2dk1KRzl1Z1pROEJsdW55UzJlTjRBRmNXbndhUkhfaVpVb0tkR2xGVWQ1UzU5bmV3X0ZJR25qT3E4ZjdtbXJrcXYxR3lieHotNnk5OXVrVw?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-16T21:00:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": []
     },
     {
       "id": "befbeeda30d4",
@@ -595,34 +589,6 @@
     }
   ],
   "notification_candidates": [
-    {
-      "id": "7a428a977d6e",
-      "notification_key": "e042e86f385b",
-      "title": "Borsa & KAP • CNN Türk",
-      "headline": "SON DAKİKA | Borsa haftayı yükselişle tamamladı",
-      "body": "SON DAKİKA | Borsa haftayı yükselişle tamamladı",
-      "source": "CNN Türk",
-      "category": "Borsa & KAP",
-      "ai_summary": "",
-      "impact_level": "normal",
-      "related_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnA2R3pTZ3BobG5MbkI1Z21BNHFCWUN3N2NpOGtUNGFMR25RYml4U1REamJya1YybVdEZll0b1ZYTWxXYXZ1dmRyMDF1WnNndXZIZ1NfYjAyQXRsRElJVDZCRGVRNFItWEUwRmhEdFVrdDhaT1prTllNZjFaaklZZ1VzLVd4dHRkdGgySkZR?oc=5",
-      "published_at": "2026-12-18T15:35:54+00:00"
-    },
-    {
-      "id": "f8d16fa800b3",
-      "notification_key": "d122ecbb7fe2",
-      "title": "Altın & Döviz • Yeni Asır",
-      "headline": "SON DAKİKA 18 ARALIK CUMA ALTIN FİYATLARI |",
-      "body": "SON DAKİKA 18 ARALIK CUMA ALTIN FİYATLARI |",
-      "source": "Yeni Asır",
-      "category": "Altın & Döviz",
-      "ai_summary": "",
-      "impact_level": "normal",
-      "related_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdVdXRTRRZk5PQTZVd2hZcmsyNHE2WTZfUlFDOHpOeU5jLVROdGRCb3A2RGtfbFFmUWhBUVZXOWFNNzFKZlN2V2N0OEZzYTdfb1BocWVPMHZEVU5VSWZaZ2RvM25TZHl6Ym1xRnVyejRIWVZaSWxfV1JEZmEwb2JkLXNkNnZzbHpQeU1aRkFRcHBVZ0V0WlQxM3NVRkR5elNMYXQyMGpuc1plbUNVRnYzM0xwQmpWRzN1bmRyTzBvMk1tLUg2UlhPMGp6TTBvVjczeC1odVJKR2FiczhFQ3ZvT2Z3cWRhQklPZUI0ZEJaZXdlckhldm13LVBvWFU?oc=5",
-      "published_at": "2026-12-18T09:44:12+00:00"
-    },
     {
       "id": "cc482d5d3d46",
       "notification_key": "6334463734f1",
