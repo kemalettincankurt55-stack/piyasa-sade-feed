@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T21:31:52.050402+00:00",
-  "istanbul_time": "18.12.2026 00:31",
+  "generated_at": "2026-12-18T11:22:04.698210+00:00",
+  "istanbul_time": "18.12.2026 14:22",
   "date": "18.12.2026",
-  "market_status": "closed",
+  "market_status": "open",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 299,
-    "decliners": 286,
-    "unchanged": 39,
+    "advancers": 264,
+    "decliners": 305,
+    "unchanged": 55,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10891.46,
-      "previous_close": 10707.79,
-      "change_percent": 1.72,
-      "as_of": "2026-12-17T21:31:49.041320+00:00"
+      "price": 11007.74,
+      "previous_close": 10891.46,
+      "change_percent": 1.07,
+      "as_of": "2026-12-18T11:21:59.165913+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13711.58,
-      "previous_close": 13458.2,
-      "change_percent": 1.88,
-      "as_of": "2026-12-17T21:31:49.041320+00:00"
+      "price": 13889.0,
+      "previous_close": 13711.58,
+      "change_percent": 1.29,
+      "as_of": "2026-12-18T11:21:59.165913+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.2923,
-      "previous_close": 51.2907,
-      "change_percent": 0.0,
-      "as_of": "2026-12-17T21:31:49.041320+00:00"
+      "price": 51.3779,
+      "previous_close": 51.361,
+      "change_percent": 0.03,
+      "as_of": "2026-12-18T11:21:59.165913+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.126,
-      "previous_close": 54.8111,
-      "change_percent": 0.57,
-      "as_of": "2026-12-17T21:31:49.041320+00:00"
+      "price": 55.12,
+      "previous_close": 55.1281,
+      "change_percent": -0.01,
+      "as_of": "2026-12-18T11:21:59.165913+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3720.4,
-      "previous_close": 3638.8,
-      "change_percent": 2.24,
-      "as_of": "2026-12-17T21:31:49.041320+00:00"
+      "price": 3668.4,
+      "previous_close": 3734.6,
+      "change_percent": -1.77,
+      "as_of": "2026-12-18T11:21:59.165913+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6135.26,
-      "previous_close": 6000.51,
-      "change_percent": 2.25,
-      "as_of": "2026-12-17T21:31:49.041320+00:00"
+      "price": 6059.6,
+      "previous_close": 6166.92,
+      "change_percent": -1.74,
+      "as_of": "2026-12-18T11:21:59.165913+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Piyasa Açılışına 30 dk • 18.12.2026",
     "headline": "BIST açılışı öncesi piyasa görünümü ve günün başlıkları (18.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 10891.46 (+%1.72). Döviz ve emtia görünümü: Dolar/TL 51.2923 (+%0.00) · Gram Altın 6135.26 TL (+%2.25).",
+    "notification_body": "Son kapanış: BIST 100 11007.74 (+%1.07). Döviz ve emtia görünümü: Dolar/TL 51.3779 (+%0.03) · Gram Altın 6059.6 TL (-%1.74).",
     "bullets": [
-      "Son işlem gününde BIST 100 10891.46 (+%1.72) seviyesinden kapandı; 624 ana hisseden 299 hisse artıda, 286 hisse ekside yer aldı.",
-      "Döviz ve emtia görünümü: Dolar/TL 51.2923 (+%0.00) · Gram Altın 6135.26 TL (+%2.25).",
-      "Gündem başlığı: Babacan fon vurgunu açıklaması: ''Borsadaki servet kaybı 185 milyar dolara yükseldi''.",
-      "Gündem başlığı: Faaliyetleri SPK kararıyla durdurulan Bulls Yatırım 663 milyon liralık finansman bonosunu ödeyemedi.",
-      "Gündem başlığı: Borsa İstanbul’da günün kazananı yatırımcılar oldu."
+      "Son işlem gününde BIST 100 11007.74 (+%1.07) seviyesinden kapandı; 624 ana hisseden 264 hisse artıda, 305 hisse ekside yer aldı.",
+      "Döviz ve emtia görünümü: Dolar/TL 51.3779 (+%0.03) · Gram Altın 6059.6 TL (-%1.74).",
+      "Gündem başlığı: Borsa İstanbul’da 11 bin puan heyecanı! BIST 100 gün ortasında zirve yaptı.",
+      "Gündem başlığı: BIST 100 ilk yarıyı günün zirvesinde tamamladı.",
+      "Gündem başlığı: Dönem borcu dilimleri ve kredi kartı azami faiz oranları güncellendi: İşte yeni sınırlar."
     ],
     "ai_generated": false
   },
@@ -84,15 +84,15 @@
     "type": "evening",
     "date": "18.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti • BIST 100 10891.46 (+%1.72)",
-    "headline": "Borsa İstanbul gün sonu özeti: 299 yükselen, 286 düşen (18.12.2026)",
-    "notification_body": "BIST 100 10891.46 (+%1.72). 624 ana BIST hissesinden 286 tanesi düşüşte, 299 tanesi yükselişte kapattı.",
+    "title": "🌙 Borsa Kapanış Özeti • BIST 100 11007.74 (+%1.07)",
+    "headline": "Borsa İstanbul gün sonu özeti: 264 yükselen, 305 düşen (18.12.2026)",
+    "notification_body": "BIST 100 11007.74 (+%1.07). 624 ana BIST hissesinden 305 tanesi düşüşte, 264 tanesi yükselişte kapattı.",
     "bullets": [
-      "Taranan 624 ana BIST hissesinden 299 tanesi günü yükselişle, 286 tanesi düşüşle tamamladı.",
-      "BIST 100 10891.46 (+%1.72) · Dolar/TL 51.2923 (+%0.00) · Gram Altın 6135.26 TL (+%2.25).",
-      "Son seansta öne çıkan yükselenler: NETAS (+%10.00), EUHOL (+%10.00), KUVVA (+%9.99).",
-      "Satış baskısının yoğunlaştığı hisseler: RUZYE (-%10.00), BINBN (-%9.98), SKYLP (-%9.98).",
-      "Öne çıkan ekonomi başlığı: Babacan fon vurgunu açıklaması: ''Borsadaki servet kaybı 185 milyar dolara yükseldi''."
+      "Taranan 624 ana BIST hissesinden 264 tanesi günü yükselişle, 305 tanesi düşüşle tamamladı.",
+      "BIST 100 11007.74 (+%1.07) · Dolar/TL 51.3779 (+%0.03) · Gram Altın 6059.6 TL (-%1.74).",
+      "Son seansta öne çıkan yükselenler: AKSUE (+%9.96), BEYAZ (+%9.95), FLAP (+%9.76).",
+      "Satış baskısının yoğunlaştığı hisseler: PEKGY (-%10.00), KARTN (-%10.00), GUNDG (-%10.00).",
+      "Öne çıkan ekonomi başlığı: Borsa İstanbul’da 11 bin puan heyecanı! BIST 100 gün ortasında zirve yaptı."
     ],
     "ai_generated": false
   }
