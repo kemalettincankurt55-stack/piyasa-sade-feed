@@ -1,192 +1,183 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T10:48:01.210315+00:00",
+  "generated_at": "2026-12-19T15:37:56.655746+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
-      "id": "cluster-eb94791eab25",
-      "headline": "TCMB 2027 toplantı takvimini açıkladı: Para Politikası Kurulu 8 kez toplanacak",
-      "category": "Makro & TCMB",
+      "id": "cluster-461d883d5215",
+      "headline": "Küresel piyasalar ve TCMB'den yeni gelişmeler",
+      "category": "Küresel",
       "is_breaking": false,
-      "source_count": 2,
+      "source_count": 4,
       "sources": [
         {
-          "name": "CNN Türk",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDJmSzF2TWt2MUM5YzFWcjZ5T2VSZEVXQ2ZXZjk5bWlvbXFrNjlJdzM4Wmw5SzFHMC02S3BEb3ktdV8xX2ljRWF6c0c5WGp4THFYQ0dBWXZlbjNzQURnVzBjSWR1aWhtNkZqQUh1aTg0YXJrMk9BU2ZDQTJyOU05UURwSE9oV2NYdnNDcWcweUUxTVQ2VHhRdHlmb2RWUEl5d2VyTEVrZjIwMUtDNG1PYk1OOVBFYWM0?oc=5"
+          "name": "İstanbul Ticaret Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa1ZpcGFvOUlhVnoxNm80QWxKTzc0c2FFOXN5SVlvNkJyaUgtOXRJUC1KYVdTRW1OenZDVks5UkNkOGdBX3U2RmFkcnBnMThvUm9Nb2tlcXVoZ19Rb3NVb1pLVnRsMEdmX2NraUNZYjNRRk5mR3lFanN2bFBJa3ZieFQxQ21YeWFLSGhJZGM1UE5ubXhMNnk0ZE1GT3h2VGpXLU0xVlFwUllYczF3andtTWNwakZrRl9LZVhQNTBHRl9ZdDQ?oc=5"
         },
         {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc05NZHRhTFRES0lRbm4wNzduZ2pJbUdpVEtMaTlWMWRUNWVaTXN4c2ZhTUtfRk1lcGJad0otd3h0V1B4V29JMEhzM3ZJOGpiclpYMXVIcndkd1VYM1pDVHdKX0FHbzBnbWF5N0FyaTdpRUp4bG1NeERSamN5ckQ0U19jeTc3THVnNEE?oc=5"
+          "name": "Yenigün Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEpwLWQzVmM2YjYxQjlFVXRmc0RqQkxHVndZX0h0Vm1RQUhZOUFUekstelNzSGVnNjcwektBbTVIb1p5LThxSDhXUzY4c3pMUmVkaHhubFRlOUxVT0NVQzhwaU9vYjlDd0tHVjVheC1zMHd5RF9WVWx5WG94bWxlNThsaE9zSUUtMGJ5eTQxUzdIRzJpWjVuWXVxWGNIQWhwNXdZVEtyRERrZExaWDdlaTZkbm43VFdFU3V0aw?oc=5"
+        },
+        {
+          "name": "Para Analiz",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0l1UFlUX0FCQ1Q1UlBuaEl0c2RIZmI2bzlXbENpS3lNZ3VmYkUyOEJDVW1pWkN0MlU4NXdzdmdwSl9BY1RRWFlnWWl0NVZjRUdPcFdQSDhSZGFhZ2trU3lLNWtCZkNlOXFyVjFYOXpPU0xBZEtEb0p2Y2RlLWFnUFB2cklJYjd6djdqdER2TXBEeXhuYTRFTzdaNVZYOE14ZXVnTEFNbnU5eEZacXBiOERmb2RmMW8?oc=5"
+        },
+        {
+          "name": "Habertürk",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRXRrLUJJNVprQWZqWmdncDdUT3NBVkF5d2ZaT2ZPUlR3ZlpXZi15Rzd2eERoSXBSN1BmNl9FX25qNkNwV3Fya2dJNXg3SGVLM083TWZIVVAyQ0EySExfRHlWR0J4QjliVVhFdDdDSy00RnlZV3ZlUzNjdlNWTGFhMXpycS1CeEpJbldSS1JldVM1WXhHWTRpSnBZNjRmTS1RNDRqLURRMnA?oc=5"
         }
       ],
-      "published_at": "2026-12-19T10:04:45+00:00",
+      "published_at": "2026-12-19T13:07:10+00:00",
       "bullets": [
-        "2 farklı ekonomi kaynağında öne çıkan başlık.",
-        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
-      ],
-      "ai_synthesized": false
-    },
-    {
-      "id": "cluster-41e89cb7f57d",
-      "headline": "Altın Fiyatlarında Yeni Seviyeler Gündemde",
-      "category": "Altın & Döviz",
-      "is_breaking": false,
-      "source_count": 3,
-      "sources": [
-        {
-          "name": "Bolu Takip",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXpGUUpUMVZQdXhUV29Rb01STjN5X2I0d09HbjlKZGl4OUk3TmNtUXZYTTJURTFQMGY0RzU4eTV5RUNHV3d1ZEtIOTRmejFIQWpzMHpKUXp3QWZSSmJKTi1Rd3hLMnZOcHg0V1prSHhXdkV0UzdSeXBrUVpwSmUzTDJHaFBaVWhYOUlRdFFwcmdqZlE?oc=5"
-        },
-        {
-          "name": "Düzce TV",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWW5yRFJhaVhGdFQyT19sS0lXZmF1aWQ5SzJZRXZteHNlTlN2Q0ZBbFkwWjNLam9CeFZXWW5qS2hHNWtlcG43b211MWktREI2bHlOWDVMeFZvTjItQ3N6RVo3SVNrWV9ldFdFVy1YR3JhNjhSQlg1OXlnUndLeUlQd21mQzJuclE0TWU1RjFkRnp5Uk5Pa2htNWtoSkI2ZDNOQ29reThQZ21PUnBpRFpqQ2NZUndDWUstU2g2Nlh2b0RNM0E?oc=5"
-        },
-        {
-          "name": "Yeni Alanya",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd0lvWmR0WDgtWFJUNzdMSTZHUTh4WGotdWVYTWVBNW1ZTUNuWG9qOUlPWHVJT2I3bURXRjF6YWFpdFdhOFc0LXV5R0RYR3lJWEFwQjJEUklKU2RFRHdjWmhGbzFxWHRnTDJGTGxFQy1fNDdCNGF5MVRNX0tUME5vTDN3?oc=5"
-        }
-      ],
-      "published_at": "2026-12-19T09:17:00+00:00",
-      "bullets": [
-        "Gram altın fiyatları piyasalardaki son hareketlilikle birlikte 6 bin TL sınırını aşarak işlem görmeye başladı.",
-        "Fiyatlardaki bu değişim yatırımcıların kıymetli madenlere olan ilgisini artırırken, piyasalardaki fiyatlamalar yakından takip ediliyor."
+        "Küresel kuruluşların 2027 yılına yönelik enflasyon, faiz ve döviz tahminleri ile TCMB'nin kredi kartı azami faiz oranlarına dair yeni düzenlemesi gündemde yer aldı.",
+        "Söz konusu makroekonomik beklentiler ve düzenlemeler, yatırımcılar tarafından risk yönetimi kapsamında yakından izlenmektedir."
       ],
       "ai_synthesized": true
     },
     {
-      "id": "cluster-d8dd5fd84139",
-      "headline": "Borsa İstanbul Haftayı Yükselişle Tamamladı",
+      "id": "cluster-e55f712c0d97",
+      "headline": "Küresel Piyasalar Veri ve Merkez Bankası Kararlarını Bekliyor",
       "category": "Küresel",
       "is_breaking": false,
-      "source_count": 5,
+      "source_count": 2,
       "sources": [
-        {
-          "name": "www.borsagundem.com.tr",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckFrbG5rdXp5Y0ZicHlpd05ycXpHZ3pTMDRGb3lIRk1ZdGhHeWI1bXVoNHdCdlRwOWhmLXBqa3ZQRjF2VWQwdkg3VVpPUUs5Q2JPN0w4Yk1iWXRwVWJXOFZYZlYzYkVfTGNzTVBKcXp0RzVOMFdxZXBGekwtSG83OE9CbkVYUmU0aGdSdTBKczZxWU9wVWJVWE1URjFDS0UwQ191eWdKMGRDdDlLajdhMi1lNk8wdw?oc=5"
-        },
-        {
-          "name": "Borsa Gundem",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0lfbkhSVmVMc1dUckt5WFhSc1ltZ0luWW1Ud3J1dmVtZHc0QXk2UjNLMHcySzdYNWVUQmdEOExnNDFSeVBLV1EtLVV4RnpELUhiMHhEckNjRDg4dEw0RXhTU1FXRkdkMHBVdzRObHp6cXpzaWJRb0gzZ0F2dVBaeWM3U1dlbXc?oc=5"
-        },
-        {
-          "name": "Ekonomim",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR3VSR1NEdmNaamhsSFhtZTllQU5jYkkzR0pIOXpZbG5YQWhfUEYzbkhEeGt4b05nRG9zV05tbXQta1FSNmFwWmpwcDR3QktoTXJPV3pRX0JxWEpGVjZENmM4MEFIU3Y2SDNtN25MNnNlSUhpQWVTS0dsb2pnTG9vRGdyQ3owSnh3bFJnM3kydXlqd2M2Q05SeHVkSzZMTksxU3NVNEhWTng5QnBhVUxiem1Kc1l1RjZCVmFqUA?oc=5"
-        },
         {
           "name": "EKOTÜRK",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdW9TbHdtcnk1Q2ZVMWI0QWtnRF9nX05IaGtuNVZnUHV0LVU5Y00xQ2RBb0ZtN3FRb0JrVXlTZXgyUmJSRFZDZVpYUDRkTDV5R2JnWTFNeTRaNlM5aGJ6RE53UHBMSEFxUXFxRlJBdTE5TW9yUjlueEV3d05GdHI5R0ZFbFlIZWk1WEtNbTRR?oc=5"
-        }
-      ],
-      "published_at": "2026-12-19T08:55:00+00:00",
-      "bullets": [
-        "Borsa İstanbul, Noel haftasına girilen dönemde 11 bin puanın üzerinde kapanış gerçekleştirerek haftayı tamamladı.",
-        "Piyasalardaki dönemsel endeks değişiklikleri ve gelecek yıllara yönelik uzun vadeli değerlendirmeler yatırımcıların odağında yer alıyor."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-fde7b0ae9fbd",
-      "headline": "Yatırım Araçlarının Haftalık Performansı",
-      "category": "Altın & Döviz",
-      "is_breaking": false,
-      "source_count": 2,
-      "sources": [
-        {
-          "name": "Cumhuriyet",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWG5mak5mclc1RHlOTHVHdjJtek5jU0dZd2dlZGFLX1Zwc2I4bEZsNzhvQXNHYjFJTXZvTWZXazhKbFhWWkowMXBmdmNPT0NRYXEwMTJBWll4TDVxVWExQ1o5eUJ6YkFkLVFhUlJOYU1rQ1QxbjdVaEJVLTVSWmhFcWQ2YXBGc2RDaGpydEI3Snc2QWFjOUdzaGZYWE1HY245c1ZyTmVCYVJUS2ZjeldjY2R1bHpoU3RPTzd4cERlWHpHU1hJMVNMc0t3RDBKSW8?oc=5"
-        },
-        {
-          "name": "Sabah",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGg0M2dxVXAzV2hrOHBxNkZTMWxTZlJONUJTMmdNRmRTSkVBRWR1M1dfUGtiRHJEZVhXUUpFRFg4QlEyUFhzdFJFelltZEgxektrdmExUFZTdXZQNlkwRXdhVUZwS21OeFNZTHhva0NOb1RmMXNyT0VZRzZvcGx1b25WYXpoVXlZOTdxLWpNRE5RNmQ3S2VVRmFTQjJlRG9tWk1uSWNNNWlhY1hoeXRqQURpVkRNTzc00gG7AUFVX3lxTE80THJRcXlaa01ZMmNsUXM1Ti1VMlI3ek1NR1pGTEtybER6bnlkMEFvNEVHQWpWNGg5MHI4WGxQV1dsa2RhLTZWWWhUS0t4WFJYUUktSFFFWDFzZVpLeHptcEw3UlNRY2ZnVS1sQ0cyVnh3a2s2eEozSFZpRnptM1FzWWFfNE0ydUhNajlETzA4UFQtY1VsVFhvSG43WDNiY2xYZW83ZlVCUUNRS0FpQ1UybXFreHpOTlNLMHc?oc=5"
-        }
-      ],
-      "published_at": "2026-12-19T08:50:00+00:00",
-      "bullets": [
-        "Borsa, altın, döviz ve fonların da aralarında bulunduğu çeşitli yatırım araçları hafta boyunca farklı oranlarda değişim kaydetti.",
-        "Haftalık bazda görülen fiyat hareketleri, yatırımcıların portföy tercihlerini yeniden gözden geçirmesine neden olabilecek bir piyasa hareketliliği yarattı."
-      ],
-      "ai_synthesized": true
-    },
-    {
-      "id": "cluster-9607b263b491",
-      "headline": "Küresel Merkez Bankalarının Para Politikaları ve Risk Unsurları",
-      "category": "Küresel",
-      "is_breaking": false,
-      "source_count": 3,
-      "sources": [
-        {
-          "name": "CoinDesk",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVUpnLXhZX01RQXB5anlkeTRJZ29UVmlvR0lZcGhidDYtMzQ3N2dxZjZmYklZWlVpMW5IM0FkMklmR01ZQ2QyVnQ4OU9tcnpOejcyd1NaUWMtMWtNNEQtSFIwTHNUa0NFSU02T0VZWTRfektmZER6WkpEMl9ueG5DOUVWTnlVeGdpVGdObUpIbGRDVm1sam1ITWt2dWVYZHdzaUNZSWhoSHBWZmkwOEczQW5sWHA2RlVjdThib1BNR3h4RXVaa1ZublBYR2ZPdHdIalFoeXNLVQ?oc=5"
-        },
-        {
-          "name": "Paratic Haber",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVhERnk0enMzb3Q4eTBGaU5JYnRNQWR3dmNZLVBZNlJMYWFURk9KQWR6d2RDVEQyUUlrWEI4enVDVkgyTXJkSFRreTVSSWxDWUlOZjkycnJBbzhpUFRkM0VSM2xlUEJweHhIWnJkdk8tY0ZiUWFKZzFVX2wyUWt0eUZKcHZWRzY4YTVN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZjNBVXdrVV93UGFNYzZOQzZra2J2aGVYY0hMSmFGZ1RMUVE5cmFaT1RUTXFlZEk4SjVjZ0x2djBpb3NkbXFzTW9KNWE4X2trTWxvNWF6SVA3cHV2aG5jZ2pldWJOc205M0xTeDlhbTBxQWd2bHV2Qktkdk56QjdBTmwzcENMSTUtVkhTZmd6YjNoaU5nb01EdUlCT29Xa3h5ZFpQZFRObTNOUUxhbVJpNkJB?oc=5"
         },
         {
           "name": "hibya.com",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcmhjTGJtOVlOU3lLYV9YQkF4d3dqcnhhcGYzSThvMkI5RjdhMExGNmFvcGhsVzhEVTBFSkhvUnp1R003VGh2QnhwU0VRY3FuZXhlc1p2ZkktLXl6NGdYZGM3OXp0UExHVTNnRERReGFUa1J6aWF6VkIyVlhkaFRnVFE5T2RhaGRDSlJjZGR5V3NBT0NnQkdoU2hDNjhnVGN6eVhvbnpCYjhBcnNGVGVsblFVUVk4UQ?oc=5"
         }
       ],
-      "published_at": "2026-12-18T12:30:06+00:00",
+      "published_at": "2026-12-19T11:56:07+00:00",
       "bullets": [
-        "Küresel genelinde merkez bankalarının sıkılaşma adımları ile faiz politikaları piyasalar tarafından yakından takip edilmektedir.",
-        "Söz konusu para politikası kararları ve jeopolitik gelişmeler, riskli varlıklar ile değerli metallerin fiyatlamalarında dalgalanmalara yol açabilmektedir."
+        "Noel haftasında yatırımcılar ABD'nin büyüme ve enflasyon verileri ile merkez bankalarının faiz politikalarını yakından takip ediyor.",
+        "Açıklanacak makroekonomik verilerin ve jeopolitik gelişmelerin küresel piyasalarda dalgalanma yaratabileceği öngörülüyor."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-c97c8df2a10d",
+      "headline": "TCMB'den 2027 Yılı Para Politikası ve Toplantı Takvimi Açıklaması",
+      "category": "Makro & TCMB",
+      "is_breaking": false,
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Borsa Gundem",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTl9fdEg0M2QyX2JOdE02cUI2blJ3TGNPWi11dTR5Mi16NFZ0a2NSM0dIVFBkQnBJZDZHS08wbEliU0xRTzBwZTAyMmxqUjJGMzRRV0wwUmt2b1QtNWVicXVleGtwNVFRZDBaZHVyc3J5UlRvbnJKZ25vMGJNYzdoTWxvMDJmZ05mdXpPTA?oc=5"
+        },
+        {
+          "name": "Bigpara",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHowWlFhZ2t2N21QbHhURlAwTGJsTUNrSTJscXE1cDlrRE42Rjd6azRPY09oajNXMU5KRXROQ19hQWRHTGVpaE1MdDRLQS15SlFwNl9EcXRVUURDYWVubWRxNFRwZEQwOW8wOXNBMWgyVElmUHRGXzk4bDdZUUFlbG1WeWE5U2ZRMS1iTlhPdjdpVEVDQVlnR3hSc2hXb1BQNl9CM3EtNzdqRzRmX01NRXhvNkI?oc=5"
+        },
+        {
+          "name": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc05NZHRhTFRES0lRbm4wNzduZ2pJbUdpVEtMaTlWMWRUNWVaTXN4c2ZhTUtfRk1lcGJad0otd3h0V1B4V29JMEhzM3ZJOGpiclpYMXVIcndkd1VYM1pDVHdKX0FHbzBnbWF5N0FyaTdpRUp4bG1NeERSamN5ckQ0U19jeTc3THVnNEE?oc=5"
+        }
+      ],
+      "published_at": "2026-12-19T10:45:00+00:00",
+      "bullets": [
+        "Türkiye Cumhuriyet Merkez Bankası, 2027 yılında 8 PPK toplantısı yapılacağını duyurarak orta vadeli enflasyon hedefini yüzde 5 olarak açıkladı.",
+        "Açıklanan yol haritası, piyasalarda para politikası süreçlerinin şeffaflığı ve beklentilerin yönetimi açısından takip edilmektedir."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-cfbaa12612b1",
+      "headline": "BIST 30 Endeksinde 2027 Değişiklikleri Açıklandı",
+      "category": "Borsa & KAP",
+      "is_breaking": false,
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDRJUkNsV05HSkZWbWVmTHVBOUo3b0VQVlJ4OGlzcDVuXzhBY00wZFNmaEdtUjhYemk0elYyRXNtZnczeUJtcUt2R3lIdDc5clVLUUdiVlhiUVY3YU1YcHV2eDlRSUNSU2FwSnZjR2pUVDlKZHM0ZHZFcXBvWHlreHdkeEdoTUF6SHJXbjhYRUxJQQ?oc=5"
+        },
+        {
+          "name": "Bloomberght",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRXQ4Q19RMEdzTDhjZlZjOFdDdkFLZnhJNXRRWUl4MC1GSzZYbjJHM2VHZVpBcXd6OXI3SThRQU9XUWVhTkNKNGpKV2NFQkJ3Zk9DbDBVekV2dVBKNEJ5SkwzRjhfOUMwSk9GSkRCa1FhZEQ3UE1RSHRUTjhNMEEteE1yZHBJWm4zTTJ4dVZNV1liY1B3Q0RUeS1lNEc?oc=5"
+        }
+      ],
+      "published_at": "2026-12-19T07:54:27+00:00",
+      "bullets": [
+        "Borsa İstanbul'da 2027 yılının ilk çeyreğinde geçerli olmak üzere Halkbank BIST 30 endeksine dahil edilirken, Astor Enerji endeksten çıkarıldı.",
+        "Bu endeks revizyonunun, ilgili hisselerin ağırlıkları ve fon portföy dağılımları üzerinde dönemsel bazda hareketlilik yaratması beklenmektedir."
+      ],
+      "ai_synthesized": true
+    },
+    {
+      "id": "cluster-fc1f2a155b44",
+      "headline": "Borsa İstanbul Haftayı Yüksek Seviyede Tamamladı",
+      "category": "Küresel",
+      "is_breaking": false,
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Ekonomim",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR3VSR1NEdmNaamhsSFhtZTllQU5jYkkzR0pIOXpZbG5YQWhfUEYzbkhEeGt4b05nRG9zV05tbXQta1FSNmFwWmpwcDR3QktoTXJPV3pRX0JxWEpGVjZENmM4MEFIU3Y2SDNtN25MNnNlSUhpQWVTS0dsb2pnTG9vRGdyQ3owSnh3bFJnM3kydXlqd2M2Q05SeHVkSzZMTksxU3NVNEhWTng5QnBhVUxiem1Kc1l1RjZCVmFqUA?oc=5"
+        },
+        {
+          "name": "Borsa Gundem",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDh5c2VZN2dHVGlSYndmRENjcHhuRTBIM3BwTjV6aG9YRW9aUVN0QllQaFRxTWNpbzFiNndTWFAzMkJBVzhfM3hBYjc0dGh6cXV6Q1ViM19jLTYwd2tGY0tHUUlXQ19YNkNiRkU5WGVyNUtYUmdnWkpmOVhXMzM2cHZZSV91UFBjRE5iNkl5bnlzdw?oc=5"
+        },
+        {
+          "name": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdW9TbHdtcnk1Q2ZVMWI0QWtnRF9nX05IaGtuNVZnUHV0LVU5Y00xQ2RBb0ZtN3FRb0JrVXlTZXgyUmJSRFZDZVpYUDRkTDV5R2JnWTFNeTRaNlM5aGJ6RE53UHBMSEFxUXFxRlJBdTE5TW9yUjlueEV3d05GdHI5R0ZFbFlIZWk1WEtNbTRR?oc=5"
+        },
+        {
+          "name": "Ekovitrin Haber",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWjA3RXdTeG16bHZUdmdJZkhXNUEwOFZ6cnBwSFNZai1rTFM5aHA3bEw3ckJpVXlXdUZIclNoeG5wYl9fQWxjMHlyY0hXRk5vVzBMLTJ1OXI0YXV2R0gweWtjLWlmZHVIQk5VeUk3cUpjQjhBeHA0UnB4cDFyeDE4SkpRWV9QNU1lYXVrSzY2ZnB3YjJkN0gwVExwSHJmbzA?oc=5"
+        }
+      ],
+      "published_at": "2026-12-19T05:56:00+00:00",
+      "bullets": [
+        "Borsa İstanbul, dönemsel endeks değişikliklerinin açıklandığı ve BIST 100 endeksinin gün içinde zirve yaparak haftayı 11 bin puanın üzerinde kapattığı bir dönemi geride bırakırken, uzman değerlendirmelerinde 2027 yılı için uzun vadeli fırsat beklentilerine dikkat çekildi.",
+        "Piyasadaki bu gelişmeler, endeks hareketliliğinin yatırımcı ilgisini canlı tutabileceğini ve orta vadeli beklentilerin farklı vade perspektifleriyle şekillenebileceğini gösterdi."
       ],
       "ai_synthesized": true
     }
   ],
   "articles": [
     {
-      "id": "eb94791eab25",
-      "title": "TCMB 2027 toplantı takvimini açıkladı: Para Politikası Kurulu 8 kez toplanacak",
-      "source": "CNN Türk",
+      "id": "461d883d5215",
+      "title": "Dev yatırım bankası JPMorgan'dan 2027 için 5 dikkat çeken tahmin: Dolar, Euro, petrol ve faiz",
+      "source": "İstanbul Ticaret Gazetesi",
       "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDJmSzF2TWt2MUM5YzFWcjZ5T2VSZEVXQ2ZXZjk5bWlvbXFrNjlJdzM4Wmw5SzFHMC02S3BEb3ktdV8xX2ljRWF6c0c5WGp4THFYQ0dBWXZlbjNzQURnVzBjSWR1aWhtNkZqQUh1aTg0YXJrMk9BU2ZDQTJyOU05UURwSE9oV2NYdnNDcWcweUUxTVQ2VHhRdHlmb2RWUEl5d2VyTEVrZjIwMUtDNG1PYk1OOVBFYWM0?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-19T10:04:45+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Türkiye Cumhuriyet Merkez Bankası, 2027 yılı Para Politikası Kurulu toplantı takvimini yayımladı. Buna göre Kurul, 2027 yılında toplam 8 kez toplanacak."
-    },
-    {
-      "id": "41e89cb7f57d",
-      "title": "Altın yatırımcıları dikkat! Gram altın 6 bin TL sınırına dayandı",
-      "source": "Bolu Takip",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXpGUUpUMVZQdXhUV29Rb01STjN5X2I0d09HbjlKZGl4OUk3TmNtUXZYTTJURTFQMGY0RzU4eTV5RUNHV3d1ZEtIOTRmejFIQWpzMHpKUXp3QWZSSmJKTi1Rd3hLMnZOcHg0V1prSHhXdkV0UzdSeXBrUVpwSmUzTDJHaFBaVWhYOUlRdFFwcmdqZlE?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-19T09:17:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Gram altın fiyatları piyasalarda 6 bin TL sınırına yaklaştı. Gelişme altın yatırımcılarının yakın takibinde yer alıyor."
-    },
-    {
-      "id": "d8dd5fd84139",
-      "title": "Küresel piyasalar Noel haftasına giriyor: Borsa İstanbul yükseldi, gözler yeni haftada",
-      "source": "www.borsagundem.com.tr",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckFrbG5rdXp5Y0ZicHlpd05ycXpHZ3pTMDRGb3lIRk1ZdGhHeWI1bXVoNHdCdlRwOWhmLXBqa3ZQRjF2VWQwdkg3VVpPUUs5Q2JPN0w4Yk1iWXRwVWJXOFZYZlYzYkVfTGNzTVBKcXp0RzVOMFdxZXBGekwtSG83OE9CbkVYUmU0aGdSdTBKczZxWU9wVWJVWE1URjFDS0UwQ191eWdKMGRDdDlLajdhMi1lNk8wdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa1ZpcGFvOUlhVnoxNm80QWxKTzc0c2FFOXN5SVlvNkJyaUgtOXRJUC1KYVdTRW1OenZDVks5UkNkOGdBX3U2RmFkcnBnMThvUm9Nb2tlcXVoZ19Rb3NVb1pLVnRsMEdmX2NraUNZYjNRRk5mR3lFanN2bFBJa3ZieFQxQ21YeWFLSGhJZGM1UE5ubXhMNnk0ZE1GT3h2VGpXLU0xVlFwUllYczF3andtTWNwakZrRl9LZVhQNTBHRl9ZdDQ?oc=5",
       "category": "Küresel",
-      "published_at": "2026-12-19T08:55:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Küresel piyasalar Noel haftasına girerken Borsa İstanbul haftayı yükselişle kapattı. Piyasaların odağı yeni haftadaki verilere çevrildi."
-    },
-    {
-      "id": "fde7b0ae9fbd",
-      "title": "Bu hafta hangi yatırım aracı kazandırdı? Borsa, altın, döviz ve fonlarda haftanın bilançosu",
-      "source": "Cumhuriyet",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWG5mak5mclc1RHlOTHVHdjJtek5jU0dZd2dlZGFLX1Zwc2I4bEZsNzhvQXNHYjFJTXZvTWZXazhKbFhWWkowMXBmdmNPT0NRYXEwMTJBWll4TDVxVWExQ1o5eUJ6YkFkLVFhUlJOYU1rQ1QxbjdVaEJVLTVSWmhFcWQ2YXBGc2RDaGpydEI3Snc2QWFjOUdzaGZYWE1HY245c1ZyTmVCYVJUS2ZjeldjY2R1bHpoU3RPTzd4cERlWHpHU1hJMVNMc0t3RDBKSW8?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-19T08:50:00+00:00",
+      "published_at": "2026-12-19T13:07:10+00:00",
       "is_breaking": false,
       "impact_level": "normal",
       "related_tickers": [],
-      "ai_summary": "Yatırım araçlarının haftalık getiri oranları borsa, altın, döviz ve fon kategorilerinde hesaplandı. Haftalık bilanço verileri yatırımcılar tarafından inceleniyor."
+      "ai_summary": "JPMorgan, dolar, euro, petrol ve faiz başlıkları altında 2027 yılına yönelik beş öngörüsünü paylaştı. Küresel varlık sınıfına ilişkin bu tahminler ilgili finans piyasalarının gündeminde yer aldı."
+    },
+    {
+      "id": "e55f712c0d97",
+      "title": "Küresel piyasalarda Noel haftası: Gözler ABD'nin büyüme ve enflasyon verilerinde",
+      "source": "EKOTÜRK",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZjNBVXdrVV93UGFNYzZOQzZra2J2aGVYY0hMSmFGZ1RMUVE5cmFaT1RUTXFlZEk4SjVjZ0x2djBpb3NkbXFzTW9KNWE4X2trTWxvNWF6SVA3cHV2aG5jZ2pldWJOc205M0xTeDlhbTBxQWd2bHV2Qktkdk56QjdBTmwzcENMSTUtVkhTZmd6YjNoaU5nb01EdUlCT29Xa3h5ZFpQZFRObTNOUUxhbVJpNkJB?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-19T11:56:07+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalar Noel haftasında ABD'nin büyüme ve enflasyon verilerine odaklandı. Açıklanacak makroekonomik veriler döviz ve emtia piyasalarındaki fiyatlamaları etkileyecek."
+    },
+    {
+      "id": "c97c8df2a10d",
+      "title": "TCMB, 2027 PPK Takvimini Açıkladı: 8 Toplantı Yapılacak",
+      "source": "Borsa Gundem",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTl9fdEg0M2QyX2JOdE02cUI2blJ3TGNPWi11dTR5Mi16NFZ0a2NSM0dIVFBkQnBJZDZHS08wbEliU0xRTzBwZTAyMmxqUjJGMzRRV0wwUmt2b1QtNWVicXVleGtwNVFRZDBaZHVyc3J5UlRvbnJKZ25vMGJNYzdoTWxvMDJmZ05mdXpPTA?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-19T10:45:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Türkiye Cumhuriyet Merkez Bankası, 2027 yılı Para Politikası Kurulu toplantı takvimini yayımladı. Yıl boyunca toplam 8 PPK toplantısı gerçekleştirilecek."
     },
     {
       "id": "08a139525f86",
@@ -202,6 +193,21 @@
       "ai_summary": "Yatırım araçları arasında en çok kazandıranlar haftalık bazda belirlendi. Lider varlıkta yüzde 2,17 oranında artış kaydedildi."
     },
     {
+      "id": "cfbaa12612b1",
+      "title": "Borsada 2027’nin ilk değişikliği: Halkbank BIST 30’a girdi, Astor çıktı",
+      "source": "Paratic Haber",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDRJUkNsV05HSkZWbWVmTHVBOUo3b0VQVlJ4OGlzcDVuXzhBY00wZFNmaEdtUjhYemk0elYyRXNtZnczeUJtcUt2R3lIdDc5clVLUUdiVlhiUVY3YU1YcHV2eDlRSUNSU2FwSnZjR2pUVDlKZHM0ZHZFcXBvWHlreHdkeEdoTUF6SHJXbjhYRUxJQQ?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-19T07:54:27+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [
+        "ASTOR"
+      ],
+      "ai_summary": "Borsa İstanbul pay piyasalarında 2027'nin ilk dönemsel değişiklikleri açıklandı. Halkbank BIST 30 endeksine dâhil olurken Astor endeksin dışına çıktı."
+    },
+    {
       "id": "253590ab7772",
       "title": "SPK serbest özel fon kurallarını değiştirdi, cezaları açıkladı",
       "source": "Kütahya Ekspres",
@@ -213,32 +219,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Sermaye Piyasası Kurulu, serbest özel fonlara yönelik kurallarda değişikliğe gitti. Kurul ayrıca yeni dönem cezai yaptırımlarını duyurdu."
-    },
-    {
-      "id": "bd4e93f75f27",
-      "title": "Borsa İstanbul'da haftanın kazandıran ve kaybettiren hisseleri",
-      "source": "Borsa Gundem",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0lfbkhSVmVMc1dUckt5WFhSc1ltZ0luWW1Ud3J1dmVtZHc0QXk2UjNLMHcySzdYNWVUQmdEOExnNDFSeVBLV1EtLVV4RnpELUhiMHhEckNjRDg4dEw0RXhTU1FXRkdkMHBVdzRObHp6cXpzaWJRb0gzZ0F2dVBaeWM3U1dlbXc?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-19T07:00:00+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul'da işlem gören hisse senetlerinin haftalık bazda kazandıran ve kaybettirenleri belirlendi. Endeksteki hareketlilik sektörel bazda çeşitlilik gösterdi."
-    },
-    {
-      "id": "ddead991a56c",
-      "title": "Altın fiyatlarında son durum: Gram altın 6 bin, çeyrek altın 10 bin TL'nin üzerinde",
-      "source": "Düzce TV",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWW5yRFJhaVhGdFQyT19sS0lXZmF1aWQ5SzJZRXZteHNlTlN2Q0ZBbFkwWjNLam9CeFZXWW5qS2hHNWtlcG43b211MWktREI2bHlOWDVMeFZvTjItQ3N6RVo3SVNrWV9ldFdFVy1YR3JhNjhSQlg1OXlnUndLeUlQd21mQzJuclE0TWU1RjFkRnp5Uk5Pa2htNWtoSkI2ZDNOQ29reThQZ21PUnBpRFpqQ2NZUndDWUstU2g2Nlh2b0RNM0E?oc=5",
-      "category": "Altın & Döviz",
-      "published_at": "2026-12-19T06:45:36+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "Güncel verilere göre gram altın 6 bin TL'nin, çeyrek altın ise 10 bin TL'nin üzerinde işlem görüyor. Kıymetli maden fiyatlarındaki son durum yatırımcılar tarafından izleniyor."
     },
     {
       "id": "6fffc84f3c0e",
@@ -280,17 +260,30 @@
       "ai_summary": "Ankara'ya sunulan fon raporu ile ilgili süreçte yeni bir aşamaya geçildi. Hazırlanan rapor fon piyasasındaki gelişmelerin ele alınmasını sağladı."
     },
     {
-      "id": "4af17f73c7d3",
-      "title": "19 Aralık 2026 altın fiyatları: Gram altın 6.030 TL",
-      "source": "Yeni Alanya",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd0lvWmR0WDgtWFJUNzdMSTZHUTh4WGotdWVYTWVBNW1ZTUNuWG9qOUlPWHVJT2I3bURXRjF6YWFpdFdhOFc0LXV5R0RYR3lJWEFwQjJEUklKU2RFRHdjWmhGbzFxWHRnTDJGTGxFQy1fNDdCNGF5MVRNX0tUME5vTDN3?oc=5",
+      "id": "17ece0803cc9",
+      "title": "Altın fiyatları 19 Aralık 2026: Gram altın 6 bin, çeyrek altın 10 bin liranın üzerinde",
+      "source": "Dünya Gazetesi",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHNzWWlrdXpZeHlrMWdKeHNwWEVnNHhZOUFIWXhtRThDbTBwLThWUlNuYm0wVXFiVnZXekFPdVhyR3k0bnlYcVV6NkhaNE9zbW1sQWN6ZER5aXdzREo4UDRXdnV2VUczc3lyYTI2eTZ4dGZ4UEhycGI4bkFVa2lFVE9RT0hlYWE1OHUyaF9CZlZSQ3plLVF5bGpqYWlFVlJpUWFONVB5YUhBX3l2cmh6cy1TX3dlYlYtRHlhaEM2VUhXaUZTZHVpSUt6a3NXQQ?oc=5",
       "category": "Altın & Döviz",
-      "published_at": "2026-12-19T04:04:00+00:00",
+      "published_at": "2026-12-19T04:27:00+00:00",
       "is_breaking": false,
       "impact_level": "medium",
       "related_tickers": [],
-      "ai_summary": "19 Aralık 2026 tarihinde altın piyasasında gram altın 6.030 TL seviyesinden işlem gördü. Güncel kıymetli maden fiyatları bültenlere yansıdı."
+      "ai_summary": "Altın piyasasında gram altın 6 bin liranın, çeyrek altın ise 10 bin liranın üzerinde işlem gördü. Güncel kıymetli maden fiyatları yatırımcıların takip ettiği seviyelerde şekillendi."
+    },
+    {
+      "id": "255da5cb9a62",
+      "title": "Yüksek faiz yatırıma engel",
+      "source": "Yeni Şafak",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GOWc2dmZFbDQxSXdCbkMxQk5mMFFQa1o1UUx1ejN4Y2s3eFZ5V19JN0gtME1SblktdTM2Q3piZ3dTV1A5dEsxb1h5OVlfR2NCaWNyRUVsWnpaN1FycnNCSzBkaFZjUmVDOC1neFprMElqRGJzMzI4?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Yüksek faiz oranlarının reel sektör yatırımlarını kısıtladığına dikkat çekildi. Finansman maliyetlerindeki artışın yatırım kararları üzerindeki etkileri değerlendirildi."
     },
     {
       "id": "f8376e78ee3a",
@@ -319,6 +312,19 @@
       "ai_summary": "Borsa İstanbul haftalık kapanışını 11 bin puanın üzerinde gerçekleştirdi. Endeks seans boyunca dalgalı bir seyir izledi."
     },
     {
+      "id": "30d210bdace0",
+      "title": "Gümüşte 2027 beklentileri şekillendi: 10 kurumdan fiyat tahmini",
+      "source": "Howl.link",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE14Tzg5Uy01UWFjS0JnaTlqOUFqdEhVbGFUdmtUcTk1ZnNXVlJuRkhTeEI0WGZjYkxEYjRN?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-18T20:59:59+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Gümüş piyasasına yönelik 2027 yılı beklentileri 10 farklı kurumun analizleriyle şekillendi. Kıymetli madenin gelecek döneme ilişkin fiyat öngörüleri paylaşıldı."
+    },
+    {
       "id": "c8abcc47bec2",
       "title": "Doların küresel yükselişinde sekizinci hafta",
       "source": "EKOTÜRK",
@@ -330,6 +336,32 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Doların küresel piyasalardaki değer kazancı sekizinci haftasına taşındı. Döviz piyasasındaki bu hareketlilik uluslararası endekslerde takip ediliyor."
+    },
+    {
+      "id": "bfacaec26b52",
+      "title": "2027 yılında enflasyon ne kadar olacak? İlk faiz kararı o gün açıklanacak",
+      "source": "Yenigün Gazetesi",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEpwLWQzVmM2YjYxQjlFVXRmc0RqQkxHVndZX0h0Vm1RQUhZOUFUekstelNzSGVnNjcwektBbTVIb1p5LThxSDhXUzY4c3pMUmVkaHhubFRlOUxVT0NVQzhwaU9vYjlDd0tHVjVheC1zMHd5RF9WVWx5WG94bWxlNThsaE9zSUUtMGJ5eTQxUzdIRzJpWjVuWXVxWGNIQWhwNXdZVEtyRERrZExaWDdlaTZkbm43VFdFU3V0aw?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-18T19:08:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "2027 yılı enflasyon beklentileri ve para politikası takvimi netleşmeye başladı. Merkez Bankası'nın yılın ilk faiz kararını açıklayacağı tarih duyuruldu."
+    },
+    {
+      "id": "676489c58b7d",
+      "title": "TCMB 2027 Yılı Para Politikası'nı yayımladı",
+      "source": "Bigpara",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHowWlFhZ2t2N21QbHhURlAwTGJsTUNrSTJscXE1cDlrRE42Rjd6azRPY09oajNXMU5KRXROQ19hQWRHTGVpaE1MdDRLQS15SlFwNl9EcXRVUURDYWVubWRxNFRwZEQwOW8wOXNBMWgyVElmUHRGXzk4bDdZUUFlbG1WeWE5U2ZRMS1iTlhPdjdpVEVDQVlnR3hSc2hXb1BQNl9CM3EtNzdqRzRmX01NRXhvNkI?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-18T18:22:00+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Türkiye Cumhuriyet Merkez Bankası 2027 Yılı Para Politikası metnini kamuoyu ile paylaştı. Belgede gelecek döneme ilişkin temel politika çerçevesi ve hedefler yer aldı."
     },
     {
       "id": "1ce328db295d",
@@ -356,32 +388,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Japonya Merkez Bankası ve Fed öncülüğündeki küresel sıkılaşma döngüsü Bitcoin ve altın için risk unsuru olarak değerlendirildi. Küresel para politikalarındaki gelişmeler kripto para ve kıymetli maden piyasalarını etkiliyor."
-    },
-    {
-      "id": "0bd475ee8807",
-      "title": "BIST 100’de 11 bin 194 puan hedefi: Kritik seviyeler sıralandı",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTZiNnhZUVo0ZjNIdXBxVmhnNWVwblg0VTIyS09taTUwb05fa2tQU2VWQ2NDd1NqZmZWaExaVjNUSXpIeGtHTEJtYTJGN3RFTW9OZl9uOVVISXdPV2gzd1RTWGxtSWRNRzRyTGdGZTlhY0JTRDl6NUh2U0QzTWtDT19xOEpJd0tx?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-18T12:22:49+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "BIST 100 endeksi için 11 bin 194 puan seviyesi teknik hedef olarak belirlendi. Piyasada takip edilen kritik destek ve direnç seviyeleri sıralandı."
-    },
-    {
-      "id": "a19862085400",
-      "title": "Rusya Merkez Bankası’ndan faiz kararı: 2027 için artırım sinyali",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVhERnk0enMzb3Q4eTBGaU5JYnRNQWR3dmNZLVBZNlJMYWFURk9KQWR6d2RDVEQyUUlrWEI4enVDVkgyTXJkSFRreTVSSWxDWUlOZjkycnJBbzhpUFRkM0VSM2xlUEJweHhIWnJkdk8tY0ZiUWFKZzFVX2wyUWt0eUZKcHZWRzY4YTVN?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-18T11:44:27+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Rusya Merkez Bankası yeni dönem faiz kararlarını ve para politikası adımlarını açıkladı. Banka 2027 yılı için faiz artırım sinyali verdi."
     },
     {
       "id": "009420ea0068",
@@ -461,6 +467,32 @@
       "ai_summary": "Wall Street genelinde yapay zeka odaklı iyimserlik yeniden etkili oldu. Bu kapsamda Nasdaq 100 endeksi yüzde 4,4 oranında değer kazandı."
     },
     {
+      "id": "378defd8f934",
+      "title": "Merkez Bankası'ndan kredi kartı azami faiz oranları düzenlemesi",
+      "source": "Habertürk",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRXRrLUJJNVprQWZqWmdncDdUT3NBVkF5d2ZaT2ZPUlR3ZlpXZi15Rzd2eERoSXBSN1BmNl9FX25qNkNwV3Fya2dJNXg3SGVLM083TWZIVVAyQ0EySExfRHlWR0J4QjliVVhFdDdDSy00RnlZV3ZlUzNjdlNWTGFhMXpycS1CeEpJbldSS1JldVM1WXhHWTRpSnBZNjRmTS1RNDRqLURRMnA?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-17T21:47:27+00:00",
+      "is_breaking": false,
+      "impact_level": "high",
+      "related_tickers": [],
+      "ai_summary": "Merkez Bankası tarafından kredi kartı azami faiz oranlarında yeni bir düzenlemeye gidildi. Güncellenen oranlar finansal tüketiciler ve kredi kartı kullanıcılarını ilgilendiriyor."
+    },
+    {
+      "id": "49ef5417cb15",
+      "title": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenleme",
+      "source": "TRT Haber",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmlVbVNZa3RJM3FrU3M5YWhZNmEwMlRLekp3M1NwWG53NUtqYzdTdnhDSWllaWpxTmdadmJvRFhvajhkX2FvajJYZGYwYWtxd2dDQTUwNGU4dWxNOVpIdTdSb2dGbjlZRnRwbUNKUEhMbS1hcm4xY3dlQUprMHNpb1ZLLUxqRERFT1B5bmZlYlNGZWxwRzR0U3ZIMjhwMDhxMDE4Rlc0UEF0WTZYU1FhZ293anBkdTdT?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-17T21:21:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni bir yapılandırma düzenlemesi hazırlandı. İlgili borç tasfiyesi adımları finans sektörü ve borçlular açısından önem taşımaktadır."
+    },
+    {
       "id": "26a4883bf6f9",
       "title": "Babacan fon vurgunu açıklaması: ''Borsadaki servet kaybı 185 milyar dolara yükseldi''",
       "source": "TR724",
@@ -485,32 +517,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Faaliyetleri Sermaye Piyasası Kurulu kararıyla durdurulan Bulls Yatırım, vadesi gelen 663 milyon liralık finansman bonosunun ödemesini gerçekleştiremedi. Şirketin bu borç ödemesini yapamaması piyasada dikkat çekti."
-    },
-    {
-      "id": "c82ad0864c90",
-      "title": "Küresel piyasaların gündeminde ECB ve BoE kararları var",
-      "source": "Türkiye'de İş Dünyası",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHFxZTlFcWViRE1NbXd0b2o1SDdLcGlPZ09vV1lOdW8ySWJ2MkFWM1hibHUwdjBZLVNuTWRzMzcxU1ZWcUFBZWJlS04tc2w5SGJFR0hYaW00RTk3amM2aUxTTW5McnBqY3BOMXBTVU1OLUdMaXFrZTctTkRvUVVrVHFaLWxodGRnVjhNRERQeXVZZGV1MWZMZUc2c2h4ZXFx?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-17T12:26:30+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Küresel finans piyasalarının öncelikli gündem maddeleri arasında Avrupa Merkez Bankası ile İngiltere Merkez Bankası'nın alacağı kararlar yer alıyor. Yatırımcılar bu merkez bankalarının para politikası adımlarını takip ediyor."
-    },
-    {
-      "id": "3ba1194bbd44",
-      "title": "Faizi değiştirmeyen İngiltere'den Şubat sinyali",
-      "source": "Bloomberght",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGVJM0NRVE1Id01YUUhiYXBnVHFJMm4waWNlaDFaV01qcjNtbUFDalBLZmZNZi1pcUs0NFhWOE5aUjRJTFY2VG50Q2k3SG5fSklHVzg0Rjh4bkY2by1CakNHQVNJdEtja0lOS29hY2k5eG1jSzZVQ2RXZjQ2NWlTM3Vwd0RtNTZ3Sko2U3VB?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-17T12:02:01+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "İngiltere Merkez Bankası faiz oranlarında değişikliğe gitmeyerek mevcut seviyeyi korudu. Banka ayrıca Şubat ayına yönelik olası politika adımlarının sinyalini verdi."
     },
     {
       "id": "5f59caa92794",
@@ -576,19 +582,6 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Fon soruşturmasındaki son gelişmelerle ilgili açıklama yapan Cevdet Yılmaz yatırımcılara ödenen toplam tutarı kamuoyuyla paylaştı. Yetkililer süreçle ilgili bilgilendirmelerde bulundu."
-    },
-    {
-      "id": "8a32e0b6a175",
-      "title": "Fon mağdurlarının tepkisi büyüyor: Ana paramız nerede?",
-      "source": "Howl.Link",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ER3pCVERoZGFYcUpzNVZ3SUhBTFZSMHpfRzdIb2lsUVhLT3U1eVF5dmRZeDEtNkw0a0tn?oc=5",
-      "category": "Gündem & X",
-      "published_at": "2026-12-16T13:05:22+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Fon sürecinde zarar eden mağdurlar tepkilerini artırarak ana paralarının durumunu sormaya devam ediyor. Yatırımcılar kaybettikleri fon tutarlarının ve anaparalarının akıbetini sorguluyor."
     }
   ],
   "notification_candidates": [
