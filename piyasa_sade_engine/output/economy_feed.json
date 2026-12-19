@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T19:20:13.361392+00:00",
+  "generated_at": "2026-12-19T22:18:46.320602+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
       "id": "cluster-de83d6c95508",
-      "headline": "Borsa İstanbul'da Haftalık Gelişmeler ve Endeks Hareketi",
+      "headline": "Borsa İstanbul'da Haftalık Gelişmeler ve Endeks Değişiklikleri",
       "category": "Borsa & KAP",
       "is_breaking": false,
       "source_count": 4,
@@ -29,14 +29,14 @@
       ],
       "published_at": "2026-12-19T17:24:12+00:00",
       "bullets": [
-        "Borsa İstanbul haftayı alıcılı bir seyirle 11 bin puanın üzerinde tamamlarken, pek çok şirket yeni yatırım ve iş ilişkilerini kamuoyuna duyurdu.",
-        "Uzun vadeli beklentiler piyasa gündeminde yer alırken, yatırımcılar dönemsel endeks değişiklikleri ve hisse bazlı performansları takip ediyor."
+        "Borsa İstanbul haftayı yükselişle kapatarak BİST 100 endeksini 11 bin puanın üzerine taşıdı ve çok sayıda şirket yeni iş ilişkilerini kamuoyuyla paylaştı.",
+        "Bu gelişmelerin piyasada yatırımcı ilgisini dönemsel endeks değişimleri ve orta vadeli beklentiler çerçevesinde şekillendirmesi beklenmektedir."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-b7eb62852d93",
-      "headline": "Altın Fiyatlarında Son Durum ve Dalgalanmalar",
+      "headline": "Altın Fiyatlarında Son Durum ve Piyasa Gelişmeleri",
       "category": "Altın & Döviz",
       "is_breaking": false,
       "source_count": 2,
@@ -52,17 +52,17 @@
       ],
       "published_at": "2026-12-19T17:11:31+00:00",
       "bullets": [
-        "Gram altın piyasalardaki hareketlilikle birlikte 5.800 TL seviyelerini test ederken, farklı kapanış beklentileri yatırımcıların gündeminde yer alıyor.",
-        "Fiyatlardaki bu hareketlilik kıymetli maden piyasasında oynaklığı artırarak yatırımcıların veri akışını yakından takip etmesine neden olmaktadır."
+        "Gram altın piyasalarda dalgalı bir seyir izlerken fiyat seviyeleri yatırımcıların odak noktası olmaya devam ediyor.",
+        "Mevcut fiyat hareketleri yatırımcı ilgisini artırırken, piyasalardaki seyrin makroekonomik verilere bağlı olarak şekillenmesi beklenmektedir."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-461d883d5215",
-      "headline": "Küresel ve Yerel Gelişmelerin Piyasalara Yansımaları",
+      "headline": "Küresel Piyasalar ve Faiz Politikaları Üzerine Yeni Tahminler",
       "category": "Küresel",
       "is_breaking": false,
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         {
           "name": "İstanbul Ticaret Gazetesi",
@@ -71,29 +71,29 @@
         {
           "name": "Para Analiz",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ0l1UFlUX0FCQ1Q1UlBuaEl0c2RIZmI2bzlXbENpS3lNZ3VmYkUyOEJDVW1pWkN0MlU4NXdzdmdwSl9BY1RRWFlnWWl0NVZjRUdPcFdQSDhSZGFhZ2trU3lLNWtCZkNlOXFyVjFYOXpPU0xBZEtEb0p2Y2RlLWFnUFB2cklJYjd6djdqdER2TXBEeXhuYTRFTzdaNVZYOE14ZXVnTEFNbnU5eEZacXBiOERmb2RmMW8?oc=5"
-        },
-        {
-          "name": "Habertürk",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRXRrLUJJNVprQWZqWmdncDdUT3NBVkF5d2ZaT2ZPUlR3ZlpXZi15Rzd2eERoSXBSN1BmNl9FX25qNkNwV3Fya2dJNXg3SGVLM083TWZIVVAyQ0EySExfRHlWR0J4QjliVVhFdDdDSy00RnlZV3ZlUzNjdlNWTGFhMXpycS1CeEpJbldSS1JldVM1WXhHWTRpSnBZNjRmTS1RNDRqLURRMnA?oc=5"
         }
       ],
       "published_at": "2026-12-19T13:07:10+00:00",
       "bullets": [
-        "JPMorgan 2027 yılına yönelik döviz, emtia ve faiz tahminlerini paylaşırken, İngiltere faiz artırımlarında politika değiştirdi ve TCMB kredi kartı azami faiz oranlarında yeni bir düzenlemeye gitti.",
-        "Söz konusu makroekonomik beklentiler ve düzenlemeler, yatırımcıların küresel risk iştahını ve yerel borçlanma maliyetlerini yeniden fiyatlamasına neden olabilecek dinamikler barındırmaktadır."
+        "JPMorgan 2027 yılına yönelik dolar, euro, petrol ve faiz beklentilerini paylaşırken, İngiltere faiz artırımlarında duruş değiştiren ilk ülke oldu.",
+        "Bu gelişmeler, küresel merkez bankalarının ilerleyen dönemdeki para politikası adımlarına dair beklentilerin yeniden şekillenmesine neden olabilir."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-e55f712c0d97",
-      "headline": "Küresel Piyasalar Veri ve Merkez Bankalarını Takip Ediyor",
+      "headline": "Küresel Piyasalar Noel Haftasında Veri Odaklı Seyrediyor",
       "category": "Küresel",
       "is_breaking": false,
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         {
           "name": "EKOTÜRK",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZjNBVXdrVV93UGFNYzZOQzZra2J2aGVYY0hMSmFGZ1RMUVE5cmFaT1RUTXFlZEk4SjVjZ0x2djBpb3NkbXFzTW9KNWE4X2trTWxvNWF6SVA3cHV2aG5jZ2pldWJOc205M0xTeDlhbTBxQWd2bHV2Qktkdk56QjdBTmwzcENMSTUtVkhTZmd6YjNoaU5nb01EdUlCT29Xa3h5ZFpQZFRObTNOUUxhbVJpNkJB?oc=5"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ3pUWms5Z3BGQ3RLYWpFanVMdDlIUEdnUXJaRWhPX0RKSS1Rczk2SGdVNUFzd01GRTBQeTZHWEdEYTZ0ZFBFSC0taXRTRFpRSG11d0dnbnh4N0Q0QkxaN1h6LS15Y3NhTHlWQkhQdTlkMEV0bVQ3UUJ4eXl1em9rSV85cHBnbW5E?oc=5"
         },
         {
           "name": "hibya.com",
@@ -102,8 +102,8 @@
       ],
       "published_at": "2026-12-19T11:56:07+00:00",
       "bullets": [
-        "Noel haftasında küresel piyasaların odağı ABD büyüme ve enflasyon verileri ile merkez bankalarının faiz politikalarına çevrildi.",
-        "Açıklanacak makro veriler ve jeopolitik risklerin piyasalardaki fiyatlama davranışları üzerinde belirleyici olması beklenmektedir."
+        "Noel haftasına giren küresel piyasalarda, ABD'nin büyüme ve enflasyon verileri ile merkez bankalarının faiz politikaları ve jeopolitik riskler yatırımcıların odağında yer alıyor.",
+        "Bu durum, veri akışına duyarlı olarak küresel varlık fiyatlamalarında oynaklığın izlenebileceğine işaret etmektedir."
       ],
       "ai_synthesized": true
     },
@@ -129,13 +129,26 @@
       ],
       "published_at": "2026-12-19T10:45:00+00:00",
       "bullets": [
-        "Türkiye Cumhuriyet Merkez Bankası, 2027 yılı Para Politikası Kurul takviminde 8 toplantı yapılacağını duyurarak orta vadeli enflasyon hedefinin yüzde 5 olarak korunduğunu bildirdi.",
-        "Açıklanan yol haritasının, piyasa beklentilerinin şekillenmesinde ve şeffaflığın artırılmasında belirleyici olması beklenmektedir."
+        "Türkiye Cumhuriyet Merkez Bankası, 2027 yılı Para Politikası Kurulu takvimini duyurarak yıl boyunca 8 toplantı yapılacağını ve enflasyon hedefinin yüzde 5 olarak belirlendiğini açıkladı.",
+        "Açıklanan yol haritası ve takvim, piyasa katılımcılarının orta vadeli beklentilerinin şekillenmesinde temel referans kaynaklarından biri olarak izlenecektir."
       ],
       "ai_synthesized": true
     }
   ],
   "articles": [
+    {
+      "id": "913248a44b20",
+      "title": "Zirvesine En Uzak BIST 100 Hisseleri: Güncel Liste Ve Analiz",
+      "source": "Finans Hattı",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmZySnI4eDFZUHU5MU1JVW9CR1FGOVZzVjhUUXBKUTlqdXJVd1NlUXk0Nl82RS0teE9td3ZiR0RaYktRY1c1UEc5aXJxU042QjlKNXAwVUVXOThFT21jXzV3WVlSc2Q2OTRlTnM4NVRSVHlyUkRmZmFEYTBxQWdBZkY5eEtmTHJh?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-19T19:08:15+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "BIST 100 endeksindeki hisselerin zirve seviyelerine olan uzaklıkları güncel liste üzerinden incelenmiştir. Çalışma, borsadaki pay senetlerinin mevcut fiyatlarının zirve noktalarına göre mesafesini ele almaktadır."
+    },
     {
       "id": "de83d6c95508",
       "title": "Borsa İstanbul: 50 Şirket Yeni İş İlişkisi Ve Yatırım Açıklaması",
@@ -189,6 +202,19 @@
       "ai_summary": "Küresel piyasalar Noel haftasında ABD'nin büyüme ve enflasyon verilerine odaklandı. Açıklanacak makroekonomik veriler döviz ve emtia piyasalarındaki fiyatlamaları etkileyecek."
     },
     {
+      "id": "8fe3a8429b2e",
+      "title": "Borsada bir hisse yatırımcısına yüzde 20’den fazla kazandırdı",
+      "source": "Paratic Haber",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1VkV0IwTHN6WlNGWW16RE44YzhtV0pHdlp3emRyQ1ZMbXNUNEZwZ1NqQUQ5eW5zdHYzR1B0XzdOeFJBckJZM3JmVDBDMkc3UnA2MWFZeDhFZ3BNXzF5cmlPdFZ4bmtUOUtkZElVOTBWLTJOTV9idE1SVF9aNlhVcEZRQ1NyTXB4?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-19T11:28:37+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Borsada işlem gören belirli bir hisse senedi yatırımcısına yüzde 20'den fazla getiri sağlamıştır. İlgili pay senedinin piyasa performansındaki bu değişim yatırımcıların odak noktası olmuştur."
+    },
+    {
       "id": "c97c8df2a10d",
       "title": "TCMB, 2027 PPK Takvimini Açıkladı: 8 Toplantı Yapılacak",
       "source": "Borsa Gundem",
@@ -200,6 +226,19 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Türkiye Cumhuriyet Merkez Bankası, 2027 yılı Para Politikası Kurulu toplantı takvimini yayımladı. Yıl boyunca toplam 8 PPK toplantısı gerçekleştirilecek."
+    },
+    {
+      "id": "a0c62b0cfd54",
+      "title": "Küresel piyasalar Noel haftasına giriyor",
+      "source": "Anadolu Ajansı",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ3pUWms5Z3BGQ3RLYWpFanVMdDlIUEdnUXJaRWhPX0RKSS1Rczk2SGdVNUFzd01GRTBQeTZHWEdEYTZ0ZFBFSC0taXRTRFpRSG11d0dnbnh4N0Q0QkxaN1h6LS15Y3NhTHlWQkhQdTlkMEV0bVQ3UUJ4eXl1em9rSV85cHBnbW5E?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-19T08:24:32+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Küresel piyasalar faaliyet takviminde Noel haftası sürecine girmektedir. Uluslararası borsalardaki bu dönemsel takvim akışı piyasa gündemini belirlemektedir."
     },
     {
       "id": "08a139525f86",
@@ -334,19 +373,6 @@
       "ai_summary": "Gümüş piyasasına yönelik 2027 yılı beklentileri 10 farklı kurumun analizleriyle şekillendi. Kıymetli madenin gelecek döneme ilişkin fiyat öngörüleri paylaşıldı."
     },
     {
-      "id": "c8abcc47bec2",
-      "title": "Doların küresel yükselişinde sekizinci hafta",
-      "source": "EKOTÜRK",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RM2dpX0RzYnF3Y3lCT0Q5SC1MNGJFWG95MnBLaEpYRkJsXzNiTEx4TnZHSjdZQlYzTWhWd0w3UEtqNDN3NmpQNVJzUWhlbXd6aVVNaWpmMUQ0QTBIdE9QRDhlQ3R4UGVrbG0yNkhEQkJLYXF1OVB4aDhLSGU3MDA?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-18T20:59:59+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Doların küresel piyasalardaki değer kazancı sekizinci haftasına taşındı. Döviz piyasasındaki bu hareketlilik uluslararası endekslerde takip ediliyor."
-    },
-    {
       "id": "676489c58b7d",
       "title": "TCMB 2027 Yılı Para Politikası'nı yayımladı",
       "source": "Bigpara",
@@ -397,19 +423,6 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Japonya Merkez Bankası ve Fed öncülüğündeki küresel sıkılaşma döngüsü Bitcoin ve altın için risk unsuru olarak değerlendirildi. Küresel para politikalarındaki gelişmeler kripto para ve kıymetli maden piyasalarını etkiliyor."
-    },
-    {
-      "id": "0bd475ee8807",
-      "title": "BIST 100’de 11 bin 194 puan hedefi: Kritik seviyeler sıralandı",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTZiNnhZUVo0ZjNIdXBxVmhnNWVwblg0VTIyS09taTUwb05fa2tQU2VWQ2NDd1NqZmZWaExaVjNUSXpIeGtHTEJtYTJGN3RFTW9OZl9uOVVISXdPV2gzd1RTWGxtSWRNRzRyTGdGZTlhY0JTRDl6NUh2U0QzTWtDT19xOEpJd0tx?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-18T12:22:49+00:00",
-      "is_breaking": false,
-      "impact_level": "medium",
-      "related_tickers": [],
-      "ai_summary": "BIST 100 endeksi için 11 bin 194 puan seviyesi teknik analiz kapsamında öne çıkan kritik eşik olarak belirlendi. Piyasada endeksin seyrine yönelik takip edilen teknik seviyeler sıralandı."
     },
     {
       "id": "cc482d5d3d46",
@@ -474,32 +487,6 @@
       "impact_level": "medium",
       "related_tickers": [],
       "ai_summary": "Wall Street genelinde yapay zeka odaklı iyimserlik yeniden etkili oldu. Bu kapsamda Nasdaq 100 endeksi yüzde 4,4 oranında değer kazandı."
-    },
-    {
-      "id": "378defd8f934",
-      "title": "Merkez Bankası'ndan kredi kartı azami faiz oranları düzenlemesi",
-      "source": "Habertürk",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRXRrLUJJNVprQWZqWmdncDdUT3NBVkF5d2ZaT2ZPUlR3ZlpXZi15Rzd2eERoSXBSN1BmNl9FX25qNkNwV3Fya2dJNXg3SGVLM083TWZIVVAyQ0EySExfRHlWR0J4QjliVVhFdDdDSy00RnlZV3ZlUzNjdlNWTGFhMXpycS1CeEpJbldSS1JldVM1WXhHWTRpSnBZNjRmTS1RNDRqLURRMnA?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-17T21:47:27+00:00",
-      "is_breaking": false,
-      "impact_level": "high",
-      "related_tickers": [],
-      "ai_summary": "Merkez Bankası tarafından kredi kartı azami faiz oranlarında yeni bir düzenlemeye gidildi. Güncellenen oranlar finansal tüketiciler ve kredi kartı kullanıcılarını ilgilendiriyor."
-    },
-    {
-      "id": "49ef5417cb15",
-      "title": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenleme",
-      "source": "TRT Haber",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmlVbVNZa3RJM3FrU3M5YWhZNmEwMlRLekp3M1NwWG53NUtqYzdTdnhDSWllaWpxTmdadmJvRFhvajhkX2FvajJYZGYwYWtxd2dDQTUwNGU4dWxNOVpIdTdSb2dGbjlZRnRwbUNKUEhMbS1hcm4xY3dlQUprMHNpb1ZLLUxqRERFT1B5bmZlYlNGZWxwRzR0U3ZIMjhwMDhxMDE4Rlc0UEF0WTZYU1FhZ293anBkdTdT?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-17T21:21:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni bir yapılandırma düzenlemesi hazırlandı. İlgili borç tasfiyesi adımları finans sektörü ve borçlular açısından önem taşımaktadır."
     },
     {
       "id": "26a4883bf6f9",
