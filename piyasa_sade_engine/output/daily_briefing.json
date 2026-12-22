@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T21:41:46.854015+00:00",
-  "istanbul_time": "22.12.2026 00:41",
+  "generated_at": "2026-12-22T12:43:29.448451+00:00",
+  "istanbul_time": "22.12.2026 15:43",
   "date": "22.12.2026",
-  "market_status": "closed",
+  "market_status": "open",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 271,
-    "decliners": 322,
-    "unchanged": 31,
+    "advancers": 79,
+    "decliners": 519,
+    "unchanged": 26,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11098.0,
-      "previous_close": 11009.96,
-      "change_percent": 0.8,
-      "as_of": "2026-12-21T21:41:44.429999+00:00"
+      "price": 10984.91,
+      "previous_close": 11098.0,
+      "change_percent": -1.02,
+      "as_of": "2026-12-22T12:43:25.719842+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14054.83,
-      "previous_close": 13918.55,
-      "change_percent": 0.98,
-      "as_of": "2026-12-21T21:41:44.429999+00:00"
+      "price": 13922.8,
+      "previous_close": 14054.83,
+      "change_percent": -0.94,
+      "as_of": "2026-12-22T12:43:25.719842+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.4373,
-      "previous_close": 51.365,
-      "change_percent": 0.14,
-      "as_of": "2026-12-21T21:41:44.429999+00:00"
+      "price": 51.4622,
+      "previous_close": 51.4497,
+      "change_percent": 0.02,
+      "as_of": "2026-12-22T12:43:25.719842+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.0431,
-      "previous_close": 54.7906,
-      "change_percent": 0.46,
-      "as_of": "2026-12-21T21:41:44.429999+00:00"
+      "price": 55.0718,
+      "previous_close": 55.081,
+      "change_percent": -0.02,
+      "as_of": "2026-12-22T12:43:25.719842+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3634.6,
-      "previous_close": 3677.9,
-      "change_percent": -1.18,
-      "as_of": "2026-12-21T21:41:44.429999+00:00"
+      "price": 3603.6,
+      "previous_close": 3635.9,
+      "change_percent": -0.89,
+      "as_of": "2026-12-22T12:43:25.719842+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6010.71,
-      "previous_close": 6073.77,
-      "change_percent": -1.04,
-      "as_of": "2026-12-21T21:41:44.429999+00:00"
+      "price": 5962.33,
+      "previous_close": 6014.31,
+      "change_percent": -0.86,
+      "as_of": "2026-12-22T12:43:25.719842+00:00"
     }
   },
   "morning": {
@@ -69,13 +69,13 @@
     "ready_at_tr": "09:30",
     "title": "☀️ Piyasa Açılışına 30 dk • 22.12.2026",
     "headline": "BIST açılışı öncesi piyasa görünümü ve günün başlıkları (22.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 11098.0 (+%0.80). Döviz ve emtia görünümü: Dolar/TL 51.4373 (+%0.14) · Gram Altın 6010.71 TL (-%1.04).",
+    "notification_body": "Son kapanış: BIST 100 10984.91 (-%1.02). Döviz ve emtia görünümü: Dolar/TL 51.4622 (+%0.02) · Gram Altın 5962.33 TL (-%0.86).",
     "bullets": [
-      "Son işlem gününde BIST 100 11098.0 (+%0.80) seviyesinden kapandı; 624 ana hisseden 271 hisse artıda, 322 hisse ekside yer aldı.",
-      "Döviz ve emtia görünümü: Dolar/TL 51.4373 (+%0.14) · Gram Altın 6010.71 TL (-%1.04).",
-      "Gündem başlığı: Gram altın eşik altında: Piyasada son durum.",
-      "Gündem başlığı: Fon vurgunu göstere göstere gelmiş: Krizden 7 ay önceki denetim raporu ortaya çıktı.",
-      "Gündem başlığı: Fon krizinden 7 ay önce hazırlanmış! SPK'nın denetim raporundaki kritik uyarılar ortaya ç..."
+      "Son işlem gününde BIST 100 10984.91 (-%1.02) seviyesinden kapandı; 624 ana hisseden 79 hisse artıda, 519 hisse ekside yer aldı.",
+      "Döviz ve emtia görünümü: Dolar/TL 51.4622 (+%0.02) · Gram Altın 5962.33 TL (-%0.86).",
+      "Gündem başlığı: ECB yetkilisinden enflasyon uyarısı: Faiz artışları bitmemiş olabilir.",
+      "Gündem başlığı: KAP geldi: Borsa İstanbul bir hisseyi geçici olarak işleme kapattı.",
+      "Gündem başlığı: Altında kritik eşik aşıldı! Gram altın 6 bin TL’nin altına düştü."
     ],
     "ai_generated": false
   },
@@ -84,15 +84,15 @@
     "type": "evening",
     "date": "22.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti • BIST 100 11098.0 (+%0.80)",
-    "headline": "Borsa İstanbul gün sonu özeti: 271 yükselen, 322 düşen (22.12.2026)",
-    "notification_body": "BIST 100 11098.0 (+%0.80). 624 ana BIST hissesinden 322 tanesi düşüşte, 271 tanesi yükselişte kapattı.",
+    "title": "🌙 Borsa Kapanış Özeti • BIST 100 10984.91 (-%1.02)",
+    "headline": "Borsa İstanbul gün sonu özeti: 79 yükselen, 519 düşen (22.12.2026)",
+    "notification_body": "BIST 100 10984.91 (-%1.02). 624 ana BIST hissesinden 519 tanesi düşüşte, 79 tanesi yükselişte kapattı.",
     "bullets": [
-      "Taranan 624 ana BIST hissesinden 271 tanesi günü yükselişle, 322 tanesi düşüşle tamamladı.",
-      "BIST 100 11098.0 (+%0.80) · Dolar/TL 51.4373 (+%0.14) · Gram Altın 6010.71 TL (-%1.04).",
-      "Son seansta öne çıkan yükselenler: SVGYO (+%10.00), SANEL (+%10.00), BANVT (+%9.99).",
-      "Satış baskısının yoğunlaştığı hisseler: KARTN (-%10.00), BTCIM (-%10.00), ASTOR (-%9.99).",
-      "Öne çıkan ekonomi başlığı: Gram altın eşik altında: Piyasada son durum."
+      "Taranan 624 ana BIST hissesinden 79 tanesi günü yükselişle, 519 tanesi düşüşle tamamladı.",
+      "BIST 100 10984.91 (-%1.02) · Dolar/TL 51.4622 (+%0.02) · Gram Altın 5962.33 TL (-%0.86).",
+      "Son seansta öne çıkan yükselenler: BVSAN (+%10.00), ANGEN (+%9.97), RTALB (+%9.96).",
+      "Satış baskısının yoğunlaştığı hisseler: OZATD (-%10.00), GUNDG (-%9.98), KARTN (-%9.96).",
+      "Öne çıkan ekonomi başlığı: ECB yetkilisinden enflasyon uyarısı: Faiz artışları bitmemiş olabilir."
     ],
     "ai_generated": false
   }
