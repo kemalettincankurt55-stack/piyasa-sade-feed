@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T19:16:36.762116+00:00",
-  "istanbul_time": "24.12.2026 22:16",
-  "date": "24.12.2026",
+  "generated_at": "2026-12-24T23:29:21.001384+00:00",
+  "istanbul_time": "25.12.2026 02:29",
+  "date": "25.12.2026",
   "market_status": "closed",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
@@ -19,7 +19,7 @@
       "price": 11094.44,
       "previous_close": 10949.43,
       "change_percent": 1.32,
-      "as_of": "2026-12-24T19:16:32.157590+00:00"
+      "as_of": "2026-12-24T23:29:17.355492+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,23 +27,23 @@
       "price": 14071.11,
       "previous_close": 13892.73,
       "change_percent": 1.28,
-      "as_of": "2026-12-24T19:16:32.157590+00:00"
+      "as_of": "2026-12-24T23:29:17.355492+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6136,
+      "price": 51.6112,
       "previous_close": 51.427,
       "change_percent": 0.36,
-      "as_of": "2026-12-24T19:16:32.157590+00:00"
+      "as_of": "2026-12-24T23:29:17.355492+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.257,
+      "price": 55.243,
       "previous_close": 55.1007,
-      "change_percent": 0.28,
-      "as_of": "2026-12-24T19:16:32.157590+00:00"
+      "change_percent": 0.26,
+      "as_of": "2026-12-24T23:29:17.355492+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,48 +51,48 @@
       "price": 3646.7,
       "previous_close": 3618.6,
       "change_percent": 0.78,
-      "as_of": "2026-12-24T19:16:32.157590+00:00"
+      "as_of": "2026-12-24T23:29:17.355492+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6051.39,
+      "price": 6051.11,
       "previous_close": 5983.05,
       "change_percent": 1.14,
-      "as_of": "2026-12-24T19:16:32.157590+00:00"
+      "as_of": "2026-12-24T23:29:17.355492+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-24",
+    "id": "morning-2026-12-25",
     "type": "morning",
-    "date": "24.12.2026",
+    "date": "25.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Piyasa Açılışına 30 dk: Yeni Gün Başlıyor",
-    "headline": "Önceki işlem gününde BIST 100 artıda kapanırken, altın ve dövizde yatay-pozitif bir seyir izlendi.",
-    "notification_body": "BIST 100 önceki günü %0,18 yükselişle 10.949 puandan tamamlarken, gram altın 6.041 TL seviyesinden işlem görüyor.",
+    "title": "☀️ Güne Başlarken: Piyasada Son Durum",
+    "headline": "BIST 100 önceki günü yükselişle tamamlarken, altın ve dövizde yukarı yönlü hareketler izlendi.",
+    "notification_body": "BIST 100 %1,32 değer kazancıyla kapanırken, gram altın 6.051 TL seviyesine ulaştı. Günün öne çıkan başlıkları bültende.",
     "bullets": [
-      "Önceki kapanışta BIST 100 endeksi %0,18 değer kazanarak 10.949,43 puana yükseldi; BIST 30 ise %0,27 artışla 13.892,73 oldu.",
-      "Döviz tarafında Dolar/TL %0,25 artışla 51,60 seviyesinde bulunurken, Euro/TL %0,15 gerileyerek 55,10 seviyesine indi.",
-      "Kıymetli metallerde ons altın 3.641,10 dolara yükselirken, gram altın %0,87 primle 6.041,53 TL seviyesinde hareket etti.",
-      "Küresel piyasalarda ABD'den gelen enflasyon verileri ve Fed'in olası faiz adımları yakından izlenmeye devam ediyor.",
-      "İç gündemde teknoloji geliştirme bölgesi istisnaları, Ar-Ge indirimleri ve emekli zammına ilişkin 10 maddelik teklif takip ediliyor."
+      "Önceki işlem gününde BIST 100 endeksi yüzde 1,32 artışla 11.094,44 puandan kapandı; BIST 30 ise yüzde 1,28 yükseliş kaydetti.",
+      "Dolar/TL 51,61 seviyesine çıkarken, Ons altın yüzde 0,78 değer kazanarak 3.646,70 dolara, Gram altın ise yüzde 1,14 artışla 6.051,11 TL'ye yükseldi.",
+      "Bakan Şimşek'in borsa ve fon yatırımcılarına yönelik mesajları ile SPK'nın atacağı yeni adımlar piyasanın odağında yer alıyor.",
+      "TCMB verilerine göre toplam rezervler 1 milyar doların üzerinde gerileyerek 143,3 milyar dolar seviyesine geldi.",
+      "KAP'a bildirilen açıklamalara göre Simit Sarayı grubunda 102 milyon TL'lik satış ve şirket devri kararı duyuruldu."
     ],
     "ai_generated": true
   },
   "evening": {
-    "id": "evening-2026-12-24",
+    "id": "evening-2026-12-25",
     "type": "evening",
-    "date": "24.12.2026",
+    "date": "25.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Akşam Kapanış Özeti: BIST Yükselişte",
-    "headline": "Borsa İstanbul genelinde alıcılı seyrin hakim olduğu günde BIST 100 %1,32 değer kazandı.",
-    "notification_body": "BIST 100 11.094 puandan kapandı. 558 hisse yükselirken, 53 hisse değer kaybetti. Gram altın 6.051 TL oldu.",
+    "title": "🌙 Akşam Kapanışı: Borsa Günü Nasıl Kapattı?",
+    "headline": "Borsa İstanbul'da geniş katılımı bir yükseliş görülürken, 558 hisse değer kazandı.",
+    "notification_body": "BIST 100 günü %1,32 artışla tamamlarken, 558 hisse yükseldi. Detaylı kapanış özeti ve piyasa hareketleri bültende.",
     "bullets": [
-      "Bugün Borsa İstanbul'da taranan 624 hissenin 558'i yükselirken, yalnızca 53 hisse düştü, 13 hisse ise yatay kaldı.",
-      "BIST 100 endeksi günü %1,32 artışla 11.094,44 puandan tamamlarken, BIST 30 endeksi %1,28 primle 14.071,11 puana ulaştı.",
-      "Dolar/TL 51,61 (%0,36) ve Euro/TL 55,25 (%0,28) seviyelerinde sınırlı yükseliş kaydetti.",
-      "Gram altın 6.051,39 TL (%1,14) ve ons altın 3.646,70 dolar (%0,78) civarında işlem gördü.",
-      "Günlük bazda ODINE, KTLEV, SELEC, RALYH ve SERNT hisseleri %10'luk artışlarla öne çıkan tarafta yer aldı."
+      "Bugün Borsa İstanbul genelinde taranan 624 hissenin 558'i yükselirken, yalnızca 53 hisse düştü, 13 hisse ise yatay seyretti.",
+      "BIST 100 endeksi günü yüzde 1,32 artışla 11.094,44 puandan tamamlarken, BIST 30 endeksi de yüzde 1,28 prim yaptı.",
+      "Dolar/TL 51,61 seviyesinden işlem görürken, gram altın 6.051,11 TL seviyesine ulaştı.",
+      "ODINE, KTLEV, SELEC, RALYH ve SERNT hisseleri yüzde 10'luk artışlarla günün en çok yükselenleri arasında öne çıktı.",
+      "Piyasadaki bu pozitif hareketlilik, borsa ve fon yatırımcılarına yönelik beklentiler ile şirketlerin KAP'a yaptığı duyurularla desteklendi."
     ],
     "ai_generated": true
   }
