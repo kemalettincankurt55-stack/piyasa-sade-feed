@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T23:46:32.055346+00:00",
-  "istanbul_time": "24.12.2026 02:46",
+  "generated_at": "2026-12-24T12:30:26.179797+00:00",
+  "istanbul_time": "24.12.2026 15:30",
   "date": "24.12.2026",
-  "market_status": "closed",
+  "market_status": "open",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 183,
-    "decliners": 414,
-    "unchanged": 27,
+    "advancers": 557,
+    "decliners": 53,
+    "unchanged": 14,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 10949.43,
-      "previous_close": 10929.59,
-      "change_percent": 0.18,
-      "as_of": "2026-12-23T23:46:27.405341+00:00"
+      "price": 11079.35,
+      "previous_close": 10949.43,
+      "change_percent": 1.19,
+      "as_of": "2026-12-24T12:30:20.301365+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13892.73,
-      "previous_close": 13855.29,
-      "change_percent": 0.27,
-      "as_of": "2026-12-23T23:46:27.405341+00:00"
+      "price": 14053.55,
+      "previous_close": 13892.73,
+      "change_percent": 1.16,
+      "as_of": "2026-12-24T12:30:20.301365+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6087,
-      "previous_close": 51.4817,
-      "change_percent": 0.25,
-      "as_of": "2026-12-23T23:46:27.405341+00:00"
+      "price": 51.6224,
+      "previous_close": 51.427,
+      "change_percent": 0.38,
+      "as_of": "2026-12-24T12:30:20.301365+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1027,
-      "previous_close": 55.1858,
-      "change_percent": -0.15,
-      "as_of": "2026-12-23T23:46:27.405341+00:00"
+      "price": 55.2387,
+      "previous_close": 55.1007,
+      "change_percent": 0.25,
+      "as_of": "2026-12-24T12:30:20.301365+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3641.1,
+      "price": 3655.1,
       "previous_close": 3618.6,
-      "change_percent": 0.62,
-      "as_of": "2026-12-23T23:46:27.405341+00:00"
+      "change_percent": 1.01,
+      "as_of": "2026-12-24T12:30:20.301365+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6041.53,
-      "previous_close": 5989.42,
-      "change_percent": 0.87,
-      "as_of": "2026-12-23T23:46:27.405341+00:00"
+      "price": 6066.36,
+      "previous_close": 5983.05,
+      "change_percent": 1.39,
+      "as_of": "2026-12-24T12:30:20.301365+00:00"
     }
   },
   "morning": {
@@ -84,15 +84,14 @@
     "type": "evening",
     "date": "24.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti: Günün Ardından",
-    "headline": "Borsa İstanbul günü sınırlı yükselişle tamamlarken, hisse bazlı hareketlilik dikkat çekti.",
-    "notification_body": "BIST 100 günü %0,18 artışla 10.949 puandan tamamlarken, 183 hisse yükseldi, 414 hisse geriledi.",
+    "title": "🌙 Kapanış Özeti: Borsa İstanbul Yükselişle Kapandı",
+    "headline": "BIST 100 endeksi günü %1,19 artışla 11.079 puandan tamamlarken, geniş bir katılımla pozitif bir seyrin hâkim olduğu görüldü.",
+    "notification_body": "BIST 100 %1,19 yükselirken, 557 hisse değer kazandı. Dolar/TL 51,62, gram altın ise 6.066 TL seviyesinden kapandı.",
     "bullets": [
-      "Borsa İstanbul'da bugün taranan 624 hissenin 183'ü yükselirken, 414 hisse değer kaybetti, 27 hisse ise yatay seyretti.",
-      "BIST 100 endeksi günü yüzde 0,18 artışla 10.949,43 puandan kapatırken, BIST 30 endeksi yüzde 0,27 primle 13.892,73 puana ulaştı.",
-      "Dolar/TL 51,60 seviyesinde yüzde 0,25'lik sınırlı bir artış kaydederken, ons altın 3.641 dolardan işlem gördü ve gram altın 6.041 TL seviyesinde yer aldı.",
-      "Günün en çok yükselen hisseleri arasında ISSEN, KARTN ve ATSYH öne çıkarken; BALSU, SANFM ve PSDTC en çok düşenler arasında yer aldı.",
-      "Piyasalarda şirketlerin yeni iş ilişkileri, KAP açıklamaları ve küresel merkez bankalarının para politikası beklentileri etkili olmayı sürdürdü."
+      "Bugün taranan 624 hissenin 557'si yükselirken, yalnızca 53 hisse günü düşüşle tamamladı.",
+      "BIST 100 endeksi %1,19 artışla 11.079,35 puana ulaştı; BIST 30 ise %1,16 değer kazandı.",
+      "Dolar/TL %0,38 artışla 51,6224 seviyesinden işlem görürken, Euro/TL 55,2387 oldu.",
+      "Ons altın %1,01 yükselişle 3.655,10 dolara çıkarken, gram altın %1,39 artarak 6.066,36 TL'ye yükseldi."
     ],
     "ai_generated": true
   }
