@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T18:45:23.159491+00:00",
-  "istanbul_time": "25.12.2026 21:45",
-  "date": "25.12.2026",
-  "market_status": "closed",
+  "generated_at": "2026-12-25T23:13:13.278421+00:00",
+  "istanbul_time": "26.12.2026 02:13",
+  "date": "26.12.2026",
+  "market_status": "weekend",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
@@ -19,7 +19,7 @@
       "price": 11073.51,
       "previous_close": 11094.44,
       "change_percent": -0.19,
-      "as_of": "2026-12-25T18:45:18.014640+00:00"
+      "as_of": "2026-12-25T23:13:11.712348+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,23 +27,23 @@
       "price": 14020.53,
       "previous_close": 14071.11,
       "change_percent": -0.36,
-      "as_of": "2026-12-25T18:45:18.014640+00:00"
+      "as_of": "2026-12-25T23:13:11.712348+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.61,
+      "price": 51.6098,
       "previous_close": 51.6091,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T18:45:18.014640+00:00"
+      "as_of": "2026-12-25T23:13:11.712348+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.2061,
+      "price": 55.2169,
       "previous_close": 55.2546,
-      "change_percent": -0.09,
-      "as_of": "2026-12-25T18:45:18.014640+00:00"
+      "change_percent": -0.07,
+      "as_of": "2026-12-25T23:13:11.712348+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,48 +51,49 @@
       "price": 3646.7,
       "previous_close": 3646.7,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T18:45:18.014640+00:00"
+      "as_of": "2026-12-25T23:13:11.712348+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6050.97,
+      "price": 6050.95,
       "previous_close": 6050.86,
       "change_percent": 0.0,
-      "as_of": "2026-12-25T18:45:18.014640+00:00"
+      "as_of": "2026-12-25T23:13:11.712348+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-25",
+    "id": "morning-2026-12-26",
     "type": "morning",
-    "date": "25.12.2026",
-    "ready_at_tr": "09:30",
-    "title": "☀️ Güne Başlarken: Piyasada Son Durum",
-    "headline": "BIST 100 önceki günü yükselişle tamamlarken, altın ve dövizde yukarı yönlü hareketler izlendi.",
-    "notification_body": "BIST 100 %1,32 değer kazancıyla kapanırken, gram altın 6.051 TL seviyesine ulaştı. Günün öne çıkan başlıkları bültende.",
+    "date": "26.12.2026",
+    "ready_at_tr": "kapali",
+    "title": "📅 Hafta Sonu Piyasa Özeti • 26.12.2026",
+    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seans ve ekonomi gündemi (26.12.2026)",
+    "notification_body": "Son kapanış: BIST 100 11073.51 (-%0.19). Döviz ve emtia görünümü: Dolar/TL 51.6098 (+%0.00) · Gram Altın 6050.95 TL (+%0.00).",
     "bullets": [
-      "Önceki işlem gününde BIST 100 endeksi yüzde 1,32 artışla 11.094,44 puandan kapandı; BIST 30 ise yüzde 1,28 yükseliş kaydetti.",
-      "Dolar/TL 51,61 seviyesine çıkarken, Ons altın yüzde 0,78 değer kazanarak 3.646,70 dolara, Gram altın ise yüzde 1,14 artışla 6.051,11 TL'ye yükseldi.",
-      "Bakan Şimşek'in borsa ve fon yatırımcılarına yönelik mesajları ile SPK'nın atacağı yeni adımlar piyasanın odağında yer alıyor.",
-      "TCMB verilerine göre toplam rezervler 1 milyar doların üzerinde gerileyerek 143,3 milyar dolar seviyesine geldi.",
-      "KAP'a bildirilen açıklamalara göre Simit Sarayı grubunda 102 milyon TL'lik satış ve şirket devri kararı duyuruldu."
+      "Son işlem gününde BIST 100 11073.51 (-%0.19) seviyesinden kapandı; 624 ana hisseden 296 hisse artıda, 282 hisse ekside yer aldı.",
+      "Döviz ve emtia görünümü: Dolar/TL 51.6098 (+%0.00) · Gram Altın 6050.95 TL (+%0.00).",
+      "Gündem başlığı: Mehmet Ali Yıldırımtürk’ten gram altın için 2027 tahmini: 10 bin TL üzeri mümkün.",
+      "Gündem başlığı: Altın, dolar, Euro ve borsa: Bu hafta en çok hangi yatırım aracı kazandırdı?.",
+      "Gündem başlığı: Borsa İstanbul'da en çok işlem yapan Aracı Kurumlar."
     ],
-    "ai_generated": true
+    "ai_generated": false
   },
   "evening": {
-    "id": "evening-2026-12-25",
+    "id": "evening-2026-12-26",
     "type": "evening",
-    "date": "25.12.2026",
-    "ready_at_tr": "18:25",
-    "title": "🌙 Akşam Kapanış Özeti: Borsa Haftayı Tamamladı",
-    "headline": "Borsa İstanbul hafif satıcılı bir günü geride bırakırken, 296 hisse yükseliş kaydetti.",
-    "notification_body": "BIST 100 günü %0,19 düşüşle 11.073 puandan kapattı. 296 hisse yükselirken, 282 hisse değer kaybetti.",
+    "date": "26.12.2026",
+    "ready_at_tr": "kapali",
+    "title": "📊 Son İşlem Günü Özeti • BIST 100 11073.51 (-%0.19)",
+    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seansta 296 yükselen, 282 düşen (26.12.2026)",
+    "notification_body": "BIST 100 11073.51 (-%0.19). 624 ana BIST hissesinden 282 tanesi düşüşte, 296 tanesi yükselişte kapattı.",
     "bullets": [
-      "Borsa İstanbul'da bugün taranan 624 hissenin 296'sı yükselirken, 282 hisse düştü, 46 hisse ise yatay kaldı.",
-      "BIST 100 endeksi günü %0,19 düşüşle 11.073,51 puandan tamamlarken, BIST 30 endeksi %0,36 değer kaybıyla 14.020,53 puana geriledi.",
-      "Dolar/TL 51,61 seviyesinde yatay seyrederken, gram altın 6.050,97 TL civarında işlem gördü.",
-      "Günün en çok kazandıran hisseleri arasında %10 artışla ESCAR ve ZRGYO öne çıkarken, BAHKM ve MERKO en çok gerileyenler arasında yer aldı."
+      "Taranan 624 ana BIST hissesinden 296 tanesi son işlem gününü yükselişle, 282 tanesi düşüşle tamamladı.",
+      "BIST 100 11073.51 (-%0.19) · Dolar/TL 51.6098 (+%0.00) · Gram Altın 6050.95 TL (+%0.00).",
+      "Son seansta öne çıkan yükselenler: ESCAR (+%10.00), ZRGYO (+%10.00), MEDTR (+%9.99).",
+      "Satış baskısının yoğunlaştığı hisseler: BAHKM (-%10.00), MERKO (-%10.00), VEYAS (-%9.99).",
+      "Öne çıkan ekonomi başlığı: Mehmet Ali Yıldırımtürk’ten gram altın için 2027 tahmini: 10 bin TL üzeri mümkün."
     ],
-    "ai_generated": true
+    "ai_generated": false
   }
 }
