@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T16:59:10.369645+00:00",
+  "generated_at": "2026-12-26T20:55:46.227805+00:00",
   "disclaimer": "Haber başlıkları orijinal kaynaklara aittir; yatırım tavsiyesi değildir (YTD).",
   "trending_clusters": [
     {
       "id": "cluster-09bcd9f1a25a",
-      "headline": "Piyasalarda Yıl Sonu Gelişmeleri ve 2027 Beklentileri",
+      "headline": "26 Aralık 2026 Piyasalar ve Altın Gelişmeleri",
       "category": "Altın & Döviz",
       "is_breaking": false,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         {
           "name": "Ekonomim",
@@ -16,11 +16,7 @@
         },
         {
           "name": "Mynet Finans",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3YxY1FiSlplX0lwTERSbHUtc1hWcXZmMGJXOGZCZ0J4SEZRNldkdlo5eFM0bTF2ZG9tcjN1ejZZd3FWa1pHWTVkTWFrLTY5Ym5rNGU1aWdleUJqMGk3WTZfZjhyZ0psc2ZXWmZVemVTS3p3cDhUT2U0Qk0zaUg2dFR6dEN5bnRTc21rZm9xbnlYV3dLQmlYaHdzcnpGMW9TelptWlN4bExwa3pBYmNobUxJdElNSnd1bU5V?oc=5"
-        },
-        {
-          "name": "CNBC-e",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NQjcybkIzTWE5M3c0dVotMDBnMWFTZm1OaFVDU1BSLWYzckFwbXdyUlZjZDVWdDZaaU9oTXVxYWlqdUFhaktkMzJPSXZFYUFpcDdXVHJhMTF6TEt1QTVIUGJGMTlmRmVaYm5Ub1ZPYnVrQkRSUXlWVFo5NA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3YxY1FiSlplX0lwTERSbHUtc1hWcXZmMGJXOGZCZ0J4SEZRNldkdlo5eFM0bTF2ZG9tcjN1ejZZd3FWa1pHWTVkTWFrLTY5Ym5rNGU1aWdleUJqMGk3WTZfZjhyZ0psc2ZXWmZVemVTS3p3cDhUT2U0Qk0zaUg2dFR6dEN5bnRTc21rZm9xbnlYV3dLQmlYaHdzcnpGMW9TelptWlN4bExwa3pBYmNobUxJdElNSnd1bU5V0gGsAUFVX3lxTE14a3loTVh3dG5udktNUE5Mb0lad01sdnpmV1EzM2kyNE03NHd4bzN6OUcya2xsZ2RGX2NvWm04UTZMaVJyM1hQRzFFcGExbDlvTTdZMGZBVTRaaUdkOVhyMlUwX0h5a0RVZXFDQWY1VTh4cHN3MjlTLXlseFJrWHRRdEprTk5zV2ZRbV9yM2lsZk44WHhjdExMeG5ySlBlaGhwR3lYdGFMOUc5bms?oc=5"
         },
         {
           "name": "Sabah",
@@ -29,8 +25,8 @@
       ],
       "published_at": "2026-12-26T15:50:00+00:00",
       "bullets": [
-        "Değerli metaller, enerji piyasaları ve borsa hareketliliği yıl sonuna yaklaşırken yatırımcıların odak noktasında yer almayı sürdürüyor.",
-        "Uzman değerlendirmeleri ve fiyat değişimleri yakından takip edilirken, piyasalardaki seyrin makroekonomik verilere bağlı olarak şekillenmesi beklenmektedir."
+        "Yıl sonuna yaklaşırken altın fiyatlarındaki güncel durum, Borsa İstanbul'un haftalık kapanış verileri ve 2026 yılı genelinde piyasalara yön veren önemli gelişmeler yatırımcıların gündeminde yer aldı.",
+        "Analistlerin geleceğe yönelik tahminleri ve makroekonomik gelişmeler takip edilmekle birlikte, piyasalardaki seyre dair değerlendirmeler genel bilgilendirme amacıyla izlenmektedir."
       ],
       "ai_synthesized": true
     },
@@ -56,17 +52,17 @@
       ],
       "published_at": "2026-12-26T08:46:00+00:00",
       "bullets": [
-        "Yılın son haftasına girilirken Fed'in faiz artırım ihtimali yüzde 85'e yükseldi ve Tokyo'da enflasyon yılın zirvesine ulaştı.",
-        "Tatil sezonu nedeniyle işlem hacimleri düşüş gösterirken, yatırımcılar merkez bankalarının atacağı adımları yakından takip ediyor."
+        "Yılın son haftasına girilirken Fed'in faiz artırım ihtimali yüzde 85'e yükseldi, Tokyo'da enflasyon zirveye ulaştı ve tatil nedeniyle küresel işlem hacimleri daraldı.",
+        "Artan faiz beklentileri ve enflasyon verileri küresel piyasalarda oynaklığı etkileyebilir, ancak yatırım kararlarında kişisel risk profili göz önünde bulundurulmalıdır."
       ],
       "ai_synthesized": true
     },
     {
       "id": "cluster-2d1d6ecd32ae",
-      "headline": "Borsa İstanbul'da Gündem ve Endeks Gelişmeleri",
+      "headline": "Borsa İstanbul yükseldi, küresel piyasalar Fed tutanaklarını bekliyor",
       "category": "Borsa & KAP",
-      "is_breaking": false,
-      "source_count": 2,
+      "is_breaking": true,
+      "source_count": 3,
       "sources": [
         {
           "name": "Borsa Gundem",
@@ -75,18 +71,22 @@
         {
           "name": "Foreks.com",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT3lTUC05QUJWXzh0cmJETlBqNUt5eGhtRjJNSTA4UUNVeUtqZnpkUExuc3BXc0gtME5abEpuZzVnRHlKZGJfNGJja2RxcXUxbEd0R1ptTEJraS1RNUxlenYtXzRKcVNhXzFqVHhSZXRpc29feDNFc2NVbnNiOC1JczNoRUxFV0RkYXA1eVp0Q3NUSHhaREZxNTF5VnJEbzhkZS1mTU5kTzQ5ZENjVmc5Vmo3b20wQ01DRVdsaXpzRzZDVE9NemlIZ212LXVaLVNveFNGUjZDSVNqZFc3bjFpSHF1Um95NWZmR0E?oc=5"
+        },
+        {
+          "name": "CNN Türk Finans",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQl9ZMHFZa1J6QjJ6Y21Pbnk1Ylp2S3FabEw5OU9BTGFfOS1NbGdWWmVTNmlKVEUzUUl0bERSclFxUVpOa1RCd2cybkUxSHZpZ1A5RTZFSXBxUlNLTktXLTVSaWhRSkk5eXAwVUMtZDYzTGthaDJYME1lX3NNMTdiSXNCT3Y0WHNWRXg2WG5NQ1lzdnVvUXZqZVZ0RHZJOHI2dnRfM3p3SmFsWUp0aUpqMC1lN2h2cG1nZnBkdkJjX0xheW5XQ0MtZVFRTUtzRjBHRWhPWg?oc=5"
         }
       ],
       "published_at": "2026-12-26T08:37:00+00:00",
       "bullets": [
-        "Borsa İstanbul artış kaydederken yatırımcılar küresel piyasalarda Fed tutanaklarına odaklandı ve Beyaz Mobilite'nin endeks kapsamına alındığı duyuruldu.",
-        "Söz konusu gelişmelerin piyasa genelindeki sektörel hareketliliği ve işlem hacmini etkileyebileceği değerlendirilmektedir."
+        "3 farklı ekonomi kaynağında öne çıkan başlık.",
+        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
       ],
-      "ai_synthesized": true
+      "ai_synthesized": false
     },
     {
       "id": "cluster-8e250f61123a",
-      "headline": "Küresel Piyasaların Gündemi: Fed Tutanakları ve Tatil Sezonu",
+      "headline": "Küresel piyasalarda gelecek hafta ABD Merkez Bankasının toplantı tutanakları takip edilecek",
       "category": "Küresel",
       "is_breaking": false,
       "source_count": 4,
@@ -110,10 +110,10 @@
       ],
       "published_at": "2026-12-26T08:26:02+00:00",
       "bullets": [
-        "Küresel piyasalarda yaklaşan Noel tatili nedeniyle sakin bir seyir izlenirken, önümüzdeki hafta ABD Merkez Bankası'nın (Fed) toplantı tutanakları ve yapay zeka ile petrol fiyatlarındaki gelişmeler yatırımcıların odağında yer alıyor.",
-        "Tatil dönemiyle birlikte hacimlerin daralması beklenirken, açıklanacak tutanakların ilerleyen dönemdeki makroekonomik beklentilere yönelik ipuçları verebileceği öngörülüyor."
+        "4 farklı ekonomi kaynağında öne çıkan başlık.",
+        "Detaylar için aşağıdaki orijinal kaynak bağlantılarına gidebilirsiniz."
       ],
-      "ai_synthesized": true
+      "ai_synthesized": false
     },
     {
       "id": "cluster-7d6c51ad017f",
@@ -133,8 +133,8 @@
       ],
       "published_at": "2026-12-26T07:15:00+00:00",
       "bullets": [
-        "2026 yılı finansal piyasalarında artan jeopolitik riskler ile birlikte finansal suç bildirimlerine ödül verilmesini öngören yeni fon iddiaları ön plana çıkmıştır.",
-        "Söz konusu gelişmelerin piyasalardaki risk algısını ve yatırımcıların varlık tercihlerini yakından şekillendirmesi beklenmektedir."
+        "Küresel finans piyasalarında 2026 yılı jeopolitik gelişmeler ve fon piyasalarına yönelik yeni iddialarla şekillenmektedir.",
+        "Söz konusu gelişmelerin piyasalarda belirsizlikleri artırarak yatırımcı eğilimleri üzerinde temkinli bir seyir izlenmesine yol açabileceği değerlendirilmektedir."
       ],
       "ai_synthesized": true
     }
@@ -154,17 +154,43 @@
       "ai_summary": "26 Aralık 2026 tarihi itibarıyla çeyrek, gram ve yarım altın satış fiyatları kamuoyunun bilgisine sunuldu. Altın piyasasındaki mevcut satış rakamları yatırımcılar tarafından takip edilmektedir."
     },
     {
-      "id": "d6ed2da3c25c",
+      "id": "d965574001fd",
       "title": "Gram altın 10 bin TL'yi görecek mi? Tuna Kaya 2027 tahminini açıkladı",
       "source": "Mynet Finans",
       "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3YxY1FiSlplX0lwTERSbHUtc1hWcXZmMGJXOGZCZ0J4SEZRNldkdlo5eFM0bTF2ZG9tcjN1ejZZd3FWa1pHWTVkTWFrLTY5Ym5rNGU1aWdleUJqMGk3WTZfZjhyZ0psc2ZXWmZVemVTS3p3cDhUT2U0Qk0zaUg2dFR6dEN5bnRTc21rZm9xbnlYV3dLQmlYaHdzcnpGMW9TelptWlN4bExwa3pBYmNobUxJdElNSnd1bU5V?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3YxY1FiSlplX0lwTERSbHUtc1hWcXZmMGJXOGZCZ0J4SEZRNldkdlo5eFM0bTF2ZG9tcjN1ejZZd3FWa1pHWTVkTWFrLTY5Ym5rNGU1aWdleUJqMGk3WTZfZjhyZ0psc2ZXWmZVemVTS3p3cDhUT2U0Qk0zaUg2dFR6dEN5bnRTc21rZm9xbnlYV3dLQmlYaHdzcnpGMW9TelptWlN4bExwa3pBYmNobUxJdElNSnd1bU5V0gGsAUFVX3lxTE14a3loTVh3dG5udktNUE5Mb0lad01sdnpmV1EzM2kyNE03NHd4bzN6OUcya2xsZ2RGX2NvWm04UTZMaVJyM1hQRzFFcGExbDlvTTdZMGZBVTRaaUdkOVhyMlUwX0h5a0RVZXFDQWY1VTh4cHN3MjlTLXlseFJrWHRRdEprTk5zV2ZRbV9yM2lsZk44WHhjdExMeG5ySlBlaGhwR3lYdGFMOUc5bms?oc=5",
       "category": "Altın & Döviz",
       "published_at": "2026-12-26T12:07:49+00:00",
       "is_breaking": false,
       "impact_level": "medium",
       "related_tickers": [],
-      "ai_summary": "Uzman isim Tuna Kaya, gram altın için 2027 yılına yönelik öngörülerini paylaştı. Altın fiyatlarının gelecekteki seyrine ilişkin beklentiler dile getirildi."
+      "ai_summary": "Altın piyasasına yönelik olarak 2027 yılına ait çeşitli öngörüler ve değerlendirmeler kamuoyu ile paylaşıldı. Uzman isim tarafından gram altının gelecekteki olası seviyelerine ilişkin tahminler aktarıldı."
+    },
+    {
+      "id": "1ab32cc1f206",
+      "title": "ABD ile Çin ticaret ateşkesini altı ay uzattı",
+      "source": "Ege Saati",
+      "source_tier": 2,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MSjBmeW00bHl1aW42aWtIMjctMzdSbTJVcFVLLVRFbmx1Tmg0REJXYU8wLWJteTdUVk5tUkp1Wk5fOThtb3hiV0pyRmhJY1Q4TU5OeHI1ZHpQVVFyN1JMbTJjQ2JXQ0FqRjVYQkRMRVRYV0M0a2F0aXJydm1VUQ?oc=5",
+      "category": "Küresel",
+      "published_at": "2026-12-26T11:37:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Türkiye'nin saniye bazında ödediği faiz miktarı yapılan hesaplamalar sonucunda ortaya konuldu. Açıklanan bu mali rakam kamuoyunun dikkatini çekti."
+    },
+    {
+      "id": "6f926234c32e",
+      "title": "Fon vurgununda 100 gün: 187,6 milyar liralık kazanç, 46 bin yatırımcı hâlâ mağdur",
+      "source": "Van Bölge Gazetesi",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGhEaTZuOFh4eUJvNWg3bmpIQTZJZkdPZ1pxYWFxQnpDNWxHM1VQNGdkcXlBdzFFdlQ4aVpRX2c2TlZnODdLclBnUWJITDVUR1ZnTFpOS1pXVmhiX3EyY25YTTBzLTlCN19QWk15OUFKVF8zbmV5Q3BRM2ZBbGdvd3YwUk1helBjLWRvTXVleUY5S2NsQUpPZnpVNzB1SkN6MERUbDMtWTA4V3ctZkdkcg?oc=5",
+      "category": "Gündem & X",
+      "published_at": "2026-12-26T10:36:00+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": [],
+      "ai_summary": "Fon dolandırıcılığı soruşturmasında 100 günlük süreç geride kalırken 187,6 milyar liralık kazanç elde edildiği belirtildi. Yaşanan süreç sonucunda 46 bin yatırımcının mağduriyeti devam ediyor."
     },
     {
       "id": "7f1ae750c5df",
@@ -206,6 +232,18 @@
       "ai_summary": "Yılın son haftasında küresel piyasaların odağında Fed toplantı tutanakları bulunmaktadır. Türkiye'de ise iç veri gündeminde işsizlik ve dış ticaret istatistikleri yer alacaktır."
     },
     {
+      "id": "d3df6edbf8c5",
+      "title": "Türkiye'nin saniyede ödediği faiz hesaplandı! Ortaya çıkan rakam dikkat çekti",
+      "source": "Yeni Şafak",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMjhkQUh6ZThtd1Vtc2MxYklYZTFyejRVOW8xZk1HNG9UVy1jcUVjVzBnRi1UWGxEdGRCYWhsUUtheW9qME1VeFhMOVprZ3hKMGxLdHZmeXM1WFBlU3RLMURhRVN4V0RhN1dKeFJUclJlM2ZTcHJrUEhnRzM3ZUc4ZFhjeHdpZHVROUZxUlk3cEhtOGVwR0dOMTlpd0pwSk5KN3h5SEN6eXJaLXR6YllpN3dUSGVLU3FY?oc=5",
+      "category": "Makro & TCMB",
+      "published_at": "2026-12-26T08:32:10+00:00",
+      "is_breaking": false,
+      "impact_level": "normal",
+      "related_tickers": []
+    },
+    {
       "id": "8e250f61123a",
       "title": "Küresel piyasalarda gelecek hafta ABD Merkez Bankasının toplantı tutanakları takip edilecek",
       "source": "Anadolu Ajansı",
@@ -217,6 +255,19 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Küresel piyasalarda önümüzdeki hafta ABD Merkez Bankası toplantı tutanakları takip edilecek. Yatırımcılar para politikası kararlarına dair ipuçlarını bu belgelerden izleyecek."
+    },
+    {
+      "id": "f483ecf86a9a",
+      "title": "Borsa İstanbul haftayı nasıl kapattı? (26 Aralık 2026)",
+      "source": "Mynet Finans",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0VxTEhTSktDbWlmOFJhSzhieHVrUi15WWZBRUY1a0prakRGVm1SaWpJamVoaE1RSUJjakRVNU1qZTZ3bF9Fc2xPdEZCOUdsbVBHN0lBUHdCUzhKZjNrbS1iOTVodHp5YW00MG5Dc3ZDYWhvOVlwTTVWdERUUUxGMTBUMm04UnA3X2JGSTdaSmNtd1pzeGo4VDJxN3U4UjUyTm44bw?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-26T07:44:36+00:00",
+      "is_breaking": false,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul piyasası 26 Aralık 2026 tarihi itibarıyla haftalık işlemlerini tamamlayarak kapattı. Hafta boyunca gerçekleşen seans hareketleri seans sonunda netleşti."
     },
     {
       "id": "77d7e7d5a1a4",
@@ -297,32 +348,6 @@
       "ai_summary": "Rusya Merkez Bankası şubat ayında para politikasını sıkılaştırma gerekliliğini masaya yatıracak. Banka yetkilileri ekonomik veriler doğrultusunda yeni adımları değerlendirecek."
     },
     {
-      "id": "0adc4886fd96",
-      "title": "Borsada 2027’de öne çıkması beklenen 4 sektör açıklandı",
-      "source": "Paratic Haber",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZXd4dkpLQmE3ODlUOXhTdy1NdHYzZ3RIQ09UcTk3dndRMU4zM21MMXBjV0R0V2l0SDFFVHRCMGpfd2Z4MmVPV3FOUmpLcTE5ZDJxaGp5TktjcEhFM1d0cnRmb0ZvUGZ1c1JmcFBadTBLUlI4M0dGUzdVRnNHa3FQMA?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-25T16:36:57+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Borsada 2027 yılında öne çıkması beklenen 4 sektör kamuoyuna açıklandı. İlgili sektörlerin gelecek dönemdeki performansı takip edilmektedir."
-    },
-    {
-      "id": "52befe722a20",
-      "title": "SON DAKİKA | Borsa haftayı düşüşle kapattı!",
-      "source": "CNN Türk Finans",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdFZqRktDWjlMUEpTcWxjaHM4QlJ4Y3czaFg5QnIxQk9JOXNha3hUY3c2dlcwbjZFRTlWUGpJRmRIY1pjOFF0NDdDbjVkZkJWTmgyNHdEamdTTEVqWGd1Mk5WTWpiX3VMcDc3cDhWTC1lZ3ljT3g5WlQxcHVnekFTdDUxTzNabDV5WlZFOW92YlVRX1FlSndwUm9wMXJpdw?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-25T16:18:03+00:00",
-      "is_breaking": true,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul haftalık kapanışını düşüşle gerçekleştirdi. Haftanın son işlem gününde endeks değer kaybetti."
-    },
-    {
       "id": "eda7f49bb899",
       "title": "Borsa günü düşüşle tamamladı",
       "source": "Haber 7",
@@ -334,19 +359,6 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Borsa İstanbul, günün işlem seansını düşüşle tamamladı. Endeksteki günlük kapanış verileri piyasa bültenlerinde yer aldı."
-    },
-    {
-      "id": "7d3fc5916b45",
-      "title": "Borsa düşüşle kapandı (25 Aralık 2026)",
-      "source": "CNBC-e",
-      "source_tier": 2,
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NQjcybkIzTWE5M3c0dVotMDBnMWFTZm1OaFVDU1BSLWYzckFwbXdyUlZjZDVWdDZaaU9oTXVxYWlqdUFhaktkMzJPSXZFYUFpcDdXVHJhMTF6TEt1QTVIUGJGMTlmRmVaYm5Ub1ZPYnVrQkRSUXlWVFo5NA?oc=5",
-      "category": "Borsa & KAP",
-      "published_at": "2026-12-25T15:20:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul 25 Aralık 2026 tarihli seansı düşüşle kapattı. Günlük işlemler negatif seyrin etkisiyle tamamlandı."
     },
     {
       "id": "fff91a917424",
@@ -466,19 +478,6 @@
       "ai_summary": "Borsa İstanbul, Beyaz Mobilite şirketinin endeks kapsamına dahil edilmesine ilişkin değişiklikleri duyurdu. İlgili payların endeks hesaplamalarındaki statüsü güncellendi."
     },
     {
-      "id": "d2baa4485fc2",
-      "title": "Borsa Güne Yükselişle Başladı - Paranın Rotası | A Para videosunu izle | Son Dakika Haberleri",
-      "source": "A Para",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPalNNZDhjUXFJWFM4UHBEcHVCWENKWGtPazZsY1owODE5WGd0RjFJVVNucUZnMkVsVGFSa3dvdUhNMW92LTlZQ2g3YkgxSmo4cnBPT2xaMldKczZJTjBrMWMwa0VKWURKVFowUmhUZzRHOGppNlhRdEFkRzdocEVsTDFBU29qZl9CM2JLRjd2SG9ReW1CVURjT0NGWGg0Q1daZ0dUUm1tSEZNNURp?oc=5",
-      "category": "Küresel",
-      "published_at": "2026-12-25T08:59:08+00:00",
-      "is_breaking": true,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "Borsa İstanbul, seansın ilk saatlerinde yukarı yönlü bir seyir izleyerek güne başladı. Açılış seansındaki işlemler endeksin yükseliş kaydettiğini ortaya koydu."
-    },
-    {
       "id": "044a9608af20",
       "title": "FED faiz indirecek mi? Uzman isimden Mart ayı senaryosu",
       "source": "Halk TV",
@@ -516,6 +515,19 @@
       "impact_level": "high",
       "related_tickers": [],
       "ai_summary": "Küresel piyasalarda Noel tatili etkisiyle düşük işlem hacimleri görülüyor. Fed politikaları, yapay zeka gelişmeleri ve petrol fiyatları piyasaların gündeminde yer alıyor."
+    },
+    {
+      "id": "9ba322ee5c88",
+      "title": "SON DAKİKA | Borsa İstanbul güne yükselişle başladı! BIST 100, 11 bin 116 puanı gördü",
+      "source": "CNN Türk Finans",
+      "source_tier": 1,
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQl9ZMHFZa1J6QjJ6Y21Pbnk1Ylp2S3FabEw5OU9BTGFfOS1NbGdWWmVTNmlKVEUzUUl0bERSclFxUVpOa1RCd2cybkUxSHZpZ1A5RTZFSXBxUlNLTktXLTVSaWhRSkk5eXAwVUMtZDYzTGthaDJYME1lX3NNMTdiSXNCT3Y0WHNWRXg2WG5NQ1lzdnVvUXZqZVZ0RHZJOHI2dnRfM3p3SmFsWUp0aUpqMC1lN2h2cG1nZnBkdkJjX0xheW5XQ0MtZVFRTUtzRjBHRWhPWg?oc=5",
+      "category": "Borsa & KAP",
+      "published_at": "2026-12-25T07:01:26+00:00",
+      "is_breaking": true,
+      "impact_level": "medium",
+      "related_tickers": [],
+      "ai_summary": "Borsa İstanbul güne alıcılı bir seyirle başlangıç yaparak işlemlere açıldı. Seansın ilk dakikalarında BIST 100 endeksi 11 bin 116 puan seviyesini test etti."
     },
     {
       "id": "27e1084af988",
@@ -581,19 +593,6 @@
       "impact_level": "normal",
       "related_tickers": [],
       "ai_summary": "Küresel fon piyasalarında büyük ölçekli bir sermaye rotasyonu gerçekleşti. Uluslararası fon akışlarında yön değişiklikleri gözlendi."
-    },
-    {
-      "id": "0785a950c9c6",
-      "title": "500 bin TL ihtiyaç kredisinde en düşük faiz hangi bankada?",
-      "source": "Aydın Ses Gazetesi",
-      "source_tier": 1,
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY1p4NnB1U2NXRkdkUVZTS3BaUjEwNnpZbTBJMlAyeW9VM0F4RWJBUHY3VEJ3aHRZVGgxX1doZVRZYkk4bkVaV1J5UWkwZVlHbGJheHFxMzNGVEhIYkZzSHNiRTVVeXhZTlU4aDZIcEpDZms5dzgxbnQzcmsteGstUVR6VWdpZFJSVjJuMQ?oc=5",
-      "category": "Makro & TCMB",
-      "published_at": "2026-12-24T20:36:00+00:00",
-      "is_breaking": false,
-      "impact_level": "normal",
-      "related_tickers": [],
-      "ai_summary": "500 bin TL tutarındaki ihtiyaç kredisi için bankaların sunduğu en düşük faiz oranları karşılaştırıldı. Tüketici kredisi başvurusunda bulunanlar için faiz seviyeleri listelendi."
     },
     {
       "id": "c6193be311ad",
@@ -663,32 +662,18 @@
   ],
   "notification_candidates": [
     {
-      "id": "52befe722a20",
-      "notification_key": "6f6611389106",
+      "id": "9ba322ee5c88",
+      "notification_key": "3d823081e7ee",
       "title": "Borsa & KAP • CNN Türk Finans",
-      "headline": "SON DAKİKA | Borsa haftayı düşüşle kapattı!",
-      "body": "SON DAKİKA | Borsa haftayı düşüşle kapattı!",
+      "headline": "SON DAKİKA | Borsa İstanbul güne yükselişle başladı! BIST 100, 11 bin 116 puanı gördü",
+      "body": "SON DAKİKA | Borsa İstanbul güne yükselişle başladı! BIST 100, 11 bin 116 puanı gördü",
       "source": "CNN Türk Finans",
       "category": "Borsa & KAP",
-      "ai_summary": "Borsa İstanbul haftalık kapanışını düşüşle gerçekleştirdi. Haftanın son işlem gününde endeks değer kaybetti.",
-      "impact_level": "normal",
+      "ai_summary": "Borsa İstanbul güne alıcılı bir seyirle başlangıç yaparak işlemlere açıldı. Seansın ilk dakikalarında BIST 100 endeksi 11 bin 116 puan seviyesini test etti.",
+      "impact_level": "medium",
       "related_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdFZqRktDWjlMUEpTcWxjaHM4QlJ4Y3czaFg5QnIxQk9JOXNha3hUY3c2dlcwbjZFRTlWUGpJRmRIY1pjOFF0NDdDbjVkZkJWTmgyNHdEamdTTEVqWGd1Mk5WTWpiX3VMcDc3cDhWTC1lZ3ljT3g5WlQxcHVnekFTdDUxTzNabDV5WlZFOW92YlVRX1FlSndwUm9wMXJpdw?oc=5",
-      "published_at": "2026-12-25T16:18:03+00:00"
-    },
-    {
-      "id": "d2baa4485fc2",
-      "notification_key": "69bc6206ca83",
-      "title": "Küresel • A Para",
-      "headline": "Borsa Güne Yükselişle Başladı - Paranın Rotası | A Para videosunu izle | Son Dakika Haberleri",
-      "body": "Borsa Güne Yükselişle Başladı - Paranın Rotası | A Para videosunu izle | Son Dakika Haberleri",
-      "source": "A Para",
-      "category": "Küresel",
-      "ai_summary": "Borsa İstanbul, seansın ilk saatlerinde yukarı yönlü bir seyir izleyerek güne başladı. Açılış seansındaki işlemler endeksin yükseliş kaydettiğini ortaya koydu.",
-      "impact_level": "normal",
-      "related_tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPalNNZDhjUXFJWFM4UHBEcHVCWENKWGtPazZsY1owODE5WGd0RjFJVVNucUZnMkVsVGFSa3dvdUhNMW92LTlZQ2g3YkgxSmo4cnBPT2xaMldKczZJTjBrMWMwa0VKWURKVFowUmhUZzRHOGppNlhRdEFkRzdocEVsTDFBU29qZl9CM2JLRjd2SG9ReW1CVURjT0NGWGg0Q1daZ0dUUm1tSEZNNURp?oc=5",
-      "published_at": "2026-12-25T08:59:08+00:00"
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQl9ZMHFZa1J6QjJ6Y21Pbnk1Ylp2S3FabEw5OU9BTGFfOS1NbGdWWmVTNmlKVEUzUUl0bERSclFxUVpOa1RCd2cybkUxSHZpZ1A5RTZFSXBxUlNLTktXLTVSaWhRSkk5eXAwVUMtZDYzTGthaDJYME1lX3NNMTdiSXNCT3Y0WHNWRXg2WG5NQ1lzdnVvUXZqZVZ0RHZJOHI2dnRfM3p3SmFsWUp0aUpqMC1lN2h2cG1nZnBkdkJjX0xheW5XQ0MtZVFRTUtzRjBHRWhPWg?oc=5",
+      "published_at": "2026-12-25T07:01:26+00:00"
     }
   ]
 }
