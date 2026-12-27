@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T17:31:58.281185+00:00",
-  "istanbul_time": "27.12.2026 20:31",
-  "date": "27.12.2026",
-  "market_status": "weekend",
+  "generated_at": "2026-12-27T21:36:32.600076+00:00",
+  "istanbul_time": "28.12.2026 00:36",
+  "date": "28.12.2026",
+  "market_status": "closed",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
@@ -19,7 +19,7 @@
       "price": 11073.51,
       "previous_close": 11094.44,
       "change_percent": -0.19,
-      "as_of": "2026-12-27T17:31:56.692874+00:00"
+      "as_of": "2026-12-27T21:36:28.864242+00:00"
     },
     "XU030": {
       "symbol": "XU030",
@@ -27,15 +27,15 @@
       "price": 14020.53,
       "previous_close": 14071.11,
       "change_percent": -0.36,
-      "as_of": "2026-12-27T17:31:56.692874+00:00"
+      "as_of": "2026-12-27T21:36:28.864242+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6025,
+      "price": 51.6072,
       "previous_close": 51.6091,
-      "change_percent": -0.01,
-      "as_of": "2026-12-27T17:31:56.692874+00:00"
+      "change_percent": -0.0,
+      "as_of": "2026-12-27T21:36:28.864242+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
@@ -43,7 +43,7 @@
       "price": 55.2169,
       "previous_close": 55.2546,
       "change_percent": -0.07,
-      "as_of": "2026-12-27T17:31:56.692874+00:00"
+      "as_of": "2026-12-27T21:36:28.864242+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
@@ -51,49 +51,47 @@
       "price": 3651.5,
       "previous_close": 3646.7,
       "change_percent": 0.13,
-      "as_of": "2026-12-27T17:31:56.692874+00:00"
+      "as_of": "2026-12-27T21:36:28.864242+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 6058.05,
+      "price": 6058.61,
       "previous_close": 6050.86,
-      "change_percent": 0.12,
-      "as_of": "2026-12-27T17:31:56.692874+00:00"
+      "change_percent": 0.13,
+      "as_of": "2026-12-27T21:36:28.864242+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-27",
+    "id": "morning-2026-12-28",
     "type": "morning",
-    "date": "27.12.2026",
-    "ready_at_tr": "kapali",
-    "title": "📅 Hafta Sonu Piyasa Özeti • 27.12.2026",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seans ve ekonomi gündemi (27.12.2026)",
-    "notification_body": "Son kapanış: BIST 100 11073.51 (-%0.19). Döviz ve emtia görünümü: Dolar/TL 51.6025 (-%0.01) · Gram Altın 6058.05 TL (+%0.12).",
+    "date": "28.12.2026",
+    "ready_at_tr": "09:30",
+    "title": "☀️ Yeni Hafta Başlıyor: Piyasaların Gündemi",
+    "headline": "Borsa İstanbul yeni haftaya girerken küresel piyasalar tatil modunda yön arıyor.",
+    "notification_body": "BIST, altın ve dövizde geride kalan dönemin ardından gözler yeni hafta verilerine ve KAP açıklamalarına çevrildi.",
     "bullets": [
-      "Son işlem gününde BIST 100 11073.51 (-%0.19) seviyesinden kapandı; 624 ana hisseden 296 hisse artıda, 282 hisse ekside yer aldı.",
-      "Döviz ve emtia görünümü: Dolar/TL 51.6025 (-%0.01) · Gram Altın 6058.05 TL (+%0.12).",
-      "Gündem başlığı: Küresel piyasalar yılın son haftasında hangi verileri izleyecek?.",
-      "Gündem başlığı: Robin Brooks: Fed'den 2027'nin ilk yarısında üç faiz artırımı bekleniyor.",
-      "Gündem başlığı: Tera bu kez su sayaçlarıyla gündemde: Belediyenin 28 milyonluk ihalesini kazandılar."
+      "Geçtiğimiz işlem gününde BIST 100 endeksi günü %0.19 düşüşle 11.073 seviyesinden tamamlarken, Dolar/TL 51.60 civarında yatay seyretti.",
+      "Ons altın 3.651 dolar seviyesinden işlem görürken, gram altın 6.058 TL düzeyinde alıcı buldu.",
+      "Borsa İstanbul'da 51 hissede tedbir kararı alınırken, açığa satış yasağının süresinin uzatıldığı açıklandı.",
+      "Yatırımcılar yılın son haftasında açıklanacak verileri, TCMB enflasyon beklentilerini ve şirketlerin bedelsiz sermaye artırımı süreçlerini takip ediyor."
     ],
-    "ai_generated": false
+    "ai_generated": true
   },
   "evening": {
-    "id": "evening-2026-12-27",
+    "id": "evening-2026-12-28",
     "type": "evening",
-    "date": "27.12.2026",
-    "ready_at_tr": "kapali",
-    "title": "📊 Son İşlem Günü Özeti • BIST 100 11073.51 (-%0.19)",
-    "headline": "Borsa İstanbul hafta sonu nedeniyle kapalı; son seansta 296 yükselen, 282 düşen (27.12.2026)",
-    "notification_body": "BIST 100 11073.51 (-%0.19). 624 ana BIST hissesinden 282 tanesi düşüşte, 296 tanesi yükselişte kapattı.",
+    "date": "28.12.2026",
+    "ready_at_tr": "18:25",
+    "title": "🌙 Borsa Kapanış Özeti: Günün Raporu",
+    "headline": "BIST 100 endeksi günü hafif satıcılı tamamlarken, piyasa genelinde satıcılı ve alıcılı hisseler başa baş gitti.",
+    "notification_body": "Bugün Borsa İstanbul'da 296 hisse yükselirken 282 hisse değer kaybetti; BIST 100 günü %0.19 gerilemeyle kapattı.",
     "bullets": [
-      "Taranan 624 ana BIST hissesinden 296 tanesi son işlem gününü yükselişle, 282 tanesi düşüşle tamamladı.",
-      "BIST 100 11073.51 (-%0.19) · Dolar/TL 51.6025 (-%0.01) · Gram Altın 6058.05 TL (+%0.12).",
-      "Son seansta öne çıkan yükselenler: ESCAR (+%10.00), ZRGYO (+%10.00), MEDTR (+%9.99).",
-      "Satış baskısının yoğunlaştığı hisseler: BAHKM (-%10.00), MERKO (-%10.00), VEYAS (-%9.99).",
-      "Öne çıkan ekonomi başlığı: Küresel piyasalar yılın son haftasında hangi verileri izleyecek?."
+      "Borsa İstanbul'da taranan 624 hissenin 296'sı yükseliş kaydederken, 282 hisse düştü, 46 hisse ise yatay kaldı.",
+      "BIST 100 endeksi günü %0.19 azalışla 11.073,51 puandan, BIST 30 ise %0.36 düşüşle 14.020,53 puandan kapandı.",
+      "Dolar/TL 51,60 seviyesinde yatay bir gün geçirirken, gram altın %0.13 artışla 6.058,61 TL seviyesinde işlem gördü.",
+      "Günün en çok yükselen hisseleri arasında ESCAR, ZRGYO ve MEDTR yer alırken; BAHKM, MERKO ve VEYAS en çok düşenler arasında sıralandı."
     ],
-    "ai_generated": false
+    "ai_generated": true
   }
 }
