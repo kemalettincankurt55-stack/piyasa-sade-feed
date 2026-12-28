@@ -1,98 +1,99 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T14:21:21.825777+00:00",
-  "istanbul_time": "28.12.2026 17:21",
-  "date": "28.12.2026",
-  "market_status": "open",
+  "generated_at": "2026-12-28T23:58:29.643969+00:00",
+  "istanbul_time": "29.12.2026 02:58",
+  "date": "29.12.2026",
+  "market_status": "closed",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 160,
-    "decliners": 435,
-    "unchanged": 29,
+    "advancers": 163,
+    "decliners": 441,
+    "unchanged": 20,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11042.82,
+      "price": 11043.34,
       "previous_close": 11073.51,
-      "change_percent": -0.28,
-      "as_of": "2026-12-28T14:21:16.875417+00:00"
+      "change_percent": -0.27,
+      "as_of": "2026-12-28T23:58:25.901622+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 13977.88,
+      "price": 13983.25,
       "previous_close": 14020.53,
-      "change_percent": -0.3,
-      "as_of": "2026-12-28T14:21:16.875417+00:00"
+      "change_percent": -0.27,
+      "as_of": "2026-12-28T23:58:25.901622+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6457,
+      "price": 51.6518,
       "previous_close": 51.6098,
-      "change_percent": 0.07,
-      "as_of": "2026-12-28T14:21:16.875417+00:00"
+      "change_percent": 0.08,
+      "as_of": "2026-12-28T23:58:25.901622+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 55.1728,
+      "price": 55.1453,
       "previous_close": 55.2169,
-      "change_percent": -0.08,
-      "as_of": "2026-12-28T14:21:16.875417+00:00"
+      "change_percent": -0.13,
+      "as_of": "2026-12-28T23:58:25.901622+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3611.5,
-      "previous_close": 3646.7,
-      "change_percent": -0.97,
-      "as_of": "2026-12-28T14:21:16.875417+00:00"
+      "price": 3618.7,
+      "previous_close": 3603.1,
+      "change_percent": 0.43,
+      "as_of": "2026-12-28T23:58:25.901622+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 5996.71,
-      "previous_close": 6050.95,
-      "change_percent": -0.9,
-      "as_of": "2026-12-28T14:21:16.875417+00:00"
+      "price": 6009.37,
+      "previous_close": 5978.6,
+      "change_percent": 0.51,
+      "as_of": "2026-12-28T23:58:25.901622+00:00"
     }
   },
   "morning": {
-    "id": "morning-2026-12-28",
+    "id": "morning-2026-12-29",
     "type": "morning",
-    "date": "28.12.2026",
+    "date": "29.12.2026",
     "ready_at_tr": "09:30",
-    "title": "☀️ Yeni Hafta Başlıyor: Piyasaların Gündemi",
-    "headline": "Borsa İstanbul yeni haftaya girerken küresel piyasalar tatil modunda yön arıyor.",
-    "notification_body": "BIST, altın ve dövizde geride kalan dönemin ardından gözler yeni hafta verilerine ve KAP açıklamalarına çevrildi.",
+    "title": "☀️ Borsa Açılışına 30 dk: Yeni Gün Başlıyor",
+    "headline": "BIST 100 geçtiğimiz günü 11.043 puandan tamamlarken, gram altın 6.000 TL seviyelerinde işlem görüyor.",
+    "notification_body": "BIST 100 önceki günü düşüşle kapatırken, gözler yıl sonu verilerinde ve KAP duyurularında.",
     "bullets": [
-      "Geçtiğimiz işlem gününde BIST 100 endeksi günü %0.19 düşüşle 11.073 seviyesinden tamamlarken, Dolar/TL 51.60 civarında yatay seyretti.",
-      "Ons altın 3.651 dolar seviyesinden işlem görürken, gram altın 6.058 TL düzeyinde alıcı buldu.",
-      "Borsa İstanbul'da 51 hissede tedbir kararı alınırken, açığa satış yasağının süresinin uzatıldığı açıklandı.",
-      "Yatırımcılar yılın son haftasında açıklanacak verileri, TCMB enflasyon beklentilerini ve şirketlerin bedelsiz sermaye artırımı süreçlerini takip ediyor."
+      "Geçtiğimiz işlem gününde BIST 100 endeksi günü yüzde 0,27 değer kaybıyla 11.043,34 puandan kapattı.",
+      "Dolar/TL 51,65 seviyesinde yatay bir seyir izlerken, ons altın 3.618,70 dolar, gram altın ise 6.009,37 TL civarında bulunuyor.",
+      "Tofaş KAP'a yaptığı duyuruda yıl sonunda üretime geçici ara verileceğini açıkladı.",
+      "Borsa İstanbul, ARDYZ ve MEDTR hisseleri için temettü düşüm fiyatlarını duyurdu.",
+      "SPK açıklamasına göre Atlas Portföy'ün 9 fonunun tasfiye işlemlerinin en geç 31 Aralık'a kadar tamamlanması bekleniyor."
     ],
     "ai_generated": true
   },
   "evening": {
-    "id": "evening-2026-12-28",
+    "id": "evening-2026-12-29",
     "type": "evening",
-    "date": "28.12.2026",
+    "date": "29.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Borsa Kapanış Özeti • BIST 100 11042.82 (-%0.28)",
-    "headline": "Borsa İstanbul gün sonu özeti: 160 yükselen, 435 düşen (28.12.2026)",
-    "notification_body": "BIST 100 11042.82 (-%0.28). 624 ana BIST hissesinden 435 tanesi düşüşte, 160 tanesi yükselişte kapattı.",
+    "title": "🌙 Kapanış Özeti: Borsa Günü Nasıl Tamamladı?",
+    "headline": "Borsa İstanbul'da bugün 163 hisse yükselirken, 441 hisse değer kaybetti.",
+    "notification_body": "BIST 100 endeksi günü hafif gerilemeyle tamamlarken, piyasa genelinde düşüş ağırlıklı bir seyir izlendi.",
     "bullets": [
-      "Taranan 624 ana BIST hissesinden 160 tanesi günü yükselişle, 435 tanesi düşüşle tamamladı.",
-      "BIST 100 11042.82 (-%0.28) · Dolar/TL 51.6457 (+%0.07) · Gram Altın 5996.71 TL (-%0.90).",
-      "Son seansta öne çıkan yükselenler: TKNKA (+%10.00), KPEKS (+%10.00), BEGYO (+%10.00).",
-      "Satış baskısının yoğunlaştığı hisseler: USHOL (-%9.98), BAHKM (-%9.97), DMRGD (-%9.95).",
-      "Öne çıkan ekonomi başlığı: SPK fon tasfiyesi son durum: 199,5 milyar TL ödendi! 250 bin TL ödeme hangi fonlara yapılacak?."
+      "Borsa İstanbul genelinde taranan 624 hissenin 163'ü yükseliş kaydederken, 441 hisse düştü, 20 hisse ise yatay kaldı.",
+      "BIST 100 endeksi günü yüzde 0,27'lik düşüşle 11.043,34 puandan, BIST 30 endeksi ise yine yüzde 0,27 kayıpla 13.983,25 puandan kapandı.",
+      "Döviz tarafında Dolar/TL 51,65 seviyesinde yatay hareket ederken, gram altın 6.009,37 TL seviyesinden işlem gördü.",
+      "Günlük bazda en çok yükselen hisseler arasında TKNKA, RTALB, BEGYO, NETAS ve DGNMO yer alırken; KGYO, USHOL, NETGL, ORZAX ve BAHKM en çok düşenler arasında sıralandı.",
+      "Borsa İstanbul'da iki hisseye işlem yasağı getirilmesi ve yıl sonu haftasındaki küresel yavaşlama beklentileri piyasanın gündeminde yer aldı."
     ],
-    "ai_generated": false
+    "ai_generated": true
   }
 }
