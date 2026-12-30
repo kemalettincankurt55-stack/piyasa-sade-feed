@@ -1,65 +1,65 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T12:52:43.617392+00:00",
-  "istanbul_time": "30.12.2026 15:52",
+  "generated_at": "2026-12-30T20:16:11.633871+00:00",
+  "istanbul_time": "30.12.2026 23:16",
   "date": "30.12.2026",
-  "market_status": "open",
+  "market_status": "closed",
   "active_mode": "evening",
   "disclaimer": "Yatırım tavsiyesi değildir (YTD). Doğrulanmış piyasa verileri ve ekonomi başlıklarından üretilmiştir.",
   "breadth": {
-    "advancers": 540,
-    "decliners": 70,
-    "unchanged": 14,
+    "advancers": 546,
+    "decliners": 60,
+    "unchanged": 18,
     "total": 624
   },
   "indices": {
     "XU100": {
       "symbol": "XU100",
       "name": "BIST 100",
-      "price": 11517.83,
+      "price": 11516.85,
       "previous_close": 11475.92,
-      "change_percent": 0.37,
-      "as_of": "2026-12-30T12:52:35.189221+00:00"
+      "change_percent": 0.36,
+      "as_of": "2026-12-30T20:16:09.218976+00:00"
     },
     "XU030": {
       "symbol": "XU030",
       "name": "BIST 30",
-      "price": 14587.07,
+      "price": 14586.36,
       "previous_close": 14570.13,
-      "change_percent": 0.12,
-      "as_of": "2026-12-30T12:52:35.189221+00:00"
+      "change_percent": 0.11,
+      "as_of": "2026-12-30T20:16:09.218976+00:00"
     },
     "USDTRY": {
       "symbol": "USDTRY",
       "name": "Dolar / TL",
-      "price": 51.6982,
+      "price": 51.699,
       "previous_close": 51.6874,
       "change_percent": 0.02,
-      "as_of": "2026-12-30T12:52:35.189221+00:00"
+      "as_of": "2026-12-30T20:16:09.218976+00:00"
     },
     "EURTRY": {
       "symbol": "EURTRY",
       "name": "Euro / TL",
-      "price": 54.959,
+      "price": 54.9002,
       "previous_close": 54.9316,
-      "change_percent": 0.05,
-      "as_of": "2026-12-30T12:52:35.189221+00:00"
+      "change_percent": -0.06,
+      "as_of": "2026-12-30T20:16:09.218976+00:00"
     },
     "GOLD": {
       "symbol": "GOLD",
       "name": "Ons Altın",
-      "price": 3539.3,
+      "price": 3532.4,
       "previous_close": 3564.2,
-      "change_percent": -0.7,
-      "as_of": "2026-12-30T12:52:35.189221+00:00"
+      "change_percent": -0.89,
+      "as_of": "2026-12-30T20:16:09.218976+00:00"
     },
     "GRAM_ALTIN": {
       "symbol": "GRAM_ALTIN",
       "name": "Gram Altın (TL)",
-      "price": 5882.8,
+      "price": 5871.42,
       "previous_close": 5922.95,
-      "change_percent": -0.68,
-      "as_of": "2026-12-30T12:52:35.189221+00:00"
+      "change_percent": -0.87,
+      "as_of": "2026-12-30T20:16:09.218976+00:00"
     }
   },
   "morning": {
@@ -83,15 +83,16 @@
     "type": "evening",
     "date": "30.12.2026",
     "ready_at_tr": "18:25",
-    "title": "🌙 Kapanış Özeti: Borsa Yükselişle Kapandı",
-    "headline": "BIST 100 endeksi günü yüzde 0,37 artışla 11.517 puandan tamamlarken, piyasa genelinde yükselenlerin sayısı ağır bastı.",
-    "notification_body": "BIST 100 11.517 puana yükseldi. 540 hisse değer kazanırken, ons altın ve gram altında sınırlı geri çekilme görüldü.",
+    "title": "🌙 Borsa Kapanış Özeti • BIST 100 11516.85 (+%0.36)",
+    "headline": "Borsa İstanbul gün sonu özeti: 546 yükselen, 60 düşen (30.12.2026)",
+    "notification_body": "BIST 100 11516.85 (+%0.36). 624 ana BIST hissesinden 60 tanesi düşüşte, 546 tanesi yükselişte kapattı.",
     "bullets": [
-      "Borsa İstanbul'da bugün taranan 624 hissenin 540'ı yükselirken, yalnızca 70 hisse değer kaybetti, 14 hisse ise yatay kaldı.",
-      "BIST 100 endeksi günü yüzde 0,37 primle 11.517,83 puandan, BIST 30 endeksi ise yüzde 0,12 artışla 14.587,07 puandan kapandı.",
-      "Dolar/TL 51,69 seviyesinde yatay bir seyir izlerken, ons altın yüzde 0,70 düşüşle 3.539 dolar, gram altın ise 5.882 TL seviyelerinden işlem gördü.",
-      "Günün en çok yükselen hisseleri arasında YYAPI, BRKVY, INTEK, SMRTG ve ISVEA yüzde 10'luk artışlarla öne çıktı."
+      "Taranan 624 ana BIST hissesinden 546 tanesi günü yükselişle, 60 tanesi düşüşle tamamladı.",
+      "BIST 100 11516.85 (+%0.36) · Dolar/TL 51.699 (+%0.02) · Gram Altın 5871.42 TL (-%0.87).",
+      "Son seansta öne çıkan yükselenler: YYAPI (+%10.00), BRKVY (+%10.00), INTEK (+%10.00).",
+      "Satış baskısının yoğunlaştığı hisseler: KERVN (-%7.12), BRSAN (-%7.05), TABGD (-%5.81).",
+      "Öne çıkan ekonomi başlığı: Kredi kartlarında faiz hesabı değişiyor! Kart borcunda yeni sınır, aidatta yeni hesap."
     ],
-    "ai_generated": true
+    "ai_generated": false
   }
 }
