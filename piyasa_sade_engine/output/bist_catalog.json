@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2027-01-01",
+  "catalogVersion": "2027-01-02",
   "sourceUrl": "https://kap.org.tr/tr/bist-sirketler",
-  "fetchedAtUtc": "2027-01-01T21:01:45.103051Z",
+  "fetchedAtUtc": "2027-01-02T12:16:49.003788Z",
   "companyCount": 793,
   "contentHash": "2a7d998a2e98fcae14941fad634bff870b49a59436d0a9f9e674e80c21359569",
   "companies": [
